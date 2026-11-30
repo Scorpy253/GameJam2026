@@ -1,19 +1,29 @@
 using UnityEngine;
-
-public class RejuvenationCast : MonoBehaviour
+public class RejuvenationCast : MonoBehaviour, SpellInterface
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private Transform casterRef;
+    private float healAmount;
+    public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
-        
+        casterRef = caster;
+        transform.rotation = Quaternion.identity;
+        transform.position = caster.position;
+        healAmount = finalDamage * 1.5f;
     }
-    public void OnCasting(Vector2 aimDir, float finalDamage, string ownerTag, Transform caster)
+    public void Heal()
     {
-        
+        casterRef.GetComponent<PlayerInformation>().BaseHP += (int)healAmount;
     }
-    // Update is called once per frame
     void Update()
     {
-        
+        if (casterRef != null)
+        {
+            transform.position = new Vector3(casterRef.position.x, casterRef.position.y + 1, 0);
+        }
+    }
+    void DestroyMe()
+    {
+        SpellHelper.DetachAudio(transform);
+        Destroy(gameObject);
     }
 }

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LightningMelee
+  m_Controller: {fileID: 9100000, guid: 317b0a993fb357a488b90b6ed11e152c, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 88bd6d20f3fb83c4b95b75614df6722f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 500f57c122eb09d479f0422f5c491fe7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a1b256fcac7a1074885cc296dc6599e0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 033d8804ddf940f428023d91d4c72683, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: dcf1b6d5ee3e2044eb7cd2bcd2557f00, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 97311ae533194f148b23871825798d2b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e94ca25447ecd284ebbde313ee5b092e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 11eb8e4670213f7428cb2f4bbf18e74b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4e95870a8c6cec3479789907407cecf2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e2372d13660b2f046ae31a2506a14bda, type: 2}

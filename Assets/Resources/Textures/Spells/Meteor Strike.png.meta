@@ -1,0 +1,449 @@
+fileFormatVersion: 2
+guid: 877f384dc0a6dd84595777920c1d7271
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4727711990978844421
+    second: Meteor Strike_0
+  - first:
+      213: 1624044149868476907
+    second: Meteor Strike_1
+  - first:
+      213: 1638312783458315803
+    second: Meteor Strike_2
+  - first:
+      213: 3579843963199365415
+    second: Meteor Strike_3
+  - first:
+      213: -7514871272309108160
+    second: Meteor Strike_4
+  - first:
+      213: 4972455478403863462
+    second: Meteor Strike_5
+  - first:
+      213: -9033922227514028342
+    second: Meteor Strike_6
+  - first:
+      213: 4862937923126255098
+    second: Meteor Strike_7
+  - first:
+      213: -2201855318256560314
+    second: Meteor Strike_8
+  - first:
+      213: -3992460397262244590
+    second: Meteor Strike_9
+  - first:
+      213: 3936955013068937991
+    second: Meteor Strike_10
+  - first:
+      213: 5284390616195104984
+    second: Meteor Strike_11
+  - first:
+      213: 1756539507400686051
+    second: Meteor Strike_12
+  - first:
+      213: 7211533065575622579
+    second: Meteor Strike_13
+  - first:
+      213: -7694441333437249906
+    second: Meteor Strike_14
+  - first:
+      213: -8611398040321444576
+    second: Meteor Strike_15
+  - first:
+      213: -6476596776841313354
+    second: Meteor Strike_16
+  - first:
+      213: -2193314420073587160
+    second: Meteor Strike_17
+  - first:
+      213: -3861385868524337030
+    second: Meteor Strike_18
+  - first:
+      213: 88235182288727415
+    second: Meteor Strike_19
+  - first:
+      213: -6176430107166750477
+    second: Meteor Strike_20
+  - first:
+      213: 3802987301706744362
+    second: Meteor Strike_21
+  - first:
+      213: -4081423962468284841
+    second: Meteor Strike_22
+  - first:
+      213: 816246288705033567
+    second: Meteor Strike_23
+  - first:
+      213: 8931788140668183300
+    second: Meteor Strike_24
+  - first:
+      213: 7195588053407491978
+    second: Meteor Strike_25
+  - first:
+      213: -5172834035078035816
+    second: Meteor Strike_26
+  - first:
+      213: 6685670313696358798
+    second: Meteor Strike_27
+  - first:
+      213: 2229524482908237979
+    second: Meteor Strike_28
+  - first:
+      213: -3541704038834536560
+    second: Meteor Strike_29
+  - first:
+      213: 6355963757450665157
+    second: Meteor Strike_30
+  - first:
+      213: 5316328863970089917
+    second: Meteor Strike_31
+  - first:
+      213: -65349631231252744
+    second: Meteor Strike_32
+  - first:
+      213: -4154225777187315028
+    second: Meteor Strike_33
+  - first:
+      213: 8089754410195776310
+    second: Meteor Strike_34
+  - first:
+      213: -8916471972741375710
+    second: Meteor Strike_35
+  - first:
+      213: -526661187234846179
+    second: Meteor Strike_36
+  - first:
+      213: -423186416667254100
+    second: Meteor Strike_37
+  - first:
+      213: -6282121537074927563
+    second: Meteor Strike_38
+  - first:
+      213: -3395695001684150860
+    second: Meteor Strike_39
+  - first:
+      213: 1629278788627233388
+    second: Meteor Strike_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Meteor Strike_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8e9512efac36eb0800000000000000
+      internalID: -4727711990978844421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9367cbc83c98610800000000000000
+      internalID: 1624044149868476907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ea301ebc47cb610800000000000000
+      internalID: 1638312783458315803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72123d12e192ea130800000000000000
+      internalID: 3579843963199365415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_4
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0425a31b460d5b790800000000000000
+      internalID: -7514871272309108160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a315b399e5b10540800000000000000
+      internalID: 4972455478403863462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace458c099f01a280800000000000000
+      internalID: -9033922227514028342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_7
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd57b0b640ac7340800000000000000
+      internalID: 4862937923126255098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor Strike_8
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647538401407171e0800000000000000
+      internalID: -2201855318256560314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":100.0,"y":100.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Meteor Strike_0: -4727711990978844421
+      Meteor Strike_1: 1624044149868476907
+      Meteor Strike_2: 1638312783458315803
+      Meteor Strike_3: 3579843963199365415
+      Meteor Strike_4: -7514871272309108160
+      Meteor Strike_5: 4972455478403863462
+      Meteor Strike_6: -9033922227514028342
+      Meteor Strike_7: 4862937923126255098
+      Meteor Strike_8: -2201855318256560314
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

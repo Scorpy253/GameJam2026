@@ -1,0 +1,443 @@
+fileFormatVersion: 2
+guid: 3b70bb4740e1a6e4090bb7c7a3c2cd67
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7935003901617245980
+    second: Earth_Pillar_0
+  - first:
+      213: 31206852479997076
+    second: Earth_Pillar_1
+  - first:
+      213: 3666399624439857180
+    second: Earth_Pillar_2
+  - first:
+      213: -2086588828566630225
+    second: Earth_Pillar_3
+  - first:
+      213: -3946048314773752584
+    second: Earth_Pillar_4
+  - first:
+      213: -4492651653663590338
+    second: Earth_Pillar_5
+  - first:
+      213: -9152447406127177533
+    second: Earth_Pillar_6
+  - first:
+      213: -6525730262581194811
+    second: Earth_Pillar_7
+  - first:
+      213: -2943283704378923914
+    second: Earth_Pillar_8
+  - first:
+      213: 5840766330507251240
+    second: Earth_Pillar_9
+  - first:
+      213: -3084179342299008962
+    second: Earth_Pillar_10
+  - first:
+      213: 9212035006258995904
+    second: Earth_Pillar_11
+  - first:
+      213: 5047706358244805881
+    second: Earth_Pillar_12
+  - first:
+      213: 5258718670458145574
+    second: Earth_Pillar_13
+  - first:
+      213: -669987356347288276
+    second: Earth_Pillar_14
+  - first:
+      213: 5060723380590240514
+    second: Earth_Pillar_15
+  - first:
+      213: -5944328978222971633
+    second: Earth_Pillar_16
+  - first:
+      213: -2008162138284872281
+    second: Earth_Pillar_17
+  - first:
+      213: 7986318613778927266
+    second: Earth_Pillar_18
+  - first:
+      213: 3449900892827610279
+    second: Earth_Pillar_19
+  - first:
+      213: -3854654947616947331
+    second: Earth_Pillar_20
+  - first:
+      213: -2463481353854317173
+    second: Earth_Pillar_21
+  - first:
+      213: -8447085126201299502
+    second: Earth_Pillar_22
+  - first:
+      213: 4717261914620474786
+    second: Earth_Pillar_23
+  - first:
+      213: -5921318555083550501
+    second: Earth_Pillar_24
+  - first:
+      213: 4570829941519989908
+    second: Earth_Pillar_25
+  - first:
+      213: 3049465042522616684
+    second: Earth_Pillar_26
+  - first:
+      213: 2259446732585521466
+    second: Earth_Pillar_27
+  - first:
+      213: 8230961385898072454
+    second: Earth_Pillar_28
+  - first:
+      213: -8826508360704595539
+    second: Earth_Pillar_29
+  - first:
+      213: 504382338618855619
+    second: Earth_Pillar_30
+  - first:
+      213: -7301223465620974853
+    second: Earth_Pillar_31
+  - first:
+      213: -813927253821153023
+    second: Earth_Pillar_32
+  - first:
+      213: -8384017764897261005
+    second: Earth_Pillar_33
+  - first:
+      213: -5326436787015144727
+    second: Earth_Pillar_34
+  - first:
+      213: 1638601393737490807
+    second: Earth_Pillar_35
+  - first:
+      213: -2835900868829015251
+    second: Earth_Pillar_36
+  - first:
+      213: 3482136673011221727
+    second: Earth_Pillar_37
+  - first:
+      213: 8600125791589943742
+    second: Earth_Pillar_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Earth_Pillar_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0f3c03ef331e190800000000000000
+      internalID: -7935003901617245980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494d0ac877ede6000800000000000000
+      internalID: 31206852479997076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c100d53780ba1e230800000000000000
+      internalID: 3666399624439857180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0dcf00482fa03e0800000000000000
+      internalID: -2086588828566630225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_4
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4b16bf6f1dc39c0800000000000000
+      internalID: -3946048314773752584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_5
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e387fc3cf15e6a1c0800000000000000
+      internalID: -4492651653663590338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_6
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0285c6399fbf080800000000000000
+      internalID: -9152447406127177533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_7
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfc4d6a6e2ff65a0800000000000000
+      internalID: -6525730262581194811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Earth_Pillar_8
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6746c47a01b5727d0800000000000000
+      internalID: -2943283704378923914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":200.0,"y":200.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Earth_Pillar_0: -7935003901617245980
+      Earth_Pillar_1: 31206852479997076
+      Earth_Pillar_2: 3666399624439857180
+      Earth_Pillar_3: -2086588828566630225
+      Earth_Pillar_4: -3946048314773752584
+      Earth_Pillar_5: -4492651653663590338
+      Earth_Pillar_6: -9152447406127177533
+      Earth_Pillar_7: -6525730262581194811
+      Earth_Pillar_8: -2943283704378923914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,381 @@
+fileFormatVersion: 2
+guid: e5ffdb259fa4c3642b21652d385d29d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3809947052958928773
+    second: fire blast_0
+  - first:
+      213: -6225856414651643909
+    second: fire blast_1
+  - first:
+      213: 8716288547408435316
+    second: fire blast_2
+  - first:
+      213: -6251005590939208896
+    second: fire blast_3
+  - first:
+      213: 4498696290644777745
+    second: fire blast_4
+  - first:
+      213: 5463676671118891331
+    second: fire blast_5
+  - first:
+      213: 7544787215597000724
+    second: fire blast_6
+  - first:
+      213: 1737121167489828060
+    second: fire blast_7
+  - first:
+      213: 2180551414690214415
+    second: fire blast_8
+  - first:
+      213: 5473332444961046339
+    second: fire blast_9
+  - first:
+      213: -7985270365360894507
+    second: fire blast_10
+  - first:
+      213: 846879619951657636
+    second: fire blast_11
+  - first:
+      213: 118829053072136350
+    second: fire blast_12
+  - first:
+      213: -7006793969673855506
+    second: fire blast_13
+  - first:
+      213: 789759212983081064
+    second: fire blast_14
+  - first:
+      213: -1398057363842937717
+    second: fire blast_15
+  - first:
+      213: 2772523115674528383
+    second: fire blast_16
+  - first:
+      213: 6558629560923172539
+    second: fire blast_17
+  - first:
+      213: 1063424037739734539
+    second: fire blast_18
+  - first:
+      213: -2773003823837638169
+    second: fire blast_19
+  - first:
+      213: 7418303025977036689
+    second: fire blast_20
+  - first:
+      213: -3176228273911288687
+    second: fire blast_21
+  - first:
+      213: -2108189623460279597
+    second: fire blast_22
+  - first:
+      213: 4977017755138842884
+    second: fire blast_23
+  - first:
+      213: 7756458522067214536
+    second: fire blast_24
+  - first:
+      213: 5765040003750157826
+    second: fire blast_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fire blast_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70365f5759502bc0800000000000000
+      internalID: -3809947052958928773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire blast_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf70a1ea3905999a0800000000000000
+      internalID: -6225856414651643909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire blast_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478d514c04a76f870800000000000000
+      internalID: 8716288547408435316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire blast_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0437617c887ff39a0800000000000000
+      internalID: -6251005590939208896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire blast_4
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bdf34f0749e6e30800000000000000
+      internalID: 4498696290644777745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire blast_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34951ad0cf0e2db40800000000000000
+      internalID: 5463676671118891331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire blast_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4185193aff774b860800000000000000
+      internalID: 7544787215597000724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire blast_7
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 18
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd40b088f7e7b1810800000000000000
+      internalID: 1737121167489828060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":100.0,"y":65.0},"gridSpriteOffset":{"x":0.0,"y":17.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      fire blast_0: -3809947052958928773
+      fire blast_1: -6225856414651643909
+      fire blast_2: 8716288547408435316
+      fire blast_3: -6251005590939208896
+      fire blast_4: 4498696290644777745
+      fire blast_5: 5463676671118891331
+      fire blast_6: 7544787215597000724
+      fire blast_7: 1737121167489828060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

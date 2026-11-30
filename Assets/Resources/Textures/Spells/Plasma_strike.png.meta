@@ -1,0 +1,1203 @@
+fileFormatVersion: 2
+guid: 53d6e84bd61f5a548808342f0ca029b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -182801546096186932
+    second: Plasma_strike_0
+  - first:
+      213: 7596419429273609884
+    second: Plasma_strike_1
+  - first:
+      213: -2277107246100507161
+    second: Plasma_strike_2
+  - first:
+      213: -3288507983613170936
+    second: Plasma_strike_3
+  - first:
+      213: -8432074012343008844
+    second: Plasma_strike_4
+  - first:
+      213: 2915323098039955634
+    second: Plasma_strike_5
+  - first:
+      213: -8992059651822313563
+    second: Plasma_strike_6
+  - first:
+      213: -944291303608814079
+    second: Plasma_strike_7
+  - first:
+      213: -2719404947671629848
+    second: Plasma_strike_8
+  - first:
+      213: 4571288974377472331
+    second: Plasma_strike_9
+  - first:
+      213: -7138585955253527722
+    second: Plasma_strike_10
+  - first:
+      213: 654973288285094337
+    second: Plasma_strike_11
+  - first:
+      213: 7470712804885515491
+    second: Plasma_strike_12
+  - first:
+      213: -2971465390017702795
+    second: Plasma_strike_13
+  - first:
+      213: -990161240108400322
+    second: Plasma_strike_14
+  - first:
+      213: -3254115096153054071
+    second: Plasma_strike_15
+  - first:
+      213: -8245889975152758516
+    second: Plasma_strike_16
+  - first:
+      213: -5505867545208092914
+    second: Plasma_strike_17
+  - first:
+      213: -5148339058431071541
+    second: Plasma_strike_18
+  - first:
+      213: 7024920354167608237
+    second: Plasma_strike_19
+  - first:
+      213: -6122806570803223965
+    second: Plasma_strike_20
+  - first:
+      213: 4194317659603625433
+    second: Plasma_strike_21
+  - first:
+      213: 4021079655925051067
+    second: Plasma_strike_22
+  - first:
+      213: 9036276892319938356
+    second: Plasma_strike_23
+  - first:
+      213: -2906156905110462309
+    second: Plasma_strike_24
+  - first:
+      213: -984007298863675501
+    second: Plasma_strike_25
+  - first:
+      213: 5967673182620938692
+    second: Plasma_strike_26
+  - first:
+      213: 2540024154577766926
+    second: Plasma_strike_27
+  - first:
+      213: -405586325685493112
+    second: Plasma_strike_28
+  - first:
+      213: 9194288246043027023
+    second: Plasma_strike_29
+  - first:
+      213: -8169824425271910078
+    second: Plasma_strike_30
+  - first:
+      213: 8895435310607124973
+    second: Plasma_strike_31
+  - first:
+      213: -5442452802931408626
+    second: Plasma_strike_32
+  - first:
+      213: 8818687262145675981
+    second: Plasma_strike_33
+  - first:
+      213: 157294526696950153
+    second: Plasma_strike_34
+  - first:
+      213: -6793196219618183311
+    second: Plasma_strike_35
+  - first:
+      213: 2315411865061762973
+    second: Plasma_strike_36
+  - first:
+      213: -8923144547124039588
+    second: Plasma_strike_37
+  - first:
+      213: -7829542318488868720
+    second: Plasma_strike_38
+  - first:
+      213: 538770992924058116
+    second: Plasma_strike_39
+  - first:
+      213: 2867772609348622417
+    second: Plasma_strike_40
+  - first:
+      213: -648970608167816567
+    second: Plasma_strike_41
+  - first:
+      213: 6743913149162123883
+    second: Plasma_strike_42
+  - first:
+      213: -5863248551164537808
+    second: Plasma_strike_43
+  - first:
+      213: 2853395346194465887
+    second: Plasma_strike_44
+  - first:
+      213: -5306166417574227370
+    second: Plasma_strike_45
+  - first:
+      213: 6249058278721200737
+    second: Plasma_strike_46
+  - first:
+      213: 4579047754930936853
+    second: Plasma_strike_47
+  - first:
+      213: 2509920954045977242
+    second: Plasma_strike_48
+  - first:
+      213: -8551964665474073863
+    second: Plasma_strike_49
+  - first:
+      213: 3876905286254371775
+    second: Plasma_strike_50
+  - first:
+      213: 5352066633215145593
+    second: Plasma_strike_51
+  - first:
+      213: -3692843494433742316
+    second: Plasma_strike_52
+  - first:
+      213: 170087741251231206
+    second: Plasma_strike_53
+  - first:
+      213: 2391115118515912278
+    second: Plasma_strike_54
+  - first:
+      213: 9144783560502810338
+    second: Plasma_strike_55
+  - first:
+      213: 6639361677200139083
+    second: Plasma_strike_56
+  - first:
+      213: -4645390810652788006
+    second: Plasma_strike_57
+  - first:
+      213: 2869993902832164835
+    second: Plasma_strike_58
+  - first:
+      213: 538609502089023862
+    second: Plasma_strike_59
+  - first:
+      213: -2551422331566489919
+    second: Plasma_strike_60
+  - first:
+      213: -6863535579096497918
+    second: Plasma_strike_61
+  - first:
+      213: -6040115780812570383
+    second: Plasma_strike_62
+  - first:
+      213: -829473846785912665
+    second: Plasma_strike_63
+  - first:
+      213: 8140945219267970602
+    second: Plasma_strike_64
+  - first:
+      213: -7244607309832204659
+    second: Plasma_strike_65
+  - first:
+      213: -7327807967469117269
+    second: Plasma_strike_66
+  - first:
+      213: 8061045454617130205
+    second: Plasma_strike_67
+  - first:
+      213: 7391010248280945414
+    second: Plasma_strike_68
+  - first:
+      213: 1601745107651825175
+    second: Plasma_strike_69
+  - first:
+      213: -7286676732266482680
+    second: Plasma_strike_70
+  - first:
+      213: 5913816146319437198
+    second: Plasma_strike_71
+  - first:
+      213: 4454547777760730246
+    second: Plasma_strike_72
+  - first:
+      213: 4168881175361550328
+    second: Plasma_strike_73
+  - first:
+      213: 3393498052221725499
+    second: Plasma_strike_74
+  - first:
+      213: -8761383446411842478
+    second: Plasma_strike_75
+  - first:
+      213: 8875546997865722821
+    second: Plasma_strike_76
+  - first:
+      213: 6000038831554471883
+    second: Plasma_strike_77
+  - first:
+      213: 2172368759508976238
+    second: Plasma_strike_78
+  - first:
+      213: -8300346093027837300
+    second: Plasma_strike_79
+  - first:
+      213: -7726303881806533156
+    second: Plasma_strike_80
+  - first:
+      213: 7792199399391909307
+    second: Plasma_strike_81
+  - first:
+      213: -5970457069033309085
+    second: Plasma_strike_82
+  - first:
+      213: 2650596079775161374
+    second: Plasma_strike_83
+  - first:
+      213: 5566232294892321264
+    second: Plasma_strike_84
+  - first:
+      213: -3984038231155253184
+    second: Plasma_strike_85
+  - first:
+      213: 8846213698870046756
+    second: Plasma_strike_86
+  - first:
+      213: 6056702611439105134
+    second: Plasma_strike_87
+  - first:
+      213: 3666486866771027152
+    second: Plasma_strike_88
+  - first:
+      213: -3065200409823625654
+    second: Plasma_strike_89
+  - first:
+      213: 74095963751088516
+    second: Plasma_strike_90
+  - first:
+      213: 1892585882126993428
+    second: Plasma_strike_91
+  - first:
+      213: 7802418441161082771
+    second: Plasma_strike_92
+  - first:
+      213: 5064989740755173370
+    second: Plasma_strike_93
+  - first:
+      213: -7704737403056846371
+    second: Plasma_strike_94
+  - first:
+      213: 3886936652448712776
+    second: Plasma_strike_95
+  - first:
+      213: 2597528275304705567
+    second: Plasma_strike_96
+  - first:
+      213: 2379749312488216036
+    second: Plasma_strike_97
+  - first:
+      213: -1577579223936134053
+    second: Plasma_strike_98
+  - first:
+      213: 3084902769164099556
+    second: Plasma_strike_99
+  - first:
+      213: -6194438541959547377
+    second: Plasma_strike_100
+  - first:
+      213: -980228812831852093
+    second: Plasma_strike_101
+  - first:
+      213: -3860755988230108890
+    second: Plasma_strike_102
+  - first:
+      213: 4547020000897567045
+    second: Plasma_strike_103
+  - first:
+      213: 811995145064067728
+    second: Plasma_strike_104
+  - first:
+      213: -4667937162549912230
+    second: Plasma_strike_105
+  - first:
+      213: -5454420224890597934
+    second: Plasma_strike_106
+  - first:
+      213: 3325412512588069666
+    second: Plasma_strike_107
+  - first:
+      213: -5910438211601558751
+    second: Plasma_strike_108
+  - first:
+      213: -2560821365087439470
+    second: Plasma_strike_109
+  - first:
+      213: 7461209025461189939
+    second: Plasma_strike_110
+  - first:
+      213: -8167101407233502530
+    second: Plasma_strike_111
+  - first:
+      213: 1895289180194858800
+    second: Plasma_strike_112
+  - first:
+      213: -7462660640100405670
+    second: Plasma_strike_113
+  - first:
+      213: 2666375255323839752
+    second: Plasma_strike_114
+  - first:
+      213: 8198057614319765529
+    second: Plasma_strike_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plasma_strike_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc96b8c56fe867df0800000000000000
+      internalID: -182801546096186932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96aabe2937eb6960800000000000000
+      internalID: 7596419429273609884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e516b836071660e0800000000000000
+      internalID: -2277107246100507161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b63b3896fdc52d0800000000000000
+      internalID: -3288507983613170936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_4
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b10e7e5c514bfa80800000000000000
+      internalID: -8432074012343008844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_5
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0b92069ee457820800000000000000
+      internalID: 2915323098039955634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_6
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af120e7369c53380800000000000000
+      internalID: -8992059651822313563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_7
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106f7ebff0435e2f0800000000000000
+      internalID: -944291303608814079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_8
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efb79dab9bb24ad0800000000000000
+      internalID: -2719404947671629848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_9
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41dd6b3a1b707f30800000000000000
+      internalID: 4571288974377472331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_10
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b558245e5aeec90800000000000000
+      internalID: -7138585955253527722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_11
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c14a994cbee61900800000000000000
+      internalID: 654973288285094337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_12
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecc92ae6bd4da760800000000000000
+      internalID: 7470712804885515491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_13
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57490a5a8fb33c6d0800000000000000
+      internalID: -2971465390017702795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_14
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e318af4299d3242f0800000000000000
+      internalID: -990161240108400322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_15
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984af83af8f07d2d0800000000000000
+      internalID: -3254115096153054071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_16
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01b01691c6b09d80800000000000000
+      internalID: -8245889975152758516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_17
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07058393aa3793b0800000000000000
+      internalID: -5505867545208092914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_18
+      rect:
+        serializedVersion: 2
+        x: 4000
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca62f647ec6d88b0800000000000000
+      internalID: -5148339058431071541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_19
+      rect:
+        serializedVersion: 2
+        x: 4400
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3529da7d78d7160800000000000000
+      internalID: 7024920354167608237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_20
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362a8d62ddb670ba0800000000000000
+      internalID: -6122806570803223965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_21
+      rect:
+        serializedVersion: 2
+        x: 5000
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d562df50b5353a30800000000000000
+      internalID: 4194317659603625433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_22
+      rect:
+        serializedVersion: 2
+        x: 5200
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe66f874aebdc730800000000000000
+      internalID: 4021079655925051067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_23
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437fcc215fd476d70800000000000000
+      internalID: 9036276892319938356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_24
+      rect:
+        serializedVersion: 2
+        x: 5600
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90a75931b14ba7d0800000000000000
+      internalID: -2906156905110462309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_25
+      rect:
+        serializedVersion: 2
+        x: 5800
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397c6de339a1852f0800000000000000
+      internalID: -984007298863675501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_26
+      rect:
+        serializedVersion: 2
+        x: 6000
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1feb9342f61d250800000000000000
+      internalID: 5967673182620938692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_27
+      rect:
+        serializedVersion: 2
+        x: 6200
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a058ec28aff3320800000000000000
+      internalID: 2540024154577766926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_28
+      rect:
+        serializedVersion: 2
+        x: 6400
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882a2cbb2611f5af0800000000000000
+      internalID: -405586325685493112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_29
+      rect:
+        serializedVersion: 2
+        x: 6600
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46a1f3427ca89f70800000000000000
+      internalID: 9194288246043027023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_30
+      rect:
+        serializedVersion: 2
+        x: 6800
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241ab5688f3fe9e80800000000000000
+      internalID: -8169824425271910078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plasma_strike_31
+      rect:
+        serializedVersion: 2
+        x: 7000
+        y: 0
+        width: 200
+        height: 380
+      alignment: 9
+      pivot: {x: 0.3125, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de94433f84fe27b70800000000000000
+      internalID: 8895435310607124973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":200.0,"y":380.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.3125,"y":0.3125},"pivotPixels":{"x":20.0,"y":20.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Plasma_strike_0: -182801546096186932
+      Plasma_strike_1: 7596419429273609884
+      Plasma_strike_10: -7138585955253527722
+      Plasma_strike_11: 654973288285094337
+      Plasma_strike_12: 7470712804885515491
+      Plasma_strike_13: -2971465390017702795
+      Plasma_strike_14: -990161240108400322
+      Plasma_strike_15: -3254115096153054071
+      Plasma_strike_16: -8245889975152758516
+      Plasma_strike_17: -5505867545208092914
+      Plasma_strike_18: -5148339058431071541
+      Plasma_strike_19: 7024920354167608237
+      Plasma_strike_2: -2277107246100507161
+      Plasma_strike_20: -6122806570803223965
+      Plasma_strike_21: 4194317659603625433
+      Plasma_strike_22: 4021079655925051067
+      Plasma_strike_23: 9036276892319938356
+      Plasma_strike_24: -2906156905110462309
+      Plasma_strike_25: -984007298863675501
+      Plasma_strike_26: 5967673182620938692
+      Plasma_strike_27: 2540024154577766926
+      Plasma_strike_28: -405586325685493112
+      Plasma_strike_29: 9194288246043027023
+      Plasma_strike_3: -3288507983613170936
+      Plasma_strike_30: -8169824425271910078
+      Plasma_strike_31: 8895435310607124973
+      Plasma_strike_4: -8432074012343008844
+      Plasma_strike_5: 2915323098039955634
+      Plasma_strike_6: -8992059651822313563
+      Plasma_strike_7: -944291303608814079
+      Plasma_strike_8: -2719404947671629848
+      Plasma_strike_9: 4571288974377472331
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

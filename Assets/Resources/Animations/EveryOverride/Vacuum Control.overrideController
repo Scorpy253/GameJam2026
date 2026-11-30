@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Vacuum Control
+  m_Controller: {fileID: 9100000, guid: dd137d2038dc2ff4bbda06998defe217, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 1390441c2bb40e640af863445f6ac5f0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3bec41fda21e35b46bd15c9e3c362ecd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d31194d8fb02aa545a320083bfdea03c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4ac7adfd320ed8d4e8746c6e112a659c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a3f0c6c366a20844d99ab6424d66dc73, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8f2db5808d95ea4499556476ce4c3e28, type: 2}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WaterRanged
+  m_Controller: {fileID: 9100000, guid: 262b81d1101e72f46b88faefceb2250a, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 88bd6d20f3fb83c4b95b75614df6722f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7d8280cf19d2367409d7f5666776bb84, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a1b256fcac7a1074885cc296dc6599e0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 498299bc7fd9c1749a764a32f06e4046, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: dcf1b6d5ee3e2044eb7cd2bcd2557f00, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1dd6c074bbfcbe9448cc3a17701b91c9, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e94ca25447ecd284ebbde313ee5b092e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 59b3c46ee9ca92b40938b7b4a52ca522, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4e95870a8c6cec3479789907407cecf2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c0e28b2837b4d7c428858bb04926c8ab, type: 2}

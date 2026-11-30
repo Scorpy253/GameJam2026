@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Crystal Guard
+  m_Controller: {fileID: 9100000, guid: dd137d2038dc2ff4bbda06998defe217, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 1390441c2bb40e640af863445f6ac5f0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7ca8a1d44f048fb4495436571017a0c3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d31194d8fb02aa545a320083bfdea03c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 73000489e07811d49873416d75c4a08a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a3f0c6c366a20844d99ab6424d66dc73, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e1872c9d20edf934fa1d65fea23ccf4a, type: 2}

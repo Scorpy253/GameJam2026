@@ -1,5 +1,5 @@
 using UnityEngine;
-using System.Collections;
+using UnityEngine.UI;
 public class SwitchPages : MonoBehaviour
 {
     public GameObject MenuO;
@@ -8,6 +8,9 @@ public class SwitchPages : MonoBehaviour
     public SpriteRenderer TheMenu;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     Animator BookAnim;
+    public Button EquipButton;
+    public Button TreeButton;
+    public Button UpgradesButton;
     void Start()
     {
         BookAnim = gameObject.GetComponent<Animator>();
@@ -20,7 +23,10 @@ public class SwitchPages : MonoBehaviour
     }
     public void FixData(int page)
     {
-        if(page == 1)
+        EquipButton.interactable = true;
+        TreeButton.interactable = true;
+        UpgradesButton.interactable = true;
+        if (page == 1)
         {
             MenuO.SetActive(true);
             TheMenu.sprite = Resources.Load<Sprite>("Textures/BookSpells");
@@ -54,6 +60,9 @@ public class SwitchPages : MonoBehaviour
         {
             if (BookAnim.GetInteger("State") != 1 && BookAnim.GetInteger("State") != 3)
             {
+                EquipButton.interactable = false;
+                TreeButton.interactable = false;
+                UpgradesButton.interactable = false;
                 MenuO.SetActive(false);
                 MenuP.SetActive(false);
                 MenuB.SetActive(false);
@@ -68,12 +77,16 @@ public class SwitchPages : MonoBehaviour
             }
         }
     }
+
     public void Tree()
     {
         if (!BookAnim.IsInTransition(0))
         {
             if (BookAnim.GetInteger("State") != 2 && BookAnim.GetInteger("State") != 4)
             {
+                EquipButton.interactable = false;
+                TreeButton.interactable = false;
+                UpgradesButton.interactable = false;
                 MenuO.SetActive(false);
                 MenuP.SetActive(false);
                 MenuB.SetActive(false);
@@ -88,12 +101,16 @@ public class SwitchPages : MonoBehaviour
             }
         }
     }
+
     public void Equip()
     {
         if (!BookAnim.IsInTransition(0))
         {
             if (BookAnim.GetInteger("State") != 0 && BookAnim.GetInteger("State") != 5)
             {
+                EquipButton.interactable = false;
+                TreeButton.interactable = false;
+                UpgradesButton.interactable = false;
                 MenuO.SetActive(false);
                 MenuP.SetActive(false);
                 MenuB.SetActive(false);

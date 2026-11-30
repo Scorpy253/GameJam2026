@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Snowman
+  m_Controller: {fileID: 9100000, guid: dd137d2038dc2ff4bbda06998defe217, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d31194d8fb02aa545a320083bfdea03c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 50965bf141d4aef4fb347fa273644aab, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1390441c2bb40e640af863445f6ac5f0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bf92266aa357a2d4e988aa3aaa98acaf, type: 2}

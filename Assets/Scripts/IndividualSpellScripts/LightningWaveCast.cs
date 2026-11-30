@@ -1,19 +1,51 @@
+using System.Collections.Generic;
 using UnityEngine;
-
-public class LightningWaveCast : MonoBehaviour
+public class LightningWaveCast : MonoBehaviour, SpellInterface
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private float damage;
+    private Vector2 velocity;
+    private float lifeTime = 1.8f;
+    private bool isDying = false;
+    private Animator anim;
+    private readonly HashSet<Transform> hitEnemies = new HashSet<Transform>();
+    private SpellsList.Element elem;
+    public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
-        
+        damage = finalDamage;
+        anim = GetComponent<Animator>();
+        Vector2 dir = ((Vector2)aimDir).normalized;
+        velocity = dir * 11f;
+        elem = element;
+        // Rotate sprite to face travel direction (assumes sprite points right / +X; subtract 90f if it points up / +Y)
+        float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
+        transform.rotation = Quaternion.Euler(0f, 0f, angle);
     }
-    public void OnCasting(Vector2 aimDir, float finalDamage, string ownerTag, Transform caster)
-    {
-        
-    }
-    // Update is called once per frame
     void Update()
     {
-        
+        if (isDying) return;
+        SpellHelper.MoveDirectionP(transform, ref velocity, 0f, 0f, Time.deltaTime);
+        Transform[] enemies = SpellHelper.FindEnemiesInRadius(transform.position, 1.6f, LayerMask.GetMask("Enemies"));
+        for (int i = 0; i < enemies.Length; i++)
+        {
+            if (hitEnemies.Contains(enemies[i])) continue;
+            hitEnemies.Add(enemies[i]);
+            if (enemies[i].TryGetComponent(out EnemyAI ai))
+            {
+                ai.TakeDamage(damage, elem);
+                ai.ApplySlow(0.3f, 1.2f);
+            }
+        }
+        lifeTime -= Time.deltaTime;
+        if (lifeTime <= 0f)
+        {
+            isDying = true;
+            if (anim != null) anim.SetBool("Died", true);
+            else DestroyMe();
+        }
+    }
+    void DestroyMe()
+    {
+        SpellHelper.DetachAudio(transform);
+        Destroy(gameObject);
     }
 }

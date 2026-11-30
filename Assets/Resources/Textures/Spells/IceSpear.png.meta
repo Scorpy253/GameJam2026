@@ -1,0 +1,931 @@
+fileFormatVersion: 2
+guid: 5805296de025e58449e2dd9b900531a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8979058451024361324
+    second: IceSpear_0
+  - first:
+      213: 3815569506667002059
+    second: IceSpear_1
+  - first:
+      213: 3815160611814224107
+    second: IceSpear_2
+  - first:
+      213: -5928040959066448495
+    second: IceSpear_3
+  - first:
+      213: -1667396427840476978
+    second: IceSpear_4
+  - first:
+      213: 4502709088142282760
+    second: IceSpear_5
+  - first:
+      213: -1420514105094114713
+    second: IceSpear_6
+  - first:
+      213: -5418420089164513988
+    second: IceSpear_7
+  - first:
+      213: 3629783685480213125
+    second: IceSpear_8
+  - first:
+      213: -7356654349764613064
+    second: IceSpear_9
+  - first:
+      213: -6089656672019217473
+    second: IceSpear_10
+  - first:
+      213: 1581841946623193193
+    second: IceSpear_11
+  - first:
+      213: -3982839292570566886
+    second: IceSpear_12
+  - first:
+      213: 2169522553560894245
+    second: IceSpear_13
+  - first:
+      213: -4909197309055863126
+    second: IceSpear_14
+  - first:
+      213: -537287300540584265
+    second: IceSpear_15
+  - first:
+      213: -7427490863867088716
+    second: IceSpear_16
+  - first:
+      213: -4258939422205529423
+    second: IceSpear_17
+  - first:
+      213: 5313020565702753560
+    second: IceSpear_18
+  - first:
+      213: -6813022504779847782
+    second: IceSpear_19
+  - first:
+      213: -7712399586195769169
+    second: IceSpear_20
+  - first:
+      213: 8947752529453183431
+    second: IceSpear_21
+  - first:
+      213: 9130847894958302545
+    second: IceSpear_22
+  - first:
+      213: -6893098050184753216
+    second: IceSpear_23
+  - first:
+      213: -1576068715265184345
+    second: IceSpear_24
+  - first:
+      213: 3757583344835670617
+    second: IceSpear_25
+  - first:
+      213: 6574988275009322994
+    second: IceSpear_26
+  - first:
+      213: 7273088377047912216
+    second: IceSpear_27
+  - first:
+      213: -496370593522762468
+    second: IceSpear_28
+  - first:
+      213: -8796197284044886323
+    second: IceSpear_29
+  - first:
+      213: 1167103381754733819
+    second: IceSpear_30
+  - first:
+      213: -2677793898438697419
+    second: IceSpear_31
+  - first:
+      213: -4807278143935975145
+    second: IceSpear_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IceSpear_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67b6ce86160c9c70800000000000000
+      internalID: 8979058451024361324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_1
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8f2b42040a3f430800000000000000
+      internalID: 3815569506667002059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0bf34ec5c22f430800000000000000
+      internalID: 3815160611814224107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_3
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dd0e4e72e5bbda0800000000000000
+      internalID: -5928040959066448495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_4
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec820da78c73cd8e0800000000000000
+      internalID: -1667396427840476978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_5
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800d4ad2f06dc7e30800000000000000
+      internalID: 4502709088142282760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_6
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762fe6792f1594ce0800000000000000
+      internalID: -1420514105094114713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_7
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d328d03a7edc4b0800000000000000
+      internalID: -5418420089164513988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_8
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a6e80d7059f5230800000000000000
+      internalID: 3629783685480213125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_9
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ca2fa98d9e7e990800000000000000
+      internalID: -7356654349764613064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_10
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3053c65813d7ba0800000000000000
+      internalID: -6089656672019217473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_11
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960b9479ed4d3f510800000000000000
+      internalID: 1581841946623193193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_12
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ffcd0f3cc1ab8c0800000000000000
+      internalID: -3982839292570566886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_13
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b02319441bb1e10800000000000000
+      internalID: 2169522553560894245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_14
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6fb65be070fdbb0800000000000000
+      internalID: -4909197309055863126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_15
+      rect:
+        serializedVersion: 2
+        x: 2760
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be23fcfb0c2b88f0800000000000000
+      internalID: -537287300540584265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_16
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b03ebe69604ce890800000000000000
+      internalID: -7427490863867088716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_17
+      rect:
+        serializedVersion: 2
+        x: 3128
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2388b092535e4c0800000000000000
+      internalID: -4258939422205529423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_18
+      rect:
+        serializedVersion: 2
+        x: 3312
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dbe0f0e04abb940800000000000000
+      internalID: 5313020565702753560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_19
+      rect:
+        serializedVersion: 2
+        x: 3496
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97eadbf0284371a0800000000000000
+      internalID: -6813022504779847782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_20
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa87eea307d08f490800000000000000
+      internalID: -7712399586195769169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_21
+      rect:
+        serializedVersion: 2
+        x: 3864
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1f820b48dcc2c70800000000000000
+      internalID: 8947752529453183431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_22
+      rect:
+        serializedVersion: 2
+        x: 4048
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155ec1d78c947be70800000000000000
+      internalID: 9130847894958302545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_23
+      rect:
+        serializedVersion: 2
+        x: 4232
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfccc438dbc650a0800000000000000
+      internalID: -6893098050184753216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_24
+      rect:
+        serializedVersion: 2
+        x: 4416
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad23059adda02ae0800000000000000
+      internalID: -1576068715265184345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_25
+      rect:
+        serializedVersion: 2
+        x: 4600
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952bad2c42e952430800000000000000
+      internalID: 3757583344835670617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_26
+      rect:
+        serializedVersion: 2
+        x: 4784
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fff946100d0f3b50800000000000000
+      internalID: 6574988275009322994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_27
+      rect:
+        serializedVersion: 2
+        x: 4968
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f86fd28533fe460800000000000000
+      internalID: 7273088377047912216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_28
+      rect:
+        serializedVersion: 2
+        x: 5152
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d302833998c19f0800000000000000
+      internalID: -496370593522762468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_29
+      rect:
+        serializedVersion: 2
+        x: 5336
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dceaf36ac21ade580800000000000000
+      internalID: -8796197284044886323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceSpear_30
+      rect:
+        serializedVersion: 2
+        x: 5520
+        y: 32
+        width: 160
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4e5a59752623010800000000000000
+      internalID: 1167103381754733819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":55.0},"gridSpriteOffset":{"x":0.0,"y":42.0},"gridSpritePadding":{"x":24.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      IceSpear_0: 8979058451024361324
+      IceSpear_1: 3815569506667002059
+      IceSpear_10: -6089656672019217473
+      IceSpear_11: 1581841946623193193
+      IceSpear_12: -3982839292570566886
+      IceSpear_13: 2169522553560894245
+      IceSpear_14: -4909197309055863126
+      IceSpear_15: -537287300540584265
+      IceSpear_16: -7427490863867088716
+      IceSpear_17: -4258939422205529423
+      IceSpear_18: 5313020565702753560
+      IceSpear_19: -6813022504779847782
+      IceSpear_2: 3815160611814224107
+      IceSpear_20: -7712399586195769169
+      IceSpear_21: 8947752529453183431
+      IceSpear_22: 9130847894958302545
+      IceSpear_23: -6893098050184753216
+      IceSpear_24: -1576068715265184345
+      IceSpear_25: 3757583344835670617
+      IceSpear_26: 6574988275009322994
+      IceSpear_27: 7273088377047912216
+      IceSpear_28: -496370593522762468
+      IceSpear_29: -8796197284044886323
+      IceSpear_3: -5928040959066448495
+      IceSpear_30: 1167103381754733819
+      IceSpear_4: -1667396427840476978
+      IceSpear_5: 4502709088142282760
+      IceSpear_6: -1420514105094114713
+      IceSpear_7: -5418420089164513988
+      IceSpear_8: 3629783685480213125
+      IceSpear_9: -7356654349764613064
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

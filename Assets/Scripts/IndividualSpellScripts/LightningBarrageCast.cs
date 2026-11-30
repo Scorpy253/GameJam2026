@@ -1,19 +1,30 @@
 using UnityEngine;
-
-public class LightningBarrageCast : MonoBehaviour
+public class LightningBarrageCast : MonoBehaviour, SpellInterface
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private GameObject lightningWavePrefab;
+    [SerializeField] private int wavesCount = 8;
+    [SerializeField] private float spawnRadius = 1.5f;
+    public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
-        
-    }
-    public void OnCasting(Vector2 aimDir, float finalDamage, string ownerTag, Transform caster)
-    {
-        
-    }
-    // Update is called once per frame
-    void Update()
-    {
-        
+        Vector2 center = caster != null ? (Vector2)caster.position : (Vector2)transform.position;
+        transform.position = center;
+        transform.rotation = Quaternion.identity;
+        if (lightningWavePrefab != null)
+        {
+            float angleStep = 360f / wavesCount;
+            for (int i = 0; i < wavesCount; i++)
+            {
+                float angleRad = (i * angleStep) * Mathf.Deg2Rad;
+                Vector2 dir = new Vector2(Mathf.Cos(angleRad), Mathf.Sin(angleRad));
+                Vector2 spawnPos = center + dir * spawnRadius;
+                GameObject wave = Instantiate(lightningWavePrefab, spawnPos, Quaternion.identity);
+                if (wave.TryGetComponent(out SpellInterface spell))
+                {
+                    spell.OnCasting(dir, finalDamage * 0.45f, caster, element);
+                }
+            }
+        }
+        SpellHelper.DetachAudio(transform);
+        Destroy(gameObject);
     }
 }

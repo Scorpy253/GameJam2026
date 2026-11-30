@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 76025c7fc58412c4ca10f57503b9212f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6377998953933956063
+    second: cyclone_0
+  - first:
+      213: 2582440890999215342
+    second: cyclone_1
+  - first:
+      213: 2153061013018648718
+    second: cyclone_2
+  - first:
+      213: 3197083685597692904
+    second: cyclone_3
+  - first:
+      213: 3412586698278312354
+    second: cyclone_4
+  - first:
+      213: 925623221603546182
+    second: cyclone_5
+  - first:
+      213: -4692312648011154420
+    second: cyclone_6
+  - first:
+      213: 6894755309318731261
+    second: cyclone_7
+  - first:
+      213: 2425750746630263610
+    second: cyclone_8
+  - first:
+      213: 6491901402028486937
+    second: cyclone_9
+  - first:
+      213: -8402475434452054615
+    second: cyclone_10
+  - first:
+      213: 6700662905542546799
+    second: cyclone_11
+  - first:
+      213: 6298697826872249377
+    second: cyclone_12
+  - first:
+      213: -5299488878409666620
+    second: cyclone_13
+  - first:
+      213: 5593375254925488326
+    second: cyclone_14
+  - first:
+      213: 8169637676977397691
+    second: cyclone_15
+  - first:
+      213: 4018168701866615697
+    second: cyclone_16
+  - first:
+      213: -3005677206847608236
+    second: cyclone_17
+  - first:
+      213: 7794608267280563662
+    second: cyclone_18
+  - first:
+      213: 639946821297826888
+    second: cyclone_19
+  - first:
+      213: 5569126357073148881
+    second: cyclone_20
+  - first:
+      213: -6011637143560463677
+    second: cyclone_21
+  - first:
+      213: -223636912069628292
+    second: cyclone_22
+  - first:
+      213: 3446785507371456278
+    second: cyclone_23
+  - first:
+      213: -1568682223333570826
+    second: cyclone_24
+  - first:
+      213: 6386287954250890287
+    second: cyclone_25
+  - first:
+      213: -6842808708239816136
+    second: cyclone_26
+  - first:
+      213: -2551325052016349571
+    second: cyclone_27
+  - first:
+      213: -8486394309481030083
+    second: cyclone_28
+  - first:
+      213: 1325971172377203473
+    second: cyclone_29
+  - first:
+      213: 6610206985877543030
+    second: cyclone_30
+  - first:
+      213: -4883518502839783107
+    second: cyclone_31
+  - first:
+      213: -5337827939931398941
+    second: cyclone_32
+  - first:
+      213: -8005915676542115753
+    second: cyclone_33
+  - first:
+      213: -8860794897503158499
+    second: cyclone_34
+  - first:
+      213: -1603544608610797670
+    second: cyclone_35
+  - first:
+      213: 4667979120377632620
+    second: cyclone_36
+  - first:
+      213: 3348791128595664991
+    second: cyclone_37
+  - first:
+      213: -6679097036983433903
+    second: cyclone_38
+  - first:
+      213: 5231981979040843740
+    second: cyclone_39
+  - first:
+      213: 6756104938703653072
+    second: cyclone_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cyclone_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3eb0ba144338850800000000000000
+      internalID: 6377998953933956063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_1
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee49379de4ca6d320800000000000000
+      internalID: 2582440890999215342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_2
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8028bc759531ed10800000000000000
+      internalID: 2153061013018648718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_3
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e34f355ca25e5c20800000000000000
+      internalID: 3197083685597692904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_4
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a91a1c7581fb5f20800000000000000
+      internalID: 3412586698278312354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_5
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64438877a6978dc00800000000000000
+      internalID: 925623221603546182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_6
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cf830f18e81eeb0800000000000000
+      internalID: -4692312648011154420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_7
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df57e218c671faf50800000000000000
+      internalID: 6894755309318731261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_8
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33198ea37ff9a120800000000000000
+      internalID: 2425750746630263610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_9
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911b4c8fdedd71a50800000000000000
+      internalID: 6491901402028486937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_10
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad0a8f4c19646b80800000000000000
+      internalID: -8402475434452054615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_11
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65108439698dfc50800000000000000
+      internalID: 6700662905542546799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_12
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cce363d48796750800000000000000
+      internalID: 6298697826872249377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_13
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf224761fe6476b0800000000000000
+      internalID: -5299488878409666620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyclone_14
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 10
+        width: 157
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c03b4dc829af9d40800000000000000
+      internalID: 5593375254925488326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":157.0,"y":91.0},"gridSpriteOffset":{"x":0.0,"y":20.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cyclone_0: 6377998953933956063
+      cyclone_1: 2582440890999215342
+      cyclone_10: -8402475434452054615
+      cyclone_11: 6700662905542546799
+      cyclone_12: 6298697826872249377
+      cyclone_13: -5299488878409666620
+      cyclone_14: 5593375254925488326
+      cyclone_2: 2153061013018648718
+      cyclone_3: 3197083685597692904
+      cyclone_4: 3412586698278312354
+      cyclone_5: 925623221603546182
+      cyclone_6: -4692312648011154420
+      cyclone_7: 6894755309318731261
+      cyclone_8: 2425750746630263610
+      cyclone_9: 6491901402028486937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

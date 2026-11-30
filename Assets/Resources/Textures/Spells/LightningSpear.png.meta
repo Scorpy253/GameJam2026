@@ -1,0 +1,957 @@
+fileFormatVersion: 2
+guid: 7a419ec99a4c84d489069a1ac5521f1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1911875519358687235
+    second: LightningSpear_0
+  - first:
+      213: 8107530697929240341
+    second: LightningSpear_1
+  - first:
+      213: -479402501843864578
+    second: LightningSpear_2
+  - first:
+      213: 978511960311279913
+    second: LightningSpear_3
+  - first:
+      213: -7818344733790850911
+    second: LightningSpear_4
+  - first:
+      213: -6489372002718089542
+    second: LightningSpear_5
+  - first:
+      213: 2210833771871919348
+    second: LightningSpear_6
+  - first:
+      213: 7627390127668134726
+    second: LightningSpear_7
+  - first:
+      213: 8438220171036958739
+    second: LightningSpear_8
+  - first:
+      213: -6238469260617325060
+    second: LightningSpear_9
+  - first:
+      213: 5848824369910891100
+    second: LightningSpear_10
+  - first:
+      213: 3705635581275037813
+    second: LightningSpear_11
+  - first:
+      213: -5974637492515004258
+    second: LightningSpear_12
+  - first:
+      213: -3659723248108826722
+    second: LightningSpear_13
+  - first:
+      213: 7338014771325008129
+    second: LightningSpear_14
+  - first:
+      213: 2650023406343699946
+    second: LightningSpear_15
+  - first:
+      213: -6253842011731391859
+    second: LightningSpear_16
+  - first:
+      213: -2944670983557951889
+    second: LightningSpear_17
+  - first:
+      213: 3689767480222320482
+    second: LightningSpear_18
+  - first:
+      213: 379885667957955076
+    second: LightningSpear_19
+  - first:
+      213: -6823496688733415232
+    second: LightningSpear_20
+  - first:
+      213: -8980159151302156535
+    second: LightningSpear_21
+  - first:
+      213: -4695746058979406788
+    second: LightningSpear_22
+  - first:
+      213: 4965914166151284873
+    second: LightningSpear_23
+  - first:
+      213: -4164382772046442424
+    second: LightningSpear_24
+  - first:
+      213: -5351481380890403708
+    second: LightningSpear_25
+  - first:
+      213: -7715217032514855913
+    second: LightningSpear_26
+  - first:
+      213: 7120472510378478725
+    second: LightningSpear_27
+  - first:
+      213: 6145583821013867264
+    second: LightningSpear_28
+  - first:
+      213: 1054304322228578164
+    second: LightningSpear_29
+  - first:
+      213: -212660259815128242
+    second: LightningSpear_30
+  - first:
+      213: -6086594510525067379
+    second: LightningSpear_31
+  - first:
+      213: 7320302116193367129
+    second: LightningSpear_32
+  - first:
+      213: 174816462477634436
+    second: LightningSpear_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LightningSpear_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308d322c7a8588a10800000000000000
+      internalID: 1911875519358687235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_1
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fa5a7d63cb38070800000000000000
+      internalID: 8107530697929240341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3b92de6f1d859f0800000000000000
+      internalID: -479402501843864578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_3
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92133da817f549d00800000000000000
+      internalID: 978511960311279913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_4
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0b9d253e8af7390800000000000000
+      internalID: -7818344733790850911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_5
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe7f92bb8e11f5a0800000000000000
+      internalID: -6489372002718089542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_6
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcdcdd1a957eae10800000000000000
+      internalID: 2210833771871919348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_7
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6430bf2d8eee9d960800000000000000
+      internalID: 7627390127668134726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_8
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310a137b9849a1570800000000000000
+      internalID: 8438220171036958739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_9
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5e5b2a2418c69a0800000000000000
+      internalID: -6238469260617325060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_10
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52cf2aa6c23b2150800000000000000
+      internalID: 5848824369910891100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_11
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57062f88def0d6330800000000000000
+      internalID: 3705635581275037813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_12
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90a9e40bd2d51da0800000000000000
+      internalID: -5974637492515004258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_13
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f0c3c881d063dc0800000000000000
+      internalID: -3659723248108826722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_14
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10975695e8dd5d560800000000000000
+      internalID: 7338014771325008129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_15
+      rect:
+        serializedVersion: 2
+        x: 2760
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed36956f36c6c420800000000000000
+      internalID: 2650023406343699946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_16
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a065913d3e539a0800000000000000
+      internalID: -6253842011731391859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_17
+      rect:
+        serializedVersion: 2
+        x: 3128
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ec0ac875d6227d0800000000000000
+      internalID: -2944670983557951889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_18
+      rect:
+        serializedVersion: 2
+        x: 3312
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267807a59ffa43330800000000000000
+      internalID: 3689767480222320482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_19
+      rect:
+        serializedVersion: 2
+        x: 3496
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a55e59000a54500800000000000000
+      internalID: 379885667957955076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_20
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c89dfdf9e11e41a0800000000000000
+      internalID: -6823496688733415232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_21
+      rect:
+        serializedVersion: 2
+        x: 3864
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f5920b4d0106380800000000000000
+      internalID: -8980159151302156535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_22
+      rect:
+        serializedVersion: 2
+        x: 4048
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c8717a6db55deb0800000000000000
+      internalID: -4695746058979406788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_23
+      rect:
+        serializedVersion: 2
+        x: 4232
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9880782af987ae440800000000000000
+      internalID: 4965914166151284873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_24
+      rect:
+        serializedVersion: 2
+        x: 4416
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8405a63cee32536c0800000000000000
+      internalID: -4164382772046442424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_25
+      rect:
+        serializedVersion: 2
+        x: 4600
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c19e59908bbb5b0800000000000000
+      internalID: -5351481380890403708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_26
+      rect:
+        serializedVersion: 2
+        x: 4784
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c98e36cfa0ee490800000000000000
+      internalID: -7715217032514855913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_27
+      rect:
+        serializedVersion: 2
+        x: 4968
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c0b06b50001d260800000000000000
+      internalID: 7120472510378478725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_28
+      rect:
+        serializedVersion: 2
+        x: 5152
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b5becacef794550800000000000000
+      internalID: 6145583821013867264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_29
+      rect:
+        serializedVersion: 2
+        x: 5336
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477e793f134a1ae00800000000000000
+      internalID: 1054304322228578164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_30
+      rect:
+        serializedVersion: 2
+        x: 5520
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4380e3de9a7c0df0800000000000000
+      internalID: -212660259815128242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningSpear_31
+      rect:
+        serializedVersion: 2
+        x: 5704
+        y: 24
+        width: 181
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f8f447a82188ba0800000000000000
+      internalID: -6086594510525067379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":181.0,"y":80.0},"gridSpriteOffset":{"x":0.0,"y":25.0},"gridSpritePadding":{"x":3.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LightningSpear_0: 1911875519358687235
+      LightningSpear_1: 8107530697929240341
+      LightningSpear_10: 5848824369910891100
+      LightningSpear_11: 3705635581275037813
+      LightningSpear_12: -5974637492515004258
+      LightningSpear_13: -3659723248108826722
+      LightningSpear_14: 7338014771325008129
+      LightningSpear_15: 2650023406343699946
+      LightningSpear_16: -6253842011731391859
+      LightningSpear_17: -2944670983557951889
+      LightningSpear_18: 3689767480222320482
+      LightningSpear_19: 379885667957955076
+      LightningSpear_2: -479402501843864578
+      LightningSpear_20: -6823496688733415232
+      LightningSpear_21: -8980159151302156535
+      LightningSpear_22: -4695746058979406788
+      LightningSpear_23: 4965914166151284873
+      LightningSpear_24: -4164382772046442424
+      LightningSpear_25: -5351481380890403708
+      LightningSpear_26: -7715217032514855913
+      LightningSpear_27: 7120472510378478725
+      LightningSpear_28: 6145583821013867264
+      LightningSpear_29: 1054304322228578164
+      LightningSpear_3: 978511960311279913
+      LightningSpear_30: -212660259815128242
+      LightningSpear_31: -6086594510525067379
+      LightningSpear_4: -7818344733790850911
+      LightningSpear_5: -6489372002718089542
+      LightningSpear_6: 2210833771871919348
+      LightningSpear_7: 7627390127668134726
+      LightningSpear_8: 8438220171036958739
+      LightningSpear_9: -6238469260617325060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

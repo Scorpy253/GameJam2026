@@ -1,0 +1,699 @@
+fileFormatVersion: 2
+guid: 25841cdf32ac0af48a82086927b4e654
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7334645721200308421
+    second: lightning storm_0
+  - first:
+      213: 7479325322926978944
+    second: lightning storm_1
+  - first:
+      213: 1781957627968251863
+    second: lightning storm_2
+  - first:
+      213: -6533102824306765083
+    second: lightning storm_3
+  - first:
+      213: -1286658164736881648
+    second: lightning storm_4
+  - first:
+      213: 294321236850090247
+    second: lightning storm_5
+  - first:
+      213: 552643737257961667
+    second: lightning storm_6
+  - first:
+      213: 2297416218128762117
+    second: lightning storm_7
+  - first:
+      213: -1856006636807449450
+    second: lightning storm_8
+  - first:
+      213: -3275871001178519929
+    second: lightning storm_9
+  - first:
+      213: 6123738281314859157
+    second: lightning storm_10
+  - first:
+      213: -5606264364824675666
+    second: lightning storm_11
+  - first:
+      213: 2789833558222600318
+    second: lightning storm_12
+  - first:
+      213: -2849217044414238248
+    second: lightning storm_13
+  - first:
+      213: 2120293288918691343
+    second: lightning storm_14
+  - first:
+      213: 8765836707160982564
+    second: lightning storm_15
+  - first:
+      213: 3009578130785048943
+    second: lightning storm_16
+  - first:
+      213: -6290180347367553899
+    second: lightning storm_17
+  - first:
+      213: -412325692135380311
+    second: lightning storm_18
+  - first:
+      213: -8466860886276799159
+    second: lightning storm_19
+  - first:
+      213: 8374585292320779921
+    second: lightning storm_20
+  - first:
+      213: -979231874352154600
+    second: lightning storm_21
+  - first:
+      213: -8014103334616821621
+    second: lightning storm_22
+  - first:
+      213: 3914017196182380824
+    second: lightning storm_23
+  - first:
+      213: -6613630726375030599
+    second: lightning storm_24
+  - first:
+      213: -6318054759186538625
+    second: lightning storm_25
+  - first:
+      213: 7714573512972580720
+    second: lightning storm_26
+  - first:
+      213: 3000720152922871915
+    second: lightning storm_27
+  - first:
+      213: 2773932450343693182
+    second: lightning storm_28
+  - first:
+      213: 2853011951128235476
+    second: lightning storm_29
+  - first:
+      213: -2794249152296660239
+    second: lightning storm_30
+  - first:
+      213: -2086901391667973550
+    second: lightning storm_31
+  - first:
+      213: -7528748027254306312
+    second: lightning storm_32
+  - first:
+      213: -332924290404040439
+    second: lightning storm_33
+  - first:
+      213: -3276898295328095989
+    second: lightning storm_34
+  - first:
+      213: -7280732654133406999
+    second: lightning storm_35
+  - first:
+      213: -6699371690823842525
+    second: lightning storm_36
+  - first:
+      213: 1686147466018142373
+    second: lightning storm_37
+  - first:
+      213: -8884202431089300708
+    second: lightning storm_38
+  - first:
+      213: -1561052573749310080
+    second: lightning storm_39
+  - first:
+      213: -7801260307813969627
+    second: lightning storm_40
+  - first:
+      213: 8052587782971231110
+    second: lightning storm_41
+  - first:
+      213: -1842350639836207379
+    second: lightning storm_42
+  - first:
+      213: 6132364534782921401
+    second: lightning storm_43
+  - first:
+      213: 3211413332939009960
+    second: lightning storm_44
+  - first:
+      213: 4559369010222637793
+    second: lightning storm_45
+  - first:
+      213: 8470969051145084520
+    second: lightning storm_46
+  - first:
+      213: 7286411078294312966
+    second: lightning storm_47
+  - first:
+      213: 8396026178777837925
+    second: lightning storm_48
+  - first:
+      213: -93628775414422798
+    second: lightning storm_49
+  - first:
+      213: 6086903866283540681
+    second: lightning storm_50
+  - first:
+      213: -5567771789140294198
+    second: lightning storm_51
+  - first:
+      213: 804918729386188553
+    second: lightning storm_52
+  - first:
+      213: 7788580282733770989
+    second: lightning storm_53
+  - first:
+      213: -3583250141322468835
+    second: lightning storm_54
+  - first:
+      213: -4790745161898771217
+    second: lightning storm_55
+  - first:
+      213: -5357753603554816437
+    second: lightning storm_56
+  - first:
+      213: -6854033622096405264
+    second: lightning storm_57
+  - first:
+      213: -7604573769019751947
+    second: lightning storm_58
+  - first:
+      213: -2081149734349559461
+    second: lightning storm_59
+  - first:
+      213: -4948091140295590615
+    second: lightning storm_60
+  - first:
+      213: 4491548598103021287
+    second: lightning storm_61
+  - first:
+      213: 469156655480930412
+    second: lightning storm_62
+  - first:
+      213: 8532096109250000710
+    second: lightning storm_63
+  - first:
+      213: -5143289916621204846
+    second: lightning storm_64
+  - first:
+      213: 3568332811548129996
+    second: lightning storm_65
+  - first:
+      213: 1451425985207246836
+    second: lightning storm_66
+  - first:
+      213: -4691770355188976716
+    second: lightning storm_67
+  - first:
+      213: 193591991954498309
+    second: lightning storm_68
+  - first:
+      213: -1402194618673351696
+    second: lightning storm_69
+  - first:
+      213: -7515554306491649
+    second: lightning storm_70
+  - first:
+      213: 3188605673114200966
+    second: lightning storm_71
+  - first:
+      213: -454444747522317197
+    second: lightning storm_72
+  - first:
+      213: -780017163334598950
+    second: lightning storm_73
+  - first:
+      213: 6923924678867801774
+    second: lightning storm_74
+  - first:
+      213: -3597085409490433407
+    second: lightning storm_75
+  - first:
+      213: 7600532310289728396
+    second: lightning storm_76
+  - first:
+      213: -8506366664616607465
+    second: lightning storm_77
+  - first:
+      213: -8844047529172417113
+    second: lightning storm_78
+  - first:
+      213: 3627329125962006988
+    second: lightning storm_79
+  - first:
+      213: -8988356648446126682
+    second: lightning storm_80
+  - first:
+      213: 5845435385133198808
+    second: lightning storm_81
+  - first:
+      213: -212444005927991726
+    second: lightning storm_82
+  - first:
+      213: 4142501188252390290
+    second: lightning storm_83
+  - first:
+      213: -9066589797462045134
+    second: lightning storm_84
+  - first:
+      213: -4953253012727941391
+    second: lightning storm_85
+  - first:
+      213: 4867025154161860665
+    second: lightning storm_86
+  - first:
+      213: 4474457797162708478
+    second: lightning storm_87
+  - first:
+      213: 1213620987919289842
+    second: lightning storm_88
+  - first:
+      213: -6706176984420762261
+    second: lightning storm_89
+  - first:
+      213: -3457176307680673351
+    second: lightning storm_90
+  - first:
+      213: -3464429495611503870
+    second: lightning storm_91
+  - first:
+      213: 570909225609190992
+    second: lightning storm_92
+  - first:
+      213: -4957755724276176381
+    second: lightning storm_93
+  - first:
+      213: -5284871294379392716
+    second: lightning storm_94
+  - first:
+      213: 8431356573704449062
+    second: lightning storm_95
+  - first:
+      213: -5822151548926107755
+    second: lightning storm_96
+  - first:
+      213: -5864095746287803042
+    second: lightning storm_97
+  - first:
+      213: 7587111680375426595
+    second: lightning storm_98
+  - first:
+      213: 1250967110568749246
+    second: lightning storm_99
+  - first:
+      213: 5228504948494074011
+    second: lightning storm_100
+  - first:
+      213: -7149877303976711174
+    second: lightning storm_101
+  - first:
+      213: -3839659470822755838
+    second: lightning storm_102
+  - first:
+      213: 4816576382924134123
+    second: lightning storm_103
+  - first:
+      213: -2664280892295896530
+    second: lightning storm_104
+  - first:
+      213: 2242745221694674031
+    second: lightning storm_105
+  - first:
+      213: 8644172572502879139
+    second: lightning storm_106
+  - first:
+      213: 8097093189990925842
+    second: lightning storm_107
+  - first:
+      213: 3846573947031513259
+    second: lightning storm_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lightning storm_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0bb7d3c65e9c560800000000000000
+      internalID: 7334645721200308421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_1
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08775a801c6ebc760800000000000000
+      internalID: 7479325322926978944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_2
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d768db7509cab810800000000000000
+      internalID: 1781957627968251863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2181c5891c555a0800000000000000
+      internalID: -6533102824306765083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_4
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c8087573fd42ee0800000000000000
+      internalID: -1286658164736881648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_5
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701ad440b93a51400800000000000000
+      internalID: 294321236850090247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_6
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8ea9e0d826ba700800000000000000
+      internalID: 552643737257961667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_7
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50549cec0ef02ef10800000000000000
+      internalID: 2297416218128762117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_8
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69413502cc32e36e0800000000000000
+      internalID: -1856006636807449450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_9
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78640c44ea4c982d0800000000000000
+      internalID: -3275871001178519929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightning storm_10
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 181
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598bb3b9583ebf450800000000000000
+      internalID: 6123738281314859157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":181.0,"y":129.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      lightning storm_0: 7334645721200308421
+      lightning storm_1: 7479325322926978944
+      lightning storm_10: 6123738281314859157
+      lightning storm_2: 1781957627968251863
+      lightning storm_3: -6533102824306765083
+      lightning storm_4: -1286658164736881648
+      lightning storm_5: 294321236850090247
+      lightning storm_6: 552643737257961667
+      lightning storm_7: 2297416218128762117
+      lightning storm_8: -1856006636807449450
+      lightning storm_9: -3275871001178519929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

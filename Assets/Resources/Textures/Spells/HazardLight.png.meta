@@ -1,0 +1,502 @@
+fileFormatVersion: 2
+guid: 502c91869b9326e489c1ca855e370000
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6747258413562198441
+    second: HazardLight_0
+  - first:
+      213: 7069090481141781525
+    second: HazardLight_1
+  - first:
+      213: 3074545015671572930
+    second: HazardLight_2
+  - first:
+      213: 1166049741131651213
+    second: HazardLight_3
+  - first:
+      213: 4363237005328776060
+    second: HazardLight_4
+  - first:
+      213: -1157342938409734333
+    second: HazardLight_5
+  - first:
+      213: 4297408180116257457
+    second: HazardLight_6
+  - first:
+      213: 6290784737169373832
+    second: HazardLight_7
+  - first:
+      213: 1112537479738072595
+    second: HazardLight_8
+  - first:
+      213: 7791865643649329231
+    second: HazardLight_9
+  - first:
+      213: -7965136705322348713
+    second: HazardLight_10
+  - first:
+      213: 3986864942615774722
+    second: HazardLight_11
+  - first:
+      213: -4364491103271470547
+    second: HazardLight_12
+  - first:
+      213: 8682794885950611828
+    second: HazardLight_13
+  - first:
+      213: -5237772292787562417
+    second: HazardLight_14
+  - first:
+      213: 9183143530758972888
+    second: HazardLight_15
+  - first:
+      213: 3300815831235953409
+    second: HazardLight_16
+  - first:
+      213: -7411370827688893742
+    second: HazardLight_17
+  - first:
+      213: -6875244587042825017
+    second: HazardLight_18
+  - first:
+      213: 823967948569888166
+    second: HazardLight_19
+  - first:
+      213: 3545214710052314793
+    second: HazardLight_20
+  - first:
+      213: 782451911603450028
+    second: HazardLight_21
+  - first:
+      213: 493773709232653187
+    second: HazardLight_22
+  - first:
+      213: 4467911791406769084
+    second: HazardLight_23
+  - first:
+      213: 1168958211656047242
+    second: HazardLight_24
+  - first:
+      213: -6212911234903334838
+    second: HazardLight_25
+  - first:
+      213: -3493746301870184162
+    second: HazardLight_26
+  - first:
+      213: 2916967588251450816
+    second: HazardLight_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HazardLight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9f32457c313ad50800000000000000
+      internalID: 6747258413562198441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5141d85c6547a1260800000000000000
+      internalID: 7069090481141781525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c94d01f66afaaa20800000000000000
+      internalID: 3074545015671572930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_3
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d889692cf04ae2010800000000000000
+      internalID: 1166049741131651213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_4
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bf57d50f45d8c30800000000000000
+      internalID: 4363237005328776060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_5
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fe7c8baba40ffe0800000000000000
+      internalID: -1157342938409734333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_6
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baffae98f573ab30800000000000000
+      internalID: 4297408180116257457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_7
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88afd61736b5d4750800000000000000
+      internalID: 6290784737169373832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_8
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e981f71f6807f00800000000000000
+      internalID: 1112537479738072595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_9
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48e9431584422c60800000000000000
+      internalID: 7791865643649329231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_10
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f06db1e56267190800000000000000
+      internalID: -7965136705322348713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_11
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2064210ca80345730800000000000000
+      internalID: 3986864942615774722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HazardLight_12
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1
+        width: 54
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ab62437763e63c0800000000000000
+      internalID: -4364491103271470547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":54.0,"y":103.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      HazardLight_0: 6747258413562198441
+      HazardLight_1: 7069090481141781525
+      HazardLight_10: -7965136705322348713
+      HazardLight_11: 3986864942615774722
+      HazardLight_12: -4364491103271470547
+      HazardLight_2: 3074545015671572930
+      HazardLight_3: 1166049741131651213
+      HazardLight_4: 4363237005328776060
+      HazardLight_5: -1157342938409734333
+      HazardLight_6: 4297408180116257457
+      HazardLight_7: 6290784737169373832
+      HazardLight_8: 1112537479738072595
+      HazardLight_9: 7791865643649329231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

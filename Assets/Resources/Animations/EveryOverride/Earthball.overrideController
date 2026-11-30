@@ -9,5 +9,9 @@ AnimatorOverrideController:
   m_Name: Earthball
   m_Controller: {fileID: 9100000, guid: dd137d2038dc2ff4bbda06998defe217, type: 2}
   m_Clips:
-  - m_OriginalClip: {fileID: 7400000, guid: 835718a834ea4264dbd04694faf56fba, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: c572bf7c6556b9c429206d02b214bed0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1390441c2bb40e640af863445f6ac5f0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 20788ec93f04daa459b4215f0a8226f9, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d31194d8fb02aa545a320083bfdea03c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9b600d00e97f134428b3bba9478e6ce1, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a3f0c6c366a20844d99ab6424d66dc73, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 77faf7b8bd6d169409bc5f58ce3a4382, type: 2}

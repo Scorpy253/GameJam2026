@@ -1,19 +1,51 @@
 using UnityEngine;
-
-public class LavaPoolCast : MonoBehaviour
+public class LavaPoolCast : MonoBehaviour, SpellInterface
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private float tickDamage;
+    private float duration = 15f;
+    private float tickTimer;
+    private bool isDying = false;
+    private Animator anim;
+    private SpellsList.Element elem;
+    public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
-        
+        tickDamage = finalDamage * 0.9f;
+        anim = GetComponent<Animator>();
+        transform.rotation = Quaternion.identity;
+        elem = element;
+        Transform nearest = SpellHelper.FindNearestEnemy(caster.position, 12f, LayerMask.GetMask("Enemies"));
+        if (nearest != null)
+        {
+            transform.position = nearest.position;
+        }
     }
-    public void OnCasting(Vector2 aimDir, float finalDamage, string ownerTag, Transform caster)
-    {
-        
-    }
-    // Update is called once per frame
     void Update()
     {
-        
+        if (isDying) return;
+        tickTimer += Time.deltaTime;
+        if (tickTimer >= 1f)
+        {
+            tickTimer = 0f;
+            Transform[] enemies = SpellHelper.FindEnemiesInRadius(transform.position,5f, LayerMask.GetMask("Enemies"));
+            for (int i = 0; i < enemies.Length; i++)
+            {
+                if (enemies[i].TryGetComponent(out EnemyAI ai))
+                {
+                    ai.TakeDamage(tickDamage, elem);
+                }
+            }
+        }
+        duration -= Time.deltaTime;
+        if (duration <= 0f)
+        {
+            isDying = true;
+            if (anim != null) anim.SetBool("Died", true);
+            else DestroyMe();
+        }
+    }
+    void DestroyMe()
+    {
+        SpellHelper.DetachAudio(transform);
+        Destroy(gameObject);
     }
 }

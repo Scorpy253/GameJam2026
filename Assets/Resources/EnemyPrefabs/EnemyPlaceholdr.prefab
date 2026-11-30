@@ -82,7 +82,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 28509137
-  m_SortingLayer: 3
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
@@ -112,6 +112,7 @@ MonoBehaviour:
   EnemyElement: 
   spdMulti: 0
   dmgMulti: 0
+  hpMulti: 0
 --- !u!58 &-4795860606323227362
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -172,7 +173,7 @@ Rigidbody2D:
     serializedVersion: 2
     m_Bits: 0
   m_Interpolate: 0
-  m_SleepingMode: 1
+  m_SleepingMode: 0
   m_CollisionDetection: 0
   m_Constraints: 4
 --- !u!58 &-2197120477111093719

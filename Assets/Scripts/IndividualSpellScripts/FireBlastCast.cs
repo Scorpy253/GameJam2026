@@ -1,19 +1,41 @@
 using UnityEngine;
 
-public class FireBlastCast : MonoBehaviour
+public class FireBlastCast : MonoBehaviour, SpellInterface
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private float damage;
+    private Vector2 dir;
+    private Transform casterRef;
+    private Animator anim;
+    private SpellsList.Element element1;
+    public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
-        
+        damage = finalDamage;
+        casterRef = caster;
+        anim = GetComponent<Animator>();
+        dir = SpellHelper.AutoAimTransform(transform, caster.position, aimDir, 8f, LayerMask.GetMask("Enemies"));
+        element1 = element;
     }
-    public void OnCasting(Vector2 aimDir, float finalDamage, string ownerTag, Transform caster)
+
+    public void DealDamage()
     {
-        
+        Transform[] enemies = SpellHelper.FindEnemiesInCone(casterRef.position, dir, 4f, 60f, LayerMask.GetMask("Enemies"));
+        for (int i = 0; i < enemies.Length; i++)
+        {
+            if (enemies[i].TryGetComponent(out EnemyAI ai))
+            {
+                ai.TakeDamage(damage, element1);
+            }
+            
+        }
+        if (casterRef.TryGetComponent(out Rigidbody2D rb))
+        {
+            rb.AddForce(-dir * 12f, ForceMode2D.Impulse);
+        }
+        anim.SetBool("Died", true);
     }
-    // Update is called once per frame
-    void Update()
+    void DestroyMe()
     {
-        
+        SpellHelper.DetachAudio(transform);
+        Destroy(gameObject);
     }
 }

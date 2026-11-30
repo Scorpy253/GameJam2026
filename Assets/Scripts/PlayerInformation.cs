@@ -1,12 +1,13 @@
 using UnityEngine;
 using System.Collections.Generic;
-
+using System.Collections;
+using UnityEngine.SceneManagement;
 public class PlayerInformation : MonoBehaviour
 {
-    public int BaseHP = 10;
-    public float MVSPD = 10;
+    public int BaseHP = 100;
+    public int MaxHP = 100;
+    public float MVSPD = 2f;
     public int BaseDMG = 10;
-    public int cdrLevel = 0;
     public int totalGold = 0;
     public int Firecoin = 0;
     public int Watercoin = 0;
@@ -17,16 +18,24 @@ public class PlayerInformation : MonoBehaviour
     private int startingHP;
     private float startingSpeed;
     private int startingDmg;
-    public SpellsList.Element CurrentArenaElement = SpellsList.Element.Wind;
-    public void SetArenaElement(SpellsList.Element newElement)
+    private bool HasCrystalGuard = false;
+    private bool HasWindCushion = false;
+    private GameObject HCG;
+    private GameObject HWC;
+    [SerializeField] private GameObject youDiedCanvas;
+    private AudioSource audio;
+    private bool isDead = false;
+    private void OnDrawGizmosSelected()
     {
-        CurrentArenaElement = newElement;
+        Gizmos.color = new Color(1f, 0.25f, 0.25f, 0.85f);
+        Gizmos.DrawWireSphere(transform.position, 4f);
     }
     void Awake()
     {
         startingHP = BaseHP;
         startingSpeed = MVSPD;
         startingDmg = BaseDMG;
+        audio = GetComponent<AudioSource>();
     }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -41,9 +50,10 @@ public class PlayerInformation : MonoBehaviour
     public void LoadFromSave()
     {
         SaveData data = SaveSystem.Load();
-        BaseHP = startingHP + (data.hpLevel * 5);
+        BaseHP = startingHP + (data.hpLevel * 10);
+        MaxHP = BaseHP;
         MVSPD = startingSpeed + (data.speedLevel * 0.5f);
-        BaseDMG = startingDmg + (data.dmgLevel * 2);
+        BaseDMG = startingDmg + (data.dmgLevel * 3);
         totalGold = data.totalGold;
         Firecoin = data.Firecoin;
         Watercoin = data.Watercoin;
@@ -69,7 +79,7 @@ public class PlayerInformation : MonoBehaviour
         currentSpells.Add(newEquip);
         SaveCurrentData();
     }
-    private void SaveCurrentData()
+    public void SaveCurrentData()
     {
         SaveData data = SaveSystem.Load();
         data.totalGold = totalGold;
@@ -81,9 +91,72 @@ public class PlayerInformation : MonoBehaviour
         data.equippedSpells = new List<EquippedSpells>(currentSpells);
         SaveSystem.Save(data);
     }
-    public void TakeDamage(int totalDmg)
+    public void ApplyCG(GameObject CG)
     {
+        HCG = CG;
+        HasCrystalGuard = true;
+    }
+    public void ApplyWC(GameObject WC)
+    {
+        HWC = WC;
+        HasWindCushion = true;
+    }
+    public void TakeDamage(int totalDmg, Transform hitter)
+    {
+        if (isDead) return;
 
+        if (HasCrystalGuard)
+        {
+            if (HCG != null && HCG.GetComponent<CrystalGuardCast>().AbsorbHit(hitter))
+            {
+                return;
+            }
+            else
+            {
+                HCG = null;
+                HasCrystalGuard = false;
+            }
+        }
+
+        if (HasWindCushion)
+        {
+            if (HWC != null)
+            {
+                HWC.GetComponent<WindCushionCast>().TriggerCushion();
+                HWC = null;
+                HasWindCushion = false;
+                return;
+            }
+        }
+        Debug.Log($"[TakeDamage] Frame: {Time.frameCount} | Damage: {totalDmg} | HP Before: {BaseHP} | Attacker: {hitter.name}");
+        BaseHP = Mathf.Max(0, BaseHP - totalDmg);
+        PlayerHUDUI.UpdateHealth(BaseHP, MaxHP);
+        audio.Play();
+        if (BaseHP <= 0)
+            Endgame();
+    }
+
+    public void Endgame()
+    {
+        if (isDead) return;
+        isDead = true;
+        GameTimer.Instance?.StopTimer();
+        StartCoroutine(EndgameRoutine());
+    }
+
+    private IEnumerator EndgameRoutine()
+    {
+        if (youDiedCanvas != null)
+            youDiedCanvas.SetActive(true);
+        SaveCurrentData();
+        Time.timeScale = 0f;
+        yield return new WaitForSecondsRealtime(3.5f);
+        Time.timeScale = 1f;
+        AudioListener.pause = false;
+        if (MenuAnimationManager.instance != null)
+            MenuAnimationManager.instance.FadeToScene("MainMenu");
+        else
+            SceneManager.LoadScene("MainMenu");
     }
 }
 [System.Serializable]
@@ -96,6 +169,7 @@ public class EquippedSpells
     public SpellsList.Arrow[] SpellArrow;
     public float SpellCooldown;
     public bool ignored;
+    public SpellsList.Element SpellElement;
     public EquippedSpells(SpellsList data, int slot)
     {
         SpellName = data.spellName;
@@ -104,6 +178,7 @@ public class EquippedSpells
         SpellSlot = slot;
         SpellArrow = data.sequence.ToArray();
         SpellCooldown = data.spellCooldown;
+        SpellElement = data.element;
         ignored = data.Ignore;
     }
 }

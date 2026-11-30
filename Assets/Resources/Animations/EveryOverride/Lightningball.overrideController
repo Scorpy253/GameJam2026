@@ -9,5 +9,9 @@ AnimatorOverrideController:
   m_Name: Lightningball
   m_Controller: {fileID: 9100000, guid: dd137d2038dc2ff4bbda06998defe217, type: 2}
   m_Clips:
-  - m_OriginalClip: {fileID: 7400000, guid: 835718a834ea4264dbd04694faf56fba, type: 2}
-    m_OverrideClip: {fileID: 7400000, guid: c572bf7c6556b9c429206d02b214bed0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1390441c2bb40e640af863445f6ac5f0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ed2d50b011c44ad4088b58b563c16728, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d31194d8fb02aa545a320083bfdea03c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 246cf0c4bc553d84b8dcec42c1d13eb7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a3f0c6c366a20844d99ab6424d66dc73, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2c418f5ed1578214baa43d35b98c8ee9, type: 2}

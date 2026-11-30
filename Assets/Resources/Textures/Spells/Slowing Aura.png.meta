@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: c9179d7582d9717469ef7587b20096df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6348407970231144234
+    second: Slowing Aura_0
+  - first:
+      213: -4465770561526867232
+    second: Slowing Aura_1
+  - first:
+      213: -3858315440214620439
+    second: Slowing Aura_2
+  - first:
+      213: 4639426948101690239
+    second: Slowing Aura_3
+  - first:
+      213: -6331370830531141294
+    second: Slowing Aura_4
+  - first:
+      213: 8341571959188862192
+    second: Slowing Aura_5
+  - first:
+      213: 8294210597395131343
+    second: Slowing Aura_6
+  - first:
+      213: 4619486112097409948
+    second: Slowing Aura_7
+  - first:
+      213: -5800655628791453959
+    second: Slowing Aura_8
+  - first:
+      213: -6769002722520423707
+    second: Slowing Aura_9
+  - first:
+      213: 5092069077800798308
+    second: Slowing Aura_10
+  - first:
+      213: -184537779452162969
+    second: Slowing Aura_11
+  - first:
+      213: -3592694807188651066
+    second: Slowing Aura_12
+  - first:
+      213: -8869341603152362432
+    second: Slowing Aura_13
+  - first:
+      213: 1991960655446371222
+    second: Slowing Aura_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slowing Aura_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 49
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d03d1d169ce5e7a0800000000000000
+      internalID: -6348407970231144234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_1
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 46
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea5bcfb5556602c0800000000000000
+      internalID: -4465770561526867232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_2
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 44
+        width: 51
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e64a92ac82847ac0800000000000000
+      internalID: -3858315440214620439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_3
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 42
+        width: 61
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73d9f28a3e826040800000000000000
+      internalID: 4639426948101690239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_4
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 42
+        width: 51
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251ebe056c37228a0800000000000000
+      internalID: -6331370830531141294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_5
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 39
+        width: 63
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4bfc7508733c370800000000000000
+      internalID: 8341571959188862192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_6
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 36
+        width: 73
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb640ef794fa1370800000000000000
+      internalID: 8294210597395131343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_7
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 39
+        width: 63
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b9a64d426bb1040800000000000000
+      internalID: 4619486112097409948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_8
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 34
+        width: 77
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6e385507eef7fa0800000000000000
+      internalID: -5800655628791453959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_9
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 10
+        width: 162
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2a48833ebaf02a0800000000000000
+      internalID: -6769002722520423707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_10
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 31
+        width: 87
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468411ae8d9aaa640800000000000000
+      internalID: 5092069077800798308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_11
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 27
+        width: 98
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c4d180ed3607df0800000000000000
+      internalID: -184537779452162969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_12
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 27
+        width: 98
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c341279b1f242ec0800000000000000
+      internalID: -3592694807188651066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_13
+      rect:
+        serializedVersion: 2
+        x: 2394
+        y: 27
+        width: 98
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0448280cdc4c9e480800000000000000
+      internalID: -8869341603152362432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slowing Aura_14
+      rect:
+        serializedVersion: 2
+        x: 2575
+        y: 27
+        width: 98
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b6f6a89add4ab10800000000000000
+      internalID: 1991960655446371222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slowing Aura_0: -6348407970231144234
+      Slowing Aura_1: -4465770561526867232
+      Slowing Aura_10: 5092069077800798308
+      Slowing Aura_11: -184537779452162969
+      Slowing Aura_12: -3592694807188651066
+      Slowing Aura_13: -8869341603152362432
+      Slowing Aura_14: 1991960655446371222
+      Slowing Aura_2: -3858315440214620439
+      Slowing Aura_3: 4639426948101690239
+      Slowing Aura_4: -6331370830531141294
+      Slowing Aura_5: 8341571959188862192
+      Slowing Aura_6: 8294210597395131343
+      Slowing Aura_7: 4619486112097409948
+      Slowing Aura_8: -5800655628791453959
+      Slowing Aura_9: -6769002722520423707
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

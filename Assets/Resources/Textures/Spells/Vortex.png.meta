@@ -1,0 +1,359 @@
+fileFormatVersion: 2
+guid: 962016adbab8d50499862f7529e9504a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7045733361631140637
+    second: Vortex_0
+  - first:
+      213: 8916710765220443322
+    second: Vortex_1
+  - first:
+      213: 454967336567685077
+    second: Vortex_2
+  - first:
+      213: -2812706417029434036
+    second: Vortex_3
+  - first:
+      213: 2231178915005435885
+    second: Vortex_4
+  - first:
+      213: 8290704015741107686
+    second: Vortex_5
+  - first:
+      213: -3340485166434055091
+    second: Vortex_6
+  - first:
+      213: -8328734232942742885
+    second: Vortex_7
+  - first:
+      213: -1443473371016911958
+    second: Vortex_8
+  - first:
+      213: -8041080020225928555
+    second: Vortex_9
+  - first:
+      213: 1263234790367666101
+    second: Vortex_10
+  - first:
+      213: -5508893891811326549
+    second: Vortex_11
+  - first:
+      213: -2302361034068388544
+    second: Vortex_12
+  - first:
+      213: -3706683486697374835
+    second: Vortex_13
+  - first:
+      213: 1095607521732345707
+    second: Vortex_14
+  - first:
+      213: 466566356318110291
+    second: Vortex_15
+  - first:
+      213: 1974486099493060051
+    second: Vortex_16
+  - first:
+      213: -8574840935652279221
+    second: Vortex_17
+  - first:
+      213: 4398550366988188479
+    second: Vortex_18
+  - first:
+      213: 3176850050484085067
+    second: Vortex_19
+  - first:
+      213: 4316275620510531889
+    second: Vortex_20
+  - first:
+      213: -7890323414792300242
+    second: Vortex_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vortex_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 21
+        width: 59
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e46bd566d6883e90800000000000000
+      internalID: -7045733361631140637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vortex_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 18
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4bdddb2358ebb70800000000000000
+      internalID: 8916710765220443322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vortex_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 21
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfb580d16e505600800000000000000
+      internalID: 454967336567685077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vortex_3
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 25
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45bf738a6247f8d0800000000000000
+      internalID: -2812706417029434036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vortex_5
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 28
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed3724506f7e0370800000000000000
+      internalID: 8290704015741107686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vortex_7
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 33
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92ffc8b7546a6c80800000000000000
+      internalID: -8328734232942742885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vortex_16
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 42
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddfa3e65a8c66b10800000000000000
+      internalID: 1974486099493060051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Vortex_0: -7045733361631140637
+      Vortex_1: 8916710765220443322
+      Vortex_10: 1263234790367666101
+      Vortex_11: -5508893891811326549
+      Vortex_12: -2302361034068388544
+      Vortex_13: -3706683486697374835
+      Vortex_14: 1095607521732345707
+      Vortex_15: 466566356318110291
+      Vortex_16: 1974486099493060051
+      Vortex_17: -8574840935652279221
+      Vortex_18: 4398550366988188479
+      Vortex_19: 3176850050484085067
+      Vortex_2: 454967336567685077
+      Vortex_20: 4316275620510531889
+      Vortex_21: -7890323414792300242
+      Vortex_3: -2812706417029434036
+      Vortex_4: 2231178915005435885
+      Vortex_5: 8290704015741107686
+      Vortex_6: -3340485166434055091
+      Vortex_7: -8328734232942742885
+      Vortex_8: -1443473371016911958
+      Vortex_9: -8041080020225928555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

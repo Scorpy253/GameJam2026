@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 54e440676274ef24daffa42c479fb069
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5001831967080616246
+    second: flame blast_0
+  - first:
+      213: 9032110432106684298
+    second: flame blast_1
+  - first:
+      213: -5131288784456469453
+    second: flame blast_2
+  - first:
+      213: -6848894591405648074
+    second: flame blast_3
+  - first:
+      213: -9044902521499905355
+    second: flame blast_4
+  - first:
+      213: -895425938854409599
+    second: flame blast_5
+  - first:
+      213: 5977082620937980441
+    second: flame blast_6
+  - first:
+      213: -6825442633040378341
+    second: flame blast_7
+  - first:
+      213: 3456512035538307604
+    second: flame blast_8
+  - first:
+      213: -1021162774944610774
+    second: flame blast_9
+  - first:
+      213: 2089019302263391111
+    second: flame blast_10
+  - first:
+      213: -3124469638638746617
+    second: flame blast_11
+  - first:
+      213: 7949846894633877511
+    second: flame blast_12
+  - first:
+      213: 3985370814743995993
+    second: flame blast_13
+  - first:
+      213: 4447120674328398142
+    second: flame blast_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flame blast_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 17
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63198085ca31a6540800000000000000
+      internalID: 5001831967080616246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 14
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f91d57590885d70800000000000000
+      internalID: 9032110432106684298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_2
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 8
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334b68a89000ac8b0800000000000000
+      internalID: -5131288784456469453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_3
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 5
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6371c27f7a6d3f0a0800000000000000
+      internalID: -6848894591405648074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_4
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 4
+        width: 84
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b296f1241d0a7280800000000000000
+      internalID: -9044902521499905355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_5
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 83
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a89ef4adec293f0800000000000000
+      internalID: -895425938854409599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_6
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 0
+        width: 88
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a4b2ec9fcd2f250800000000000000
+      internalID: 5977082620937980441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_7
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 3
+        width: 84
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1642d686182741a0800000000000000
+      internalID: -6825442633040378341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_8
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 10
+        width: 74
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a8f18026ff7ff20800000000000000
+      internalID: 3456512035538307604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_10
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 12
+        width: 61
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7830850ccffadfc10800000000000000
+      internalID: 2089019302263391111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_13
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 15
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956660ff3a1ee4730800000000000000
+      internalID: 3985370814743995993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame blast_14
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 18
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39c3a201b857bd30800000000000000
+      internalID: 4447120674328398142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flame blast_0: 5001831967080616246
+      flame blast_1: 9032110432106684298
+      flame blast_10: 2089019302263391111
+      flame blast_11: -3124469638638746617
+      flame blast_12: 7949846894633877511
+      flame blast_13: 3985370814743995993
+      flame blast_14: 4447120674328398142
+      flame blast_15: -1948808192
+      flame blast_2: -5131288784456469453
+      flame blast_3: -6848894591405648074
+      flame blast_4: -9044902521499905355
+      flame blast_5: -895425938854409599
+      flame blast_6: 5977082620937980441
+      flame blast_7: -6825442633040378341
+      flame blast_8: 3456512035538307604
+      flame blast_9: -1021162774944610774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

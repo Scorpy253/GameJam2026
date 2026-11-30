@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: IceMelee
+  m_Controller: {fileID: 9100000, guid: 317b0a993fb357a488b90b6ed11e152c, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 88bd6d20f3fb83c4b95b75614df6722f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 57db0e97c7810614d9c6235a59201dbd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a1b256fcac7a1074885cc296dc6599e0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f75b9211321825640a212fdcc399a347, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: dcf1b6d5ee3e2044eb7cd2bcd2557f00, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ec9843472cce9e04ebba1ed5a634fdc9, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e94ca25447ecd284ebbde313ee5b092e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a7f1619426d71044e9be3dec6017eec3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4e95870a8c6cec3479789907407cecf2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9d484b3a1f083ca4083babe8713c7c33, type: 2}

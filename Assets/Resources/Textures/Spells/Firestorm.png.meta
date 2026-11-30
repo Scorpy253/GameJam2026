@@ -1,0 +1,1564 @@
+fileFormatVersion: 2
+guid: 7b52fa4c4cd537d4b868c78f8d71a66b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7631190968821670002
+    second: Firestorm_0
+  - first:
+      213: 7480568264715305334
+    second: Firestorm_1
+  - first:
+      213: -4166959069051867727
+    second: Firestorm_2
+  - first:
+      213: 1736444961660912664
+    second: Firestorm_3
+  - first:
+      213: 3888413585254726553
+    second: Firestorm_4
+  - first:
+      213: 1938224368502449484
+    second: Firestorm_5
+  - first:
+      213: 6580332031243247664
+    second: Firestorm_6
+  - first:
+      213: -5465956479706428125
+    second: Firestorm_7
+  - first:
+      213: 1569743970357925222
+    second: Firestorm_8
+  - first:
+      213: 4829626339703233073
+    second: Firestorm_9
+  - first:
+      213: 8802404517306681453
+    second: Firestorm_10
+  - first:
+      213: 6742883269620180231
+    second: Firestorm_11
+  - first:
+      213: 5727176208460092996
+    second: Firestorm_12
+  - first:
+      213: -5508283884032443906
+    second: Firestorm_13
+  - first:
+      213: -4948160084920015729
+    second: Firestorm_14
+  - first:
+      213: 717857458724904997
+    second: Firestorm_15
+  - first:
+      213: -6763456580597912372
+    second: Firestorm_16
+  - first:
+      213: -4013110919064468279
+    second: Firestorm_17
+  - first:
+      213: 8595371966763675185
+    second: Firestorm_18
+  - first:
+      213: -175763849487885538
+    second: Firestorm_19
+  - first:
+      213: -6501650545396528970
+    second: Firestorm_20
+  - first:
+      213: -1847489364524387312
+    second: Firestorm_21
+  - first:
+      213: 2361914247246018586
+    second: Firestorm_22
+  - first:
+      213: -2822655976210758912
+    second: Firestorm_23
+  - first:
+      213: -4977308789168326704
+    second: Firestorm_24
+  - first:
+      213: -805709218107814348
+    second: Firestorm_25
+  - first:
+      213: -2994703772491444358
+    second: Firestorm_26
+  - first:
+      213: 5166266361355886581
+    second: Firestorm_27
+  - first:
+      213: 8662851464575164217
+    second: Firestorm_28
+  - first:
+      213: 3475997895030843262
+    second: Firestorm_29
+  - first:
+      213: 8852198434243115316
+    second: Firestorm_30
+  - first:
+      213: 8210499439290306158
+    second: Firestorm_31
+  - first:
+      213: 4800987984184579254
+    second: Firestorm_32
+  - first:
+      213: 5036861784472551837
+    second: Firestorm_33
+  - first:
+      213: 4874386941111132010
+    second: Firestorm_34
+  - first:
+      213: -1306062921273987588
+    second: Firestorm_35
+  - first:
+      213: -8591641078143252858
+    second: Firestorm_36
+  - first:
+      213: 438344847623899857
+    second: Firestorm_37
+  - first:
+      213: -833151096634128774
+    second: Firestorm_38
+  - first:
+      213: -99506084376708231
+    second: Firestorm_39
+  - first:
+      213: -8220511820551934193
+    second: Firestorm_40
+  - first:
+      213: -2456971882577203484
+    second: Firestorm_41
+  - first:
+      213: 8633199346385388565
+    second: Firestorm_42
+  - first:
+      213: 4547938027748216932
+    second: Firestorm_43
+  - first:
+      213: 8693360120272827029
+    second: Firestorm_44
+  - first:
+      213: 4297913247572665731
+    second: Firestorm_45
+  - first:
+      213: -1624255885735212162
+    second: Firestorm_46
+  - first:
+      213: -8546092488235393070
+    second: Firestorm_47
+  - first:
+      213: -8445148108699220194
+    second: Firestorm_48
+  - first:
+      213: 3388050999313775170
+    second: Firestorm_49
+  - first:
+      213: -4122814255379727774
+    second: Firestorm_50
+  - first:
+      213: -6840574597761472425
+    second: Firestorm_51
+  - first:
+      213: -3424830422608235531
+    second: Firestorm_52
+  - first:
+      213: 3366792819378360154
+    second: Firestorm_53
+  - first:
+      213: -7496999427673591376
+    second: Firestorm_54
+  - first:
+      213: -5663703228819330961
+    second: Firestorm_55
+  - first:
+      213: -3199421587093337426
+    second: Firestorm_56
+  - first:
+      213: -38739138380953789
+    second: Firestorm_57
+  - first:
+      213: -2132437701020861676
+    second: Firestorm_58
+  - first:
+      213: 1519988978824218826
+    second: Firestorm_59
+  - first:
+      213: 2210386230441774946
+    second: Firestorm_60
+  - first:
+      213: -1781037448414445789
+    second: Firestorm_61
+  - first:
+      213: -8186732424829096954
+    second: Firestorm_62
+  - first:
+      213: -1177759396309158457
+    second: Firestorm_63
+  - first:
+      213: 6769537728674323270
+    second: Firestorm_64
+  - first:
+      213: 334180344195667967
+    second: Firestorm_65
+  - first:
+      213: 7118210102244571079
+    second: Firestorm_66
+  - first:
+      213: 7534513427070736358
+    second: Firestorm_67
+  - first:
+      213: -1005712593802553729
+    second: Firestorm_68
+  - first:
+      213: 3162198368013760296
+    second: Firestorm_69
+  - first:
+      213: -3325182565978492131
+    second: Firestorm_70
+  - first:
+      213: -7889419055811530199
+    second: Firestorm_71
+  - first:
+      213: -5941558600736641536
+    second: Firestorm_72
+  - first:
+      213: -8347529548961186647
+    second: Firestorm_73
+  - first:
+      213: 6216985534523547148
+    second: Firestorm_74
+  - first:
+      213: -7177288719843551395
+    second: Firestorm_75
+  - first:
+      213: -5699761258306480032
+    second: Firestorm_76
+  - first:
+      213: 2399975479457866733
+    second: Firestorm_77
+  - first:
+      213: -441617783865341984
+    second: Firestorm_78
+  - first:
+      213: -6746213340294089712
+    second: Firestorm_79
+  - first:
+      213: -4802259502221654046
+    second: Firestorm_80
+  - first:
+      213: 7335604981277654067
+    second: Firestorm_81
+  - first:
+      213: 6848674130133704125
+    second: Firestorm_82
+  - first:
+      213: -3597497455181521903
+    second: Firestorm_83
+  - first:
+      213: 3939138630224594163
+    second: Firestorm_84
+  - first:
+      213: 6529099718120484567
+    second: Firestorm_85
+  - first:
+      213: -6391030578985952758
+    second: Firestorm_86
+  - first:
+      213: 2100448084988647956
+    second: Firestorm_87
+  - first:
+      213: 207495597083417186
+    second: Firestorm_88
+  - first:
+      213: 8043724375826979539
+    second: Firestorm_89
+  - first:
+      213: 2351754793792898886
+    second: Firestorm_90
+  - first:
+      213: -6658710096502192855
+    second: Firestorm_91
+  - first:
+      213: 7377940002523120541
+    second: Firestorm_92
+  - first:
+      213: 1294102553098753124
+    second: Firestorm_93
+  - first:
+      213: 40404468252781819
+    second: Firestorm_94
+  - first:
+      213: -2377887616004826629
+    second: Firestorm_95
+  - first:
+      213: -6943470806193985217
+    second: Firestorm_96
+  - first:
+      213: -932702648554256288
+    second: Firestorm_97
+  - first:
+      213: -5955774775830590737
+    second: Firestorm_98
+  - first:
+      213: -1569690448641992566
+    second: Firestorm_99
+  - first:
+      213: 7291835538242733050
+    second: Firestorm_100
+  - first:
+      213: 1676996809615584870
+    second: Firestorm_101
+  - first:
+      213: 5637802098877380215
+    second: Firestorm_102
+  - first:
+      213: -4309307594805540328
+    second: Firestorm_103
+  - first:
+      213: -6866430255755406164
+    second: Firestorm_104
+  - first:
+      213: 7886584043660777393
+    second: Firestorm_105
+  - first:
+      213: -985563105226937998
+    second: Firestorm_106
+  - first:
+      213: -6051216299292418882
+    second: Firestorm_107
+  - first:
+      213: -5252516885647876769
+    second: Firestorm_108
+  - first:
+      213: -1032866882969499090
+    second: Firestorm_109
+  - first:
+      213: -5254073495792624129
+    second: Firestorm_110
+  - first:
+      213: -2708062134176386761
+    second: Firestorm_111
+  - first:
+      213: -7204042800098895025
+    second: Firestorm_112
+  - first:
+      213: -3992032965800519939
+    second: Firestorm_113
+  - first:
+      213: 4781567119620247532
+    second: Firestorm_114
+  - first:
+      213: 4792388425629902589
+    second: Firestorm_115
+  - first:
+      213: 9117253540577928168
+    second: Firestorm_116
+  - first:
+      213: -422043281685821916
+    second: Firestorm_117
+  - first:
+      213: -1136473358188138873
+    second: Firestorm_118
+  - first:
+      213: -5056303032506769609
+    second: Firestorm_119
+  - first:
+      213: 4804382815576956517
+    second: Firestorm_120
+  - first:
+      213: 1983360812230512799
+    second: Firestorm_121
+  - first:
+      213: 8201716843904057130
+    second: Firestorm_122
+  - first:
+      213: 8905900001938901642
+    second: Firestorm_123
+  - first:
+      213: -4447860200023408404
+    second: Firestorm_124
+  - first:
+      213: -5948009054126178772
+    second: Firestorm_125
+  - first:
+      213: 7376951513959193541
+    second: Firestorm_126
+  - first:
+      213: -1942919283908377697
+    second: Firestorm_127
+  - first:
+      213: 1004314508559817210
+    second: Firestorm_128
+  - first:
+      213: -1538023469531435908
+    second: Firestorm_129
+  - first:
+      213: -5946415295288006736
+    second: Firestorm_130
+  - first:
+      213: 7903870419684494514
+    second: Firestorm_131
+  - first:
+      213: -5875939525363142151
+    second: Firestorm_132
+  - first:
+      213: -793268265572868628
+    second: Firestorm_133
+  - first:
+      213: 5743517790356246485
+    second: Firestorm_134
+  - first:
+      213: 3370559719594356420
+    second: Firestorm_135
+  - first:
+      213: 6089659135550078918
+    second: Firestorm_136
+  - first:
+      213: -2755558650203359569
+    second: Firestorm_137
+  - first:
+      213: -6606940117419147161
+    second: Firestorm_138
+  - first:
+      213: -7045256831065392077
+    second: Firestorm_139
+  - first:
+      213: -6198905567258974459
+    second: Firestorm_140
+  - first:
+      213: 376108280321570990
+    second: Firestorm_141
+  - first:
+      213: -1307153715623623573
+    second: Firestorm_142
+  - first:
+      213: 7814979573817103587
+    second: Firestorm_143
+  - first:
+      213: -8569803118427948513
+    second: Firestorm_144
+  - first:
+      213: -3985840642700416659
+    second: Firestorm_145
+  - first:
+      213: -3476148390959295156
+    second: Firestorm_146
+  - first:
+      213: 4504337770429019220
+    second: Firestorm_147
+  - first:
+      213: 2168547061422936368
+    second: Firestorm_148
+  - first:
+      213: 7832346924718308584
+    second: Firestorm_149
+  - first:
+      213: -3425217791028805265
+    second: Firestorm_150
+  - first:
+      213: -3798369687315863009
+    second: Firestorm_151
+  - first:
+      213: -7265948522475285357
+    second: Firestorm_152
+  - first:
+      213: 4501507692222559293
+    second: Firestorm_153
+  - first:
+      213: -6939939579542815501
+    second: Firestorm_154
+  - first:
+      213: 3055039016126611172
+    second: Firestorm_155
+  - first:
+      213: -3488385333267588482
+    second: Firestorm_156
+  - first:
+      213: 3027216863280544506
+    second: Firestorm_157
+  - first:
+      213: -646216212683167138
+    second: Firestorm_158
+  - first:
+      213: -3898186758025480986
+    second: Firestorm_159
+  - first:
+      213: 7212654856567970341
+    second: Firestorm_160
+  - first:
+      213: 2074557320033666433
+    second: Firestorm_161
+  - first:
+      213: -1477071171558958988
+    second: Firestorm_162
+  - first:
+      213: 2654438777355946707
+    second: Firestorm_163
+  - first:
+      213: 2910242980507461551
+    second: Firestorm_164
+  - first:
+      213: 4676856856214141275
+    second: Firestorm_165
+  - first:
+      213: 4456871149036762755
+    second: Firestorm_166
+  - first:
+      213: 4039732113946299247
+    second: Firestorm_167
+  - first:
+      213: 7296282992722299330
+    second: Firestorm_168
+  - first:
+      213: -1676543313464966038
+    second: Firestorm_169
+  - first:
+      213: 4998233500704069209
+    second: Firestorm_170
+  - first:
+      213: 3193715833207769324
+    second: Firestorm_171
+  - first:
+      213: -460640418770759203
+    second: Firestorm_172
+  - first:
+      213: 606342021521770846
+    second: Firestorm_173
+  - first:
+      213: -9007778758998704712
+    second: Firestorm_174
+  - first:
+      213: 5815022982660693946
+    second: Firestorm_175
+  - first:
+      213: 165431762684999445
+    second: Firestorm_176
+  - first:
+      213: 2955081806887960972
+    second: Firestorm_177
+  - first:
+      213: -4988105340782081235
+    second: Firestorm_178
+  - first:
+      213: 6434758711174332176
+    second: Firestorm_179
+  - first:
+      213: -846773548360476120
+    second: Firestorm_180
+  - first:
+      213: 802318428561433106
+    second: Firestorm_181
+  - first:
+      213: 8811945587421181318
+    second: Firestorm_182
+  - first:
+      213: -7707764431426303616
+    second: Firestorm_183
+  - first:
+      213: -2264469304779940070
+    second: Firestorm_184
+  - first:
+      213: 1598795813521875773
+    second: Firestorm_185
+  - first:
+      213: -4693962357790166609
+    second: Firestorm_186
+  - first:
+      213: -2626631735100361366
+    second: Firestorm_187
+  - first:
+      213: 531186762980070010
+    second: Firestorm_188
+  - first:
+      213: 3310632937152491703
+    second: Firestorm_189
+  - first:
+      213: -606294457355328061
+    second: Firestorm_190
+  - first:
+      213: -3117632111147965171
+    second: Firestorm_191
+  - first:
+      213: -8566040153063769176
+    second: Firestorm_192
+  - first:
+      213: -6087878698183317356
+    second: Firestorm_193
+  - first:
+      213: 874218900053801981
+    second: Firestorm_194
+  - first:
+      213: 8389071187966072260
+    second: Firestorm_195
+  - first:
+      213: -3976137251181250773
+    second: Firestorm_196
+  - first:
+      213: 7984401120968158187
+    second: Firestorm_197
+  - first:
+      213: 4378443419294882769
+    second: Firestorm_198
+  - first:
+      213: -5456098030606300186
+    second: Firestorm_199
+  - first:
+      213: 4181153378831147129
+    second: Firestorm_200
+  - first:
+      213: 3153028901720781541
+    second: Firestorm_201
+  - first:
+      213: -3792450964317554576
+    second: Firestorm_202
+  - first:
+      213: -4254739510081727428
+    second: Firestorm_203
+  - first:
+      213: 3142971974759026008
+    second: Firestorm_204
+  - first:
+      213: 5850611009374514360
+    second: Firestorm_205
+  - first:
+      213: -1682866177692658514
+    second: Firestorm_206
+  - first:
+      213: -292638792656976420
+    second: Firestorm_207
+  - first:
+      213: 2526786837151174835
+    second: Firestorm_208
+  - first:
+      213: -8437106340577761396
+    second: Firestorm_209
+  - first:
+      213: -4545281916170357478
+    second: Firestorm_210
+  - first:
+      213: -483922434218430774
+    second: Firestorm_211
+  - first:
+      213: 3138061188988994724
+    second: Firestorm_212
+  - first:
+      213: 8220833024541067265
+    second: Firestorm_213
+  - first:
+      213: -3776465596485403605
+    second: Firestorm_214
+  - first:
+      213: 6818413963495316893
+    second: Firestorm_215
+  - first:
+      213: -9067340558589447202
+    second: Firestorm_216
+  - first:
+      213: -3113443472558890419
+    second: Firestorm_217
+  - first:
+      213: 4220548660169127165
+    second: Firestorm_218
+  - first:
+      213: -3419028733194761309
+    second: Firestorm_219
+  - first:
+      213: 3525710021923194598
+    second: Firestorm_220
+  - first:
+      213: 8635464009584075057
+    second: Firestorm_221
+  - first:
+      213: 4037559558705702543
+    second: Firestorm_222
+  - first:
+      213: -3449535465686478663
+    second: Firestorm_223
+  - first:
+      213: 549554418758755129
+    second: Firestorm_224
+  - first:
+      213: 3540153029840151997
+    second: Firestorm_225
+  - first:
+      213: -364166260186245645
+    second: Firestorm_226
+  - first:
+      213: 6875183112011171300
+    second: Firestorm_227
+  - first:
+      213: -1207842059101104067
+    second: Firestorm_228
+  - first:
+      213: -8644377716376990162
+    second: Firestorm_229
+  - first:
+      213: 2378022773896327880
+    second: Firestorm_230
+  - first:
+      213: 872102999110224078
+    second: Firestorm_231
+  - first:
+      213: -695730601941044023
+    second: Firestorm_232
+  - first:
+      213: -3123783668395332881
+    second: Firestorm_233
+  - first:
+      213: 7683060743910384562
+    second: Firestorm_234
+  - first:
+      213: 7723879245944411733
+    second: Firestorm_235
+  - first:
+      213: -1398458870023264941
+    second: Firestorm_236
+  - first:
+      213: -8586795611730377203
+    second: Firestorm_237
+  - first:
+      213: -323326324794757162
+    second: Firestorm_238
+  - first:
+      213: 6904731582279469341
+    second: Firestorm_239
+  - first:
+      213: 3395350190382844543
+    second: Firestorm_240
+  - first:
+      213: 1756501012368398898
+    second: Firestorm_241
+  - first:
+      213: 5783322477294769249
+    second: Firestorm_242
+  - first:
+      213: -2446637535543834149
+    second: Firestorm_243
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Firestorm_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f1732ee30981690800000000000000
+      internalID: -7631190968821670002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_1
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6718a68f33150d760800000000000000
+      internalID: 7480568264715305334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_2
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd229fddccfb26c0800000000000000
+      internalID: -4166959069051867727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814c0d71e77191810800000000000000
+      internalID: 1736444961660912664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_4
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b39e8dd8b66f530800000000000000
+      internalID: 3888413585254726553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_5
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4528934bc4f5ea10800000000000000
+      internalID: 1938224368502449484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_6
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030e06a4e19025b50800000000000000
+      internalID: 6580332031243247664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_7
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d8a55aa850524b0800000000000000
+      internalID: -5465956479706428125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_8
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665de7df2d9d8c510800000000000000
+      internalID: 1569743970357925222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_9
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a91e74197460340800000000000000
+      internalID: 4829626339703233073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_10
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68cb57754c682a70800000000000000
+      internalID: 8802404517306681453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_11
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705a2afbb98839d50800000000000000
+      internalID: 6742883269620180231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_12
+      rect:
+        serializedVersion: 2
+        x: 2172
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446155fea640b7f40800000000000000
+      internalID: 5727176208460092996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_13
+      rect:
+        serializedVersion: 2
+        x: 2353
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9bc3addf4ae83b0800000000000000
+      internalID: -5508283884032443906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_14
+      rect:
+        serializedVersion: 2
+        x: 2534
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8463968e9a945bb0800000000000000
+      internalID: -4948160084920015729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_15
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520a9aa2e8756f900800000000000000
+      internalID: 717857458724904997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_16
+      rect:
+        serializedVersion: 2
+        x: 2896
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccceea303106322a0800000000000000
+      internalID: -6763456580597912372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_17
+      rect:
+        serializedVersion: 2
+        x: 3077
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4cbe8a1e09e48c0800000000000000
+      internalID: -4013110919064468279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_18
+      rect:
+        serializedVersion: 2
+        x: 3258
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13eac477345e84770800000000000000
+      internalID: 8595371966763675185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_19
+      rect:
+        serializedVersion: 2
+        x: 3439
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b5beac5bf8f8df0800000000000000
+      internalID: -175763849487885538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_20
+      rect:
+        serializedVersion: 2
+        x: 3620
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b84ae3b64f75c5a0800000000000000
+      internalID: -6501650545396528970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_21
+      rect:
+        serializedVersion: 2
+        x: 3801
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014363d16366c56e0800000000000000
+      internalID: -1847489364524387312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_22
+      rect:
+        serializedVersion: 2
+        x: 3982
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1878017e7437c020800000000000000
+      internalID: 2361914247246018586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_23
+      rect:
+        serializedVersion: 2
+        x: 4163
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00303de3859e3d8d0800000000000000
+      internalID: -2822655976210758912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_24
+      rect:
+        serializedVersion: 2
+        x: 4344
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d73134f60c0deab0800000000000000
+      internalID: -4977308789168326704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_25
+      rect:
+        serializedVersion: 2
+        x: 4525
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e0d662cbb81d4f0800000000000000
+      internalID: -805709218107814348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_26
+      rect:
+        serializedVersion: 2
+        x: 4706
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f002919cca076d0800000000000000
+      internalID: -2994703772491444358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_27
+      rect:
+        serializedVersion: 2
+        x: 4887
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffdaa332e342b740800000000000000
+      internalID: 5166266361355886581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_28
+      rect:
+        serializedVersion: 2
+        x: 5068
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f99ff5281a83870800000000000000
+      internalID: 8662851464575164217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_29
+      rect:
+        serializedVersion: 2
+        x: 5249
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77a15d3ba93d3030800000000000000
+      internalID: 3475997895030843262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Firestorm_30
+      rect:
+        serializedVersion: 2
+        x: 5430
+        y: 26
+        width: 181
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4397452339359da70800000000000000
+      internalID: 8852198434243115316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":181.0,"y":103.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Firestorm_0: -7631190968821670002
+      Firestorm_1: 7480568264715305334
+      Firestorm_10: 8802404517306681453
+      Firestorm_11: 6742883269620180231
+      Firestorm_12: 5727176208460092996
+      Firestorm_13: -5508283884032443906
+      Firestorm_14: -4948160084920015729
+      Firestorm_15: 717857458724904997
+      Firestorm_16: -6763456580597912372
+      Firestorm_17: -4013110919064468279
+      Firestorm_18: 8595371966763675185
+      Firestorm_19: -175763849487885538
+      Firestorm_2: -4166959069051867727
+      Firestorm_20: -6501650545396528970
+      Firestorm_21: -1847489364524387312
+      Firestorm_22: 2361914247246018586
+      Firestorm_23: -2822655976210758912
+      Firestorm_24: -4977308789168326704
+      Firestorm_25: -805709218107814348
+      Firestorm_26: -2994703772491444358
+      Firestorm_27: 5166266361355886581
+      Firestorm_28: 8662851464575164217
+      Firestorm_29: 3475997895030843262
+      Firestorm_3: 1736444961660912664
+      Firestorm_30: 8852198434243115316
+      Firestorm_4: 3888413585254726553
+      Firestorm_5: 1938224368502449484
+      Firestorm_6: 6580332031243247664
+      Firestorm_7: -5465956479706428125
+      Firestorm_8: 1569743970357925222
+      Firestorm_9: 4829626339703233073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

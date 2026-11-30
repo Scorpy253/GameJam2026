@@ -1,0 +1,931 @@
+fileFormatVersion: 2
+guid: d9f28ca02c279d047806db1dadf77b79
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6584903048168511740
+    second: IceConstruct_0
+  - first:
+      213: 9068510930451365065
+    second: IceConstruct_1
+  - first:
+      213: -5497314214687371709
+    second: IceConstruct_2
+  - first:
+      213: 7361180865610304987
+    second: IceConstruct_3
+  - first:
+      213: 3983504326922866597
+    second: IceConstruct_4
+  - first:
+      213: 431243183355759174
+    second: IceConstruct_5
+  - first:
+      213: 3297117761877088479
+    second: IceConstruct_6
+  - first:
+      213: -1466963151227057172
+    second: IceConstruct_7
+  - first:
+      213: 6872734852504125621
+    second: IceConstruct_8
+  - first:
+      213: 4578711869547839355
+    second: IceConstruct_9
+  - first:
+      213: 788171018703064318
+    second: IceConstruct_10
+  - first:
+      213: 8871875490856513998
+    second: IceConstruct_11
+  - first:
+      213: 1574605947182563889
+    second: IceConstruct_12
+  - first:
+      213: -830292988626602012
+    second: IceConstruct_13
+  - first:
+      213: -4128127251901085494
+    second: IceConstruct_14
+  - first:
+      213: -4359102688547140967
+    second: IceConstruct_15
+  - first:
+      213: 682759067273907815
+    second: IceConstruct_16
+  - first:
+      213: 5490517627859860080
+    second: IceConstruct_17
+  - first:
+      213: 880561923579128104
+    second: IceConstruct_18
+  - first:
+      213: -5517263807983873422
+    second: IceConstruct_19
+  - first:
+      213: -7647869076006371867
+    second: IceConstruct_20
+  - first:
+      213: -9206343410205029885
+    second: IceConstruct_21
+  - first:
+      213: 1412517503647779337
+    second: IceConstruct_22
+  - first:
+      213: 8764987479154316216
+    second: IceConstruct_23
+  - first:
+      213: 2698675530805005616
+    second: IceConstruct_24
+  - first:
+      213: -2814035225129317164
+    second: IceConstruct_25
+  - first:
+      213: 4711120539906951445
+    second: IceConstruct_26
+  - first:
+      213: 3562580547501315683
+    second: IceConstruct_27
+  - first:
+      213: -9130213275640776507
+    second: IceConstruct_28
+  - first:
+      213: -9132337206823796123
+    second: IceConstruct_29
+  - first:
+      213: 4360137013471080644
+    second: IceConstruct_30
+  - first:
+      213: -5342462730015757561
+    second: IceConstruct_31
+  - first:
+      213: 9105668701223876096
+    second: IceConstruct_32
+  - first:
+      213: 5788799503502192943
+    second: IceConstruct_33
+  - first:
+      213: -8591077090762746355
+    second: IceConstruct_34
+  - first:
+      213: -1122762846250165635
+    second: IceConstruct_35
+  - first:
+      213: 3334067626009622134
+    second: IceConstruct_36
+  - first:
+      213: 6020164807698433753
+    second: IceConstruct_37
+  - first:
+      213: 8211094271993912591
+    second: IceConstruct_38
+  - first:
+      213: 4486869181625330825
+    second: IceConstruct_39
+  - first:
+      213: 8626849540917784797
+    second: IceConstruct_40
+  - first:
+      213: -8759773671901279901
+    second: IceConstruct_41
+  - first:
+      213: 6247638329123984274
+    second: IceConstruct_42
+  - first:
+      213: -2967718172832927739
+    second: IceConstruct_43
+  - first:
+      213: -7332206283354265072
+    second: IceConstruct_44
+  - first:
+      213: -4549367546917026926
+    second: IceConstruct_45
+  - first:
+      213: -8490156970967226331
+    second: IceConstruct_46
+  - first:
+      213: -6057889990217043681
+    second: IceConstruct_47
+  - first:
+      213: -6967773176580364841
+    second: IceConstruct_48
+  - first:
+      213: -8495581074308537015
+    second: IceConstruct_49
+  - first:
+      213: -113309639083662230
+    second: IceConstruct_50
+  - first:
+      213: -3227084889521372299
+    second: IceConstruct_51
+  - first:
+      213: 5133754613770303502
+    second: IceConstruct_52
+  - first:
+      213: -2118066764183369906
+    second: IceConstruct_53
+  - first:
+      213: 789459154747346065
+    second: IceConstruct_54
+  - first:
+      213: 5748953535002622213
+    second: IceConstruct_55
+  - first:
+      213: 1708881154138359782
+    second: IceConstruct_56
+  - first:
+      213: 678810128821431186
+    second: IceConstruct_57
+  - first:
+      213: 7679785633637960842
+    second: IceConstruct_58
+  - first:
+      213: -8126850868274577990
+    second: IceConstruct_59
+  - first:
+      213: -3145499881568242422
+    second: IceConstruct_60
+  - first:
+      213: -214268113739966337
+    second: IceConstruct_61
+  - first:
+      213: -1421276820043234009
+    second: IceConstruct_62
+  - first:
+      213: 6827913953218359504
+    second: IceConstruct_63
+  - first:
+      213: -7370574475289662536
+    second: IceConstruct_64
+  - first:
+      213: -6114305572179661756
+    second: IceConstruct_65
+  - first:
+      213: 1718031294812834987
+    second: IceConstruct_66
+  - first:
+      213: -2529437569983801368
+    second: IceConstruct_67
+  - first:
+      213: 8890721614372300323
+    second: IceConstruct_68
+  - first:
+      213: 315167384131086739
+    second: IceConstruct_69
+  - first:
+      213: 321369493975951460
+    second: IceConstruct_70
+  - first:
+      213: 6315437941123936440
+    second: IceConstruct_71
+  - first:
+      213: -938709793360377577
+    second: IceConstruct_72
+  - first:
+      213: -2500205273062154815
+    second: IceConstruct_73
+  - first:
+      213: 8759527450699467
+    second: IceConstruct_74
+  - first:
+      213: 5189671230505795591
+    second: IceConstruct_75
+  - first:
+      213: 351689210075723219
+    second: IceConstruct_76
+  - first:
+      213: 2617728037033913864
+    second: IceConstruct_77
+  - first:
+      213: 775545450854765028
+    second: IceConstruct_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IceConstruct_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4076785e099bd94a0800000000000000
+      internalID: -6584903048168511740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccfc4be4a2d9dd70800000000000000
+      internalID: 9068510930451365065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_2
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e8ad609dd95b3b0800000000000000
+      internalID: -5497314214687371709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_3
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddca1efefa282660800000000000000
+      internalID: 7361180865610304987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_4
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af087f6410484730800000000000000
+      internalID: 3983504326922866597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_5
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a8ab3f3651cf500800000000000000
+      internalID: 431243183355759174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_6
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd89053b227b1cd20800000000000000
+      internalID: 3297117761877088479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_7
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb068849cc44abe0800000000000000
+      internalID: -1466963151227057172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_8
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b084fe5febd06f50800000000000000
+      internalID: 6872734852504125621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_9
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f7341bf2ada8f30800000000000000
+      internalID: 4578711869547839355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_10
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efccd089d5520fa00800000000000000
+      internalID: 788171018703064318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_11
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec13ff3f0cb3f1b70800000000000000
+      internalID: 8871875490856513998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_12
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132c80f24cf1ad510800000000000000
+      internalID: 1574605947182563889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_13
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7f9690de43a74f0800000000000000
+      internalID: -830292988626602012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_14
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac883dad222f5b6c0800000000000000
+      internalID: -4128127251901085494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_15
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a82b5433b5183c0800000000000000
+      internalID: -4359102688547140967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_16
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ec90811c5a97900800000000000000
+      internalID: 682759067273907815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_17
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a7b9941bc323c40800000000000000
+      internalID: 5490517627859860080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_18
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8292ba17762683c00800000000000000
+      internalID: 880561923579128104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_19
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27290016ccdbe63b0800000000000000
+      internalID: -5517263807983873422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_20
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edf1f3789f4dd590800000000000000
+      internalID: -7647869076006371867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_21
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a887a127f7c3080800000000000000
+      internalID: -9206343410205029885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_22
+      rect:
+        serializedVersion: 2
+        x: 3960
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a82fb8f254a9310800000000000000
+      internalID: 1412517503647779337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_23
+      rect:
+        serializedVersion: 2
+        x: 4140
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b35db36cad73a970800000000000000
+      internalID: 8764987479154316216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceConstruct_24
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 0
+        width: 180
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03dcba9d81f937520800000000000000
+      internalID: 2698675530805005616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":180.0,"y":129.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      IceConstruct_0: -6584903048168511740
+      IceConstruct_1: 9068510930451365065
+      IceConstruct_10: 788171018703064318
+      IceConstruct_11: 8871875490856513998
+      IceConstruct_12: 1574605947182563889
+      IceConstruct_13: -830292988626602012
+      IceConstruct_14: -4128127251901085494
+      IceConstruct_15: -4359102688547140967
+      IceConstruct_16: 682759067273907815
+      IceConstruct_17: 5490517627859860080
+      IceConstruct_18: 880561923579128104
+      IceConstruct_19: -5517263807983873422
+      IceConstruct_2: -5497314214687371709
+      IceConstruct_20: -7647869076006371867
+      IceConstruct_21: -9206343410205029885
+      IceConstruct_22: 1412517503647779337
+      IceConstruct_23: 8764987479154316216
+      IceConstruct_24: 2698675530805005616
+      IceConstruct_3: 7361180865610304987
+      IceConstruct_4: 3983504326922866597
+      IceConstruct_5: 431243183355759174
+      IceConstruct_6: 3297117761877088479
+      IceConstruct_7: -1466963151227057172
+      IceConstruct_8: 6872734852504125621
+      IceConstruct_9: 4578711869547839355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

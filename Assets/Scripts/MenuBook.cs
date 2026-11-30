@@ -34,10 +34,10 @@ public class MenuShop : MonoBehaviour
     [SerializeField] private Transform earthSlotsParent;
     [SerializeField] private Transform windSlotsParent;
     [SerializeField] private Transform lightningSlotsParent;
-    [SerializeField] private int baseStatUpgradeCost = 10;
+    [SerializeField] private int baseStatUpgradeCost = 100;
     [SerializeField] private float statCostMultiplier = 1.35f;
-    [SerializeField] private int baseSlotUpgradeCost = 2;
-    [SerializeField] private float slotCostMultiplier = 2.5f;
+    [SerializeField] private int baseSlotUpgradeCost = 500;
+    [SerializeField] private float slotCostMultiplier = 5f;
     [SerializeField] private Sprite litSegmentSprite;
     [SerializeField] private Sprite unlitSegmentSprite;
     [Header("Spell Information Display (Floating Tooltip)")]
@@ -50,6 +50,34 @@ public class MenuShop : MonoBehaviour
     [SerializeField] private TextMeshProUGUI infoSequenceText;
     [SerializeField] private TextMeshProUGUI infoDescriptionText;
     [SerializeField] private Button unequipButton;
+    [Header("Screen Dimmer for no inputs")]
+    [SerializeField] private CanvasGroup backdropDimmer;
+    [Range(0f, 1f)]
+    [SerializeField] private float dimmedAlpha = 0.65f;
+    [SerializeField] private float dimFadeDuration = 0.2f;
+    [Header("your money babyyy")]
+    [SerializeField] private TextMeshProUGUI totalGoldText;
+    [SerializeField] private TextMeshProUGUI fireCoinText;
+    [SerializeField] private TextMeshProUGUI waterCoinText;
+    [SerializeField] private TextMeshProUGUI earthCoinText;
+    [SerializeField] private TextMeshProUGUI windCoinText;
+    [SerializeField] private TextMeshProUGUI lightCoinText;
+    [Header("Upgrade & Unlock Cost")]
+    [SerializeField] private TextMeshProUGUI dmgCostText;
+    [SerializeField] private TextMeshProUGUI spdCostText;
+    [SerializeField] private TextMeshProUGUI hpCostText;
+    [SerializeField] private TextMeshProUGUI fireSlotCostText;
+    [SerializeField] private TextMeshProUGUI waterSlotCostText;
+    [SerializeField] private TextMeshProUGUI earthSlotCostText;
+    [SerializeField] private TextMeshProUGUI windSlotCostText;
+    [SerializeField] private TextMeshProUGUI lightningSlotCostText;
+    [Header("Skill Tree Unlock Cost")]
+    [SerializeField] private TextMeshProUGUI fireSpellCostText;
+    [SerializeField] private TextMeshProUGUI waterSpellCostText;
+    [SerializeField] private TextMeshProUGUI earthSpellCostText;
+    [SerializeField] private TextMeshProUGUI windSpellCostText;
+    [SerializeField] private TextMeshProUGUI lightSpellCostText;
+    private Coroutine dimRoutine;
     private static readonly SpellsList.Element[] EquipElementOrder = new SpellsList.Element[]
     {
         SpellsList.Element.Fire,
@@ -81,6 +109,54 @@ public class MenuShop : MonoBehaviour
             SpellsList spellInstance = (SpellsList)Activator.CreateInstance(type);
             allSpells.Add(spellInstance);
         }
+    }
+    public void UpdateCurrencyUI()
+    {
+        if (saveData == null) saveData = SaveSystem.Load() ?? new SaveData();
+
+        if (totalGoldText != null) totalGoldText.text = saveData.totalGold.ToString();
+        if (fireCoinText != null) fireCoinText.text = saveData.Firecoin.ToString();
+        if (waterCoinText != null) waterCoinText.text = saveData.Watercoin.ToString();
+        if (earthCoinText != null) earthCoinText.text = saveData.Earthcoin.ToString();
+        if (windCoinText != null) windCoinText.text = saveData.Windcoin.ToString();
+        if (lightCoinText != null) lightCoinText.text = saveData.Lightcoin.ToString();
+    }
+    public void ShowBackdropDimmer()
+    {
+        if (backdropDimmer == null) return;
+
+        backdropDimmer.blocksRaycasts = true;
+        backdropDimmer.interactable = true;
+
+        if (dimRoutine != null) StopCoroutine(dimRoutine);
+        dimRoutine = StartCoroutine(FadeBackdropRoutine(dimmedAlpha, true));
+    }
+
+    // Call this from an Animation Event when the Upgrade Menu closes / slides down
+    public void HideBackdropDimmer()
+    {
+        if (backdropDimmer == null) return;
+
+        if (dimRoutine != null) StopCoroutine(dimRoutine);
+        dimRoutine = StartCoroutine(FadeBackdropRoutine(0f, false));
+    }
+
+    private System.Collections.IEnumerator FadeBackdropRoutine(float targetAlpha, bool keepBlockingAtEnd)
+    {
+        float startAlpha = backdropDimmer.alpha;
+        float elapsed = 0f;
+
+        while (elapsed < dimFadeDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            backdropDimmer.alpha = Mathf.Lerp(startAlpha, targetAlpha, elapsed / dimFadeDuration);
+            yield return null;
+        }
+
+        backdropDimmer.alpha = targetAlpha;
+        backdropDimmer.blocksRaycasts = keepBlockingAtEnd;
+        backdropDimmer.interactable = keepBlockingAtEnd;
+        dimRoutine = null;
     }
     private void OnEnable()
     {
@@ -146,6 +222,7 @@ public class MenuShop : MonoBehaviour
         LoadEquippedSlotsFromSave();
         LoadSkillTree();
         LoadUpgradesPage();
+        UpdateCurrencyUI();
         SelectInitialSpellForDisplay();
     }
     private Sprite GetSpellIcon(string spellName)
@@ -168,7 +245,11 @@ public class MenuShop : MonoBehaviour
         if (saveData == null) saveData = SaveSystem.Load() ?? new SaveData();
         int totalUnlockedInElement = allSpells.Count(s => s.element == element && IsSpellUnlocked(s.spellName));
         int treeUnlocksPurchased = Mathf.Max(0, totalUnlockedInElement - 1);
-        return Mathf.Max(1, Mathf.RoundToInt(baseSpellUnlockCost * Mathf.Pow(spellCostMultiplier, treeUnlocksPurchased)));
+
+        int[] shardCurve = { 1, 3, 10, 40, 90 };
+        if (treeUnlocksPurchased < shardCurve.Length)
+            return shardCurve[treeUnlocksPurchased];
+        return 25 * treeUnlocksPurchased * treeUnlocksPurchased - 50 * treeUnlocksPurchased + 40;
     }
     public int GetNextDamageUpgradeCost()
     {
@@ -189,7 +270,7 @@ public class MenuShop : MonoBehaviour
     {
         if (baseStatUpgradeCost <= 0) return 0;
         int clampedLevel = Mathf.Max(0, currentLevel);
-        return Mathf.Max(1, Mathf.RoundToInt(baseStatUpgradeCost * Mathf.Pow(statCostMultiplier, clampedLevel)));
+        return baseStatUpgradeCost + (100 * clampedLevel) + (50 * clampedLevel * clampedLevel);
     }
     public int GetNextSlotUpgradeCost(SpellsList.Element element)
     {
@@ -395,6 +476,18 @@ public class MenuShop : MonoBehaviour
         PopulateElementBranch(earthTreeParent, SpellsList.Element.Earth);
         PopulateElementBranch(windTreeParent, SpellsList.Element.Wind);
         PopulateElementBranch(lightTreeParent, SpellsList.Element.Lightning);
+        UpdateSpellCostLabel(fireSpellCostText, SpellsList.Element.Fire);
+        UpdateSpellCostLabel(waterSpellCostText, SpellsList.Element.Water);
+        UpdateSpellCostLabel(earthSpellCostText, SpellsList.Element.Earth);
+        UpdateSpellCostLabel(windSpellCostText, SpellsList.Element.Wind);
+        UpdateSpellCostLabel(lightSpellCostText, SpellsList.Element.Lightning);
+    }
+
+    private void UpdateSpellCostLabel(TextMeshProUGUI label, SpellsList.Element element)
+    {
+        if (label == null) return;
+        bool hasLockedSpell = allSpells.Any(s => s.element == element && !IsSpellUnlocked(s.spellName));
+        label.text = hasLockedSpell ? $"Cost: {GetNextSpellUnlockCost(element)}" : "MAX";
     }
     private void PopulateElementBranch(Transform elementParent, SpellsList.Element element)
     {
@@ -441,6 +534,7 @@ public class MenuShop : MonoBehaviour
         SaveSystem.Save(saveData);
         LoadSpellList();
         LoadSkillTree();
+        UpdateCurrencyUI();
     }
     private bool TrySpendElementCoin(SpellsList.Element element, int cost)
     {
@@ -481,6 +575,22 @@ public class MenuShop : MonoBehaviour
         UpdateUpgradeBar(earthSlotsParent, saveData.earthSlots * 3);
         UpdateUpgradeBar(windSlotsParent, saveData.windSlots * 3);
         UpdateUpgradeBar(lightningSlotsParent, saveData.lightningSlots * 3);
+        if (dmgCostText != null)
+            dmgCostText.text = saveData.dmgLevel >= 9 ? "MAX" : $"Cost: {GetNextDamageUpgradeCost()}";
+        if (spdCostText != null)
+            spdCostText.text = saveData.speedLevel >= 9 ? "MAX" : $"Cost: {GetNextSpeedUpgradeCost()}";
+        if (hpCostText != null)
+            hpCostText.text = saveData.hpLevel >= 9 ? "MAX" : $"Cost: {GetNextHpUpgradeCost()}";
+        if (fireSlotCostText != null)
+            fireSlotCostText.text = saveData.fireSlots >= 3 ? "MAX" : $"Cost: {GetNextSlotUpgradeCost(SpellsList.Element.Fire)}";
+        if (waterSlotCostText != null)
+            waterSlotCostText.text = saveData.waterSlots >= 3 ? "MAX" : $"Cost: {GetNextSlotUpgradeCost(SpellsList.Element.Water)}";
+        if (earthSlotCostText != null)
+            earthSlotCostText.text = saveData.earthSlots >= 3 ? "MAX" : $"Cost: {GetNextSlotUpgradeCost(SpellsList.Element.Earth)}";
+        if (windSlotCostText != null)
+            windSlotCostText.text = saveData.windSlots >= 3 ? "MAX" : $"Cost: {GetNextSlotUpgradeCost(SpellsList.Element.Wind)}";
+        if (lightningSlotCostText != null)
+            lightningSlotCostText.text = saveData.lightningSlots >= 3 ? "MAX" : $"Cost: {GetNextSlotUpgradeCost(SpellsList.Element.Lightning)}";
     }
     public void UpgradeDamage()
     {
@@ -490,6 +600,7 @@ public class MenuShop : MonoBehaviour
         saveData.dmgLevel++;
         SaveSystem.Save(saveData);
         LoadUpgradesPage();
+        UpdateCurrencyUI();
     }
     public void UpgradeSpeed()
     {
@@ -499,6 +610,7 @@ public class MenuShop : MonoBehaviour
         saveData.speedLevel++;
         SaveSystem.Save(saveData);
         LoadUpgradesPage();
+        UpdateCurrencyUI();
     }
     public void UpgradeHp()
     {
@@ -508,6 +620,7 @@ public class MenuShop : MonoBehaviour
         saveData.hpLevel++;
         SaveSystem.Save(saveData);
         LoadUpgradesPage();
+        UpdateCurrencyUI();
     }
     public void UpgradeFireSlots() => TryUpgradeElementSlot(SpellsList.Element.Fire);
     public void UpgradeIceSlots() => TryUpgradeElementSlot(SpellsList.Element.Water);
@@ -519,7 +632,7 @@ public class MenuShop : MonoBehaviour
         if (saveData == null) saveData = SaveSystem.Load() ?? new SaveData();
         int currentSlots = GetUnlockedSlotCountForElement(element);
         if (currentSlots >= 3) return;
-        if (!TrySpendElementCoin(element, GetNextSlotUpgradeCost(element))) return;
+        if (!TrySpendGold(GetNextSlotUpgradeCost(element))) return;
         switch (element)
         {
             case SpellsList.Element.Fire: saveData.fireSlots++; break;
@@ -531,6 +644,7 @@ public class MenuShop : MonoBehaviour
         SaveSystem.Save(saveData);
         LoadUpgradesPage();
         LoadEquippedSlotsFromSave();
+        UpdateCurrencyUI();
     }
     private bool TrySpendGold(int cost)
     {

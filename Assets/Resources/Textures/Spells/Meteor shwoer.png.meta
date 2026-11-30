@@ -1,0 +1,619 @@
+fileFormatVersion: 2
+guid: e410f2028c8b31743b4c23e74b5fca3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5864365679865988267
+    second: Meteor shwoer_0
+  - first:
+      213: -6046979469289682070
+    second: Meteor shwoer_1
+  - first:
+      213: -8384214470939414893
+    second: Meteor shwoer_2
+  - first:
+      213: -2545899025756672259
+    second: Meteor shwoer_3
+  - first:
+      213: 525586689359699183
+    second: Meteor shwoer_4
+  - first:
+      213: 2313428959402297684
+    second: Meteor shwoer_5
+  - first:
+      213: -5221374568433205506
+    second: Meteor shwoer_6
+  - first:
+      213: -556729777957012203
+    second: Meteor shwoer_7
+  - first:
+      213: 1317681665240425393
+    second: Meteor shwoer_8
+  - first:
+      213: 427873924786458390
+    second: Meteor shwoer_9
+  - first:
+      213: 9105942987949796309
+    second: Meteor shwoer_10
+  - first:
+      213: 580748396985642074
+    second: Meteor shwoer_11
+  - first:
+      213: 7579440019512660942
+    second: Meteor shwoer_12
+  - first:
+      213: 1579173519617945535
+    second: Meteor shwoer_13
+  - first:
+      213: 1652675217748266096
+    second: Meteor shwoer_14
+  - first:
+      213: -8157150680881671529
+    second: Meteor shwoer_15
+  - first:
+      213: -9082593257246622775
+    second: Meteor shwoer_16
+  - first:
+      213: -2494474973393083994
+    second: Meteor shwoer_17
+  - first:
+      213: 8840604727056577433
+    second: Meteor shwoer_18
+  - first:
+      213: -8650513881661907278
+    second: Meteor shwoer_19
+  - first:
+      213: 7038477000149933917
+    second: Meteor shwoer_20
+  - first:
+      213: -6532230638633105008
+    second: Meteor shwoer_21
+  - first:
+      213: -7844438196689290819
+    second: Meteor shwoer_22
+  - first:
+      213: 7825644186014707358
+    second: Meteor shwoer_23
+  - first:
+      213: -1929459812338879305
+    second: Meteor shwoer_24
+  - first:
+      213: 8388222048916716238
+    second: Meteor shwoer_25
+  - first:
+      213: -7002436239784242287
+    second: Meteor shwoer_26
+  - first:
+      213: -3696170424183101781
+    second: Meteor shwoer_27
+  - first:
+      213: -4031529899629038361
+    second: Meteor shwoer_28
+  - first:
+      213: -742712291142221895
+    second: Meteor shwoer_29
+  - first:
+      213: 2676286217171094701
+    second: Meteor shwoer_30
+  - first:
+      213: -2173085642602255699
+    second: Meteor shwoer_31
+  - first:
+      213: 7843613212383264399
+    second: Meteor shwoer_32
+  - first:
+      213: -4761925172041713740
+    second: Meteor shwoer_33
+  - first:
+      213: 5699982234134129740
+    second: Meteor shwoer_34
+  - first:
+      213: 1742251366905363749
+    second: Meteor shwoer_35
+  - first:
+      213: 6993372599396191477
+    second: Meteor shwoer_36
+  - first:
+      213: 670260513591720029
+    second: Meteor shwoer_37
+  - first:
+      213: -8212313005796250594
+    second: Meteor shwoer_38
+  - first:
+      213: 28382463518220238
+    second: Meteor shwoer_39
+  - first:
+      213: -8449559483334890476
+    second: Meteor shwoer_40
+  - first:
+      213: -1936706122532444965
+    second: Meteor shwoer_41
+  - first:
+      213: 6054796965031918643
+    second: Meteor shwoer_42
+  - first:
+      213: 8024061228997443788
+    second: Meteor shwoer_43
+  - first:
+      213: -3400790900656858675
+    second: Meteor shwoer_44
+  - first:
+      213: -5091857031558745351
+    second: Meteor shwoer_45
+  - first:
+      213: -7465077826833473758
+    second: Meteor shwoer_46
+  - first:
+      213: -3757168680806446254
+    second: Meteor shwoer_47
+  - first:
+      213: 8994945523154810216
+    second: Meteor shwoer_48
+  - first:
+      213: 5270111574064230473
+    second: Meteor shwoer_49
+  - first:
+      213: -5458064454260982540
+    second: Meteor shwoer_50
+  - first:
+      213: 7630585474546379873
+    second: Meteor shwoer_51
+  - first:
+      213: -8825319511626334908
+    second: Meteor shwoer_52
+  - first:
+      213: -8898731605275809940
+    second: Meteor shwoer_53
+  - first:
+      213: 491218322590287679
+    second: Meteor shwoer_54
+  - first:
+      213: 1742569957321000877
+    second: Meteor shwoer_55
+  - first:
+      213: -5834490620717849085
+    second: Meteor shwoer_56
+  - first:
+      213: 6475958220621804762
+    second: Meteor shwoer_57
+  - first:
+      213: 154935113810184676
+    second: Meteor shwoer_58
+  - first:
+      213: 1087774894427864443
+    second: Meteor shwoer_59
+  - first:
+      213: 6414906617332248855
+    second: Meteor shwoer_60
+  - first:
+      213: 9039585386051603659
+    second: Meteor shwoer_61
+  - first:
+      213: 5472163261038155945
+    second: Meteor shwoer_62
+  - first:
+      213: 569097464272789169
+    second: Meteor shwoer_63
+  - first:
+      213: 7936746272740936630
+    second: Meteor shwoer_64
+  - first:
+      213: 4289970973064459883
+    second: Meteor shwoer_65
+  - first:
+      213: -1208324732017797930
+    second: Meteor shwoer_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Meteor shwoer_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4876dd389626150800000000000000
+      internalID: 5864365679865988267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b88e00630d41ca0800000000000000
+      internalID: -6046979469289682070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e67f23c5945ab80800000000000000
+      internalID: -8384214470939414893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfea2c723562bacd0800000000000000
+      internalID: -2545899025756672259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec55fd2f424b4700800000000000000
+      internalID: 525586689359699183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459864aa163fa1020800000000000000
+      internalID: 2313428959402297684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efeb7497e73f987b0800000000000000
+      internalID: -5221374568433205506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_7
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d7df477391648f0800000000000000
+      internalID: -556729777957012203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_8
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b363bf3e78594210800000000000000
+      internalID: 1317681665240425393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_9
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f8c8f411d10f500800000000000000
+      internalID: 427873924786458390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_10
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbe4b5f6eece5e70800000000000000
+      internalID: 9105942987949796309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_11
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ce432179b3f0800800000000000000
+      internalID: 580748396985642074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor shwoer_12
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 10
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec39e674a849f2960800000000000000
+      internalID: 7579440019512660942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":69.0},"gridSpriteOffset":{"x":0.0,"y":17.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Meteor shwoer_0: 5864365679865988267
+      Meteor shwoer_1: -6046979469289682070
+      Meteor shwoer_10: 9105942987949796309
+      Meteor shwoer_11: 580748396985642074
+      Meteor shwoer_12: 7579440019512660942
+      Meteor shwoer_2: -8384214470939414893
+      Meteor shwoer_3: -2545899025756672259
+      Meteor shwoer_4: 525586689359699183
+      Meteor shwoer_5: 2313428959402297684
+      Meteor shwoer_6: -5221374568433205506
+      Meteor shwoer_7: -556729777957012203
+      Meteor shwoer_8: 1317681665240425393
+      Meteor shwoer_9: 427873924786458390
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

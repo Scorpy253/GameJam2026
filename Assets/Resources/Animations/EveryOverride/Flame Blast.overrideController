@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Flame Blast
+  m_Controller: {fileID: 9100000, guid: dd137d2038dc2ff4bbda06998defe217, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 1390441c2bb40e640af863445f6ac5f0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2e80fee94d83ecd4e92484cbcd3cd704, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d31194d8fb02aa545a320083bfdea03c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2e9cd56d9686fa340a86cc40a4d2f7b4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a3f0c6c366a20844d99ab6424d66dc73, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8853e300c9d82e54c890d4faa4d383f0, type: 2}

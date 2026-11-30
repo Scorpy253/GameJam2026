@@ -1,0 +1,3167 @@
+fileFormatVersion: 2
+guid: 0886c99d696c18946a10862a1eb8e1e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2618276118468134135
+    second: Lightning Barrage_0
+  - first:
+      213: 6280259983088304385
+    second: Lightning Barrage_1
+  - first:
+      213: -2905609434691005782
+    second: Lightning Barrage_2
+  - first:
+      213: -7350728379027523287
+    second: Lightning Barrage_3
+  - first:
+      213: 2249730650009890809
+    second: Lightning Barrage_4
+  - first:
+      213: 8537944705810988046
+    second: Lightning Barrage_5
+  - first:
+      213: 5617866715398032584
+    second: Lightning Barrage_6
+  - first:
+      213: 8487337075840665750
+    second: Lightning Barrage_7
+  - first:
+      213: -7974733000101987660
+    second: Lightning Barrage_8
+  - first:
+      213: -746442781035801894
+    second: Lightning Barrage_9
+  - first:
+      213: -6047628377986064784
+    second: Lightning Barrage_10
+  - first:
+      213: 9045416142548321224
+    second: Lightning Barrage_11
+  - first:
+      213: 8668853116349866092
+    second: Lightning Barrage_12
+  - first:
+      213: 19599588222217014
+    second: Lightning Barrage_13
+  - first:
+      213: -311331295598802348
+    second: Lightning Barrage_14
+  - first:
+      213: -5914716791674917777
+    second: Lightning Barrage_15
+  - first:
+      213: -563013571871738957
+    second: Lightning Barrage_16
+  - first:
+      213: 3758140627696885503
+    second: Lightning Barrage_17
+  - first:
+      213: -6022017288721239628
+    second: Lightning Barrage_18
+  - first:
+      213: -4315226297699363115
+    second: Lightning Barrage_19
+  - first:
+      213: 7050071442436644088
+    second: Lightning Barrage_20
+  - first:
+      213: 7210452853921997669
+    second: Lightning Barrage_21
+  - first:
+      213: 7679366350263570405
+    second: Lightning Barrage_22
+  - first:
+      213: 35087986049523827
+    second: Lightning Barrage_23
+  - first:
+      213: -5669105561772917068
+    second: Lightning Barrage_24
+  - first:
+      213: 1877395563736144740
+    second: Lightning Barrage_25
+  - first:
+      213: -7364677478491311572
+    second: Lightning Barrage_26
+  - first:
+      213: 7427924947328316891
+    second: Lightning Barrage_27
+  - first:
+      213: 4515629108577670679
+    second: Lightning Barrage_28
+  - first:
+      213: -998944680537567056
+    second: Lightning Barrage_29
+  - first:
+      213: 5812407117170907192
+    second: Lightning Barrage_30
+  - first:
+      213: -5193048555994209664
+    second: Lightning Barrage_31
+  - first:
+      213: 6411133835248720371
+    second: Lightning Barrage_32
+  - first:
+      213: -8080107901219687961
+    second: Lightning Barrage_33
+  - first:
+      213: 5725284863493107991
+    second: Lightning Barrage_34
+  - first:
+      213: -7070266501499299345
+    second: Lightning Barrage_35
+  - first:
+      213: 6613273910549166885
+    second: Lightning Barrage_36
+  - first:
+      213: -7383598199442753135
+    second: Lightning Barrage_37
+  - first:
+      213: -1179578250198810085
+    second: Lightning Barrage_38
+  - first:
+      213: 5007876160399423398
+    second: Lightning Barrage_39
+  - first:
+      213: -3832453996478768798
+    second: Lightning Barrage_40
+  - first:
+      213: 8251027417604201753
+    second: Lightning Barrage_41
+  - first:
+      213: -3362271405216790484
+    second: Lightning Barrage_42
+  - first:
+      213: -7244904773410046118
+    second: Lightning Barrage_43
+  - first:
+      213: -937452335846779510
+    second: Lightning Barrage_44
+  - first:
+      213: -3274965338354846383
+    second: Lightning Barrage_45
+  - first:
+      213: -8649313441502664483
+    second: Lightning Barrage_46
+  - first:
+      213: -5514173547915009297
+    second: Lightning Barrage_47
+  - first:
+      213: 8200668561939259098
+    second: Lightning Barrage_48
+  - first:
+      213: -8466696306450891610
+    second: Lightning Barrage_49
+  - first:
+      213: 6983738743751555775
+    second: Lightning Barrage_50
+  - first:
+      213: -6342005578073312622
+    second: Lightning Barrage_51
+  - first:
+      213: -2205600745743813202
+    second: Lightning Barrage_52
+  - first:
+      213: -3387256624381132974
+    second: Lightning Barrage_53
+  - first:
+      213: -6709091083923429747
+    second: Lightning Barrage_54
+  - first:
+      213: -7715614822880086989
+    second: Lightning Barrage_55
+  - first:
+      213: 2671931225665241725
+    second: Lightning Barrage_56
+  - first:
+      213: 1655016321037866118
+    second: Lightning Barrage_57
+  - first:
+      213: 2401438083046949356
+    second: Lightning Barrage_58
+  - first:
+      213: -8095689667572172294
+    second: Lightning Barrage_59
+  - first:
+      213: 4269682501797042431
+    second: Lightning Barrage_60
+  - first:
+      213: 665924978569726570
+    second: Lightning Barrage_61
+  - first:
+      213: 1678078237863848993
+    second: Lightning Barrage_62
+  - first:
+      213: -5954916497021799262
+    second: Lightning Barrage_63
+  - first:
+      213: 4307978404854892575
+    second: Lightning Barrage_64
+  - first:
+      213: -3912807612744162378
+    second: Lightning Barrage_65
+  - first:
+      213: -8317282649405288020
+    second: Lightning Barrage_66
+  - first:
+      213: -3518153258930806876
+    second: Lightning Barrage_67
+  - first:
+      213: 8050715959190816406
+    second: Lightning Barrage_68
+  - first:
+      213: -7902205805085160705
+    second: Lightning Barrage_69
+  - first:
+      213: -4618427532355560275
+    second: Lightning Barrage_70
+  - first:
+      213: 2339346337822411252
+    second: Lightning Barrage_71
+  - first:
+      213: 6207536132853063009
+    second: Lightning Barrage_72
+  - first:
+      213: -7060029643921884102
+    second: Lightning Barrage_73
+  - first:
+      213: -4007580237200074406
+    second: Lightning Barrage_74
+  - first:
+      213: -8436321042457367384
+    second: Lightning Barrage_75
+  - first:
+      213: -5636315279896323536
+    second: Lightning Barrage_76
+  - first:
+      213: -8334253154615381195
+    second: Lightning Barrage_77
+  - first:
+      213: 2459056922042784939
+    second: Lightning Barrage_78
+  - first:
+      213: 6088721481901386779
+    second: Lightning Barrage_79
+  - first:
+      213: -5355026688871519487
+    second: Lightning Barrage_80
+  - first:
+      213: -3744698318775167637
+    second: Lightning Barrage_81
+  - first:
+      213: 8294309147352143275
+    second: Lightning Barrage_82
+  - first:
+      213: -7008110413930811142
+    second: Lightning Barrage_83
+  - first:
+      213: 968269260972001191
+    second: Lightning Barrage_84
+  - first:
+      213: -1578715590950416842
+    second: Lightning Barrage_85
+  - first:
+      213: 1702343570019426146
+    second: Lightning Barrage_86
+  - first:
+      213: 2685403987218032577
+    second: Lightning Barrage_87
+  - first:
+      213: -7799776118934142447
+    second: Lightning Barrage_88
+  - first:
+      213: -505376333087522422
+    second: Lightning Barrage_89
+  - first:
+      213: -910035995516107606
+    second: Lightning Barrage_90
+  - first:
+      213: 8030826777206593194
+    second: Lightning Barrage_91
+  - first:
+      213: -6406144936261933384
+    second: Lightning Barrage_92
+  - first:
+      213: 2031737603120345267
+    second: Lightning Barrage_93
+  - first:
+      213: 354984564824880688
+    second: Lightning Barrage_94
+  - first:
+      213: -6248255990479924568
+    second: Lightning Barrage_95
+  - first:
+      213: -3593285725951363
+    second: Lightning Barrage_96
+  - first:
+      213: -2425743702713801853
+    second: Lightning Barrage_97
+  - first:
+      213: -3819557119246293617
+    second: Lightning Barrage_98
+  - first:
+      213: 2820653128101022774
+    second: Lightning Barrage_99
+  - first:
+      213: 4657822890431826237
+    second: Lightning Barrage_100
+  - first:
+      213: 7652906173198719015
+    second: Lightning Barrage_101
+  - first:
+      213: -3636920487580809776
+    second: Lightning Barrage_102
+  - first:
+      213: 7010393774619799523
+    second: Lightning Barrage_103
+  - first:
+      213: -655048891641729609
+    second: Lightning Barrage_104
+  - first:
+      213: -2564430770522423533
+    second: Lightning Barrage_105
+  - first:
+      213: 2403372348758981176
+    second: Lightning Barrage_106
+  - first:
+      213: -7653422169720834643
+    second: Lightning Barrage_107
+  - first:
+      213: 3616276819133457916
+    second: Lightning Barrage_108
+  - first:
+      213: -5374556081104703209
+    second: Lightning Barrage_109
+  - first:
+      213: 2426196868819013318
+    second: Lightning Barrage_110
+  - first:
+      213: -7968798724697028652
+    second: Lightning Barrage_111
+  - first:
+      213: -6975844429768454247
+    second: Lightning Barrage_112
+  - first:
+      213: -2545723026591384924
+    second: Lightning Barrage_113
+  - first:
+      213: 672019295522732456
+    second: Lightning Barrage_114
+  - first:
+      213: -7418697122357354628
+    second: Lightning Barrage_115
+  - first:
+      213: 7059017904491080566
+    second: Lightning Barrage_116
+  - first:
+      213: -4750161173706485918
+    second: Lightning Barrage_117
+  - first:
+      213: 3484775516783729001
+    second: Lightning Barrage_118
+  - first:
+      213: -106349539075771502
+    second: Lightning Barrage_119
+  - first:
+      213: 4268809067614125574
+    second: Lightning Barrage_120
+  - first:
+      213: -1655340907852016232
+    second: Lightning Barrage_121
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lightning Barrage_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 90
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b71d21eb30aabd0800000000000000
+      internalID: -2618276118468134135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 122
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101441d2e27f72750800000000000000
+      internalID: 6280259983088304385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_2
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 53
+        width: 53
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2183d1d933da7d0800000000000000
+      internalID: -2905609434691005782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_3
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 102
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9297eaf2c77fcf990800000000000000
+      internalID: -7350728379027523287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_4
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 16
+        width: 153
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffe52a4b16a83f10800000000000000
+      internalID: 2249730650009890809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_5
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 14
+        width: 178
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c7ac5597fdc7670800000000000000
+      internalID: 8537944705810988046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_6
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 15
+        width: 327
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc4ace430ca6fd40800000000000000
+      internalID: 5617866715398032584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_7
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6984c764a1419c570800000000000000
+      internalID: 8487337075840665750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_8
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baf55e969e045190800000000000000
+      internalID: -7974733000101987660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_9
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 124
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2d437de3a14a5f0800000000000000
+      internalID: -746442781035801894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_10
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 87
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e919c2802821ca0800000000000000
+      internalID: -6047628377986064784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_11
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 96
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c34d269e06c78d70800000000000000
+      internalID: 9045416142548321224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_12
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 94
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c606212daf3fd4870800000000000000
+      internalID: 8668853116349866092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_13
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 80
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63baabdb8b1a54000800000000000000
+      internalID: 19599588222217014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_14
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 83
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a0f5e06ddedabf0800000000000000
+      internalID: -311331295598802348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_15
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cad2d5a64baeda0800000000000000
+      internalID: -5914716791674917777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_16
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b37cdca326cf28f0800000000000000
+      internalID: -563013571871738957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_17
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 120
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe16d94df8972430800000000000000
+      internalID: 3758140627696885503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_18
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 101
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b172829e2f7d6ca0800000000000000
+      internalID: -6022017288721239628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_19
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 81
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d694389b8c3d14c0800000000000000
+      internalID: -4315226297699363115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_20
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 80
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcdf8fbf92e6d160800000000000000
+      internalID: 7050071442436644088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_21
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 86
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563e8b30baca01460800000000000000
+      internalID: 7210452853921997669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_22
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 85
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef4c8f2207929a60800000000000000
+      internalID: 7679366350263570405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_23
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 16
+        width: 112
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370ad506658ac7000800000000000000
+      internalID: 35087986049523827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_24
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 85
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be755c178a4351b0800000000000000
+      internalID: -5669105561772917068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_25
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 78
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b136f7159dd0a10800000000000000
+      internalID: 1877395563736144740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_26
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 71
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22b4316ad86bc990800000000000000
+      internalID: -7364677478491311572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_27
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 66
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd534cf726a451760800000000000000
+      internalID: 7427924947328316891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_28
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 80
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7169f2adfbcbaae30800000000000000
+      internalID: 4515629108577670679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_29
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 77
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0da4e0b190322f0800000000000000
+      internalID: -998944680537567056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_30
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 81
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8389ce44a71d9a050800000000000000
+      internalID: 5812407117170907192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_31
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 72
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0822c9e2ad59ee7b0800000000000000
+      internalID: -5193048555994209664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_32
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 86
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9dc79614ce8f850800000000000000
+      internalID: 6411133835248720371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_33
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 73
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e139f09ca0bddf80800000000000000
+      internalID: -8080107901219687961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_34
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 78
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7117d6edf3c447f40800000000000000
+      internalID: 5725284863493107991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_35
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 23
+        width: 28
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe95ac6a31e51ed90800000000000000
+      internalID: -7070266501499299345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_36
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 89
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b34a0459117cb50800000000000000
+      internalID: 6613273910549166885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_37
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 83
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199300ebe80388990800000000000000
+      internalID: -7383598199442753135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_38
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 85
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b128f14c4db41afe0800000000000000
+      internalID: -1179578250198810085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_39
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 60
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a731c3c5dc8f7540800000000000000
+      internalID: 5007876160399423398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_40
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 51
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2695bd9356360dac0800000000000000
+      internalID: -3832453996478768798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_41
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 61
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d9e4278b9818270800000000000000
+      internalID: 8251027417604201753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_42
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 76
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28899598ffc651d0800000000000000
+      internalID: -3362271405216790484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_43
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 75
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fbc556e7de47b90800000000000000
+      internalID: -7244904773410046118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_44
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 62
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a851eff31108df2f0800000000000000
+      internalID: -937452335846779510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_45
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 56
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15574a3506cfc82d0800000000000000
+      internalID: -3274965338354846383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_46
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 67
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8e830404777f780800000000000000
+      internalID: -8649313441502664483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_47
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 53
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2abae9f58b973b0800000000000000
+      internalID: -5514173547915009297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_48
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 47
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade5a1bab90aec170800000000000000
+      internalID: 8200668561939259098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_49
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 76
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acf1e85190408a80800000000000000
+      internalID: -8466696306450891610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_50
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 68
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbab171d2693be060800000000000000
+      internalID: 6983738743751555775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_51
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 63
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292f463378bacf7a0800000000000000
+      internalID: -6342005578073312622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_52
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 31
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea57a99bec12461e0800000000000000
+      internalID: -2205600745743813202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_53
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 62
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f7caceb0c0ef0d0800000000000000
+      internalID: -3387256624381132974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_54
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 41
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86e009943584e2a0800000000000000
+      internalID: -6709091083923429747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_55
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 66
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3347e7a9231ace490800000000000000
+      internalID: -7715614822880086989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_56
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 63
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d720d021b4b941520800000000000000
+      internalID: 2671931225665241725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_57
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 59
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6849fe8439cc7f610800000000000000
+      internalID: 1655016321037866118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_58
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 60
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1cb12963f935120800000000000000
+      internalID: 2401438083046949356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_59
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 55
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af97f80e32556af80800000000000000
+      internalID: -8095689667572172294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_60
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 62
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff850571d95f04b30800000000000000
+      internalID: 4269682501797042431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_61
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 63
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a45b26d37dd3900800000000000000
+      internalID: 665924978569726570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_62
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 59
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c2039344bb94710800000000000000
+      internalID: 1678078237863848993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_63
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 66
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4f6e71ff2eb5da0800000000000000
+      internalID: -5954916497021799262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_64
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 48
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f180e69d88309cb30800000000000000
+      internalID: 4307978404854892575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_65
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3a0f7053ae2b9c0800000000000000
+      internalID: -3912807612744162378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_66
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 15
+        width: 77
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca19da94f73139c80800000000000000
+      internalID: -8317282649405288020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_67
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 43
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afdb0040420d2fc0800000000000000
+      internalID: -3518153258930806876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_68
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6960327a283e9bf60800000000000000
+      internalID: 8050715959190816406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_69
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 16
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa8edd10b9b55290800000000000000
+      internalID: -7902205805085160705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_70
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 45
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac1019f0ac08efb0800000000000000
+      internalID: -4618427532355560275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_71
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 57
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f904809917077020800000000000000
+      internalID: 2339346337822411252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_72
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 41
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ddb115939952650800000000000000
+      internalID: 6207536132853063009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_73
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 51
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cfe4ac17cb50e90800000000000000
+      internalID: -7060029643921884102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_74
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 57
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5950d0e1073268c0800000000000000
+      internalID: -4007580237200074406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_75
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 32
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acec2d95ba2cea80800000000000000
+      internalID: -8436321042457367384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_76
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 32
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a5cab8d19c7c1b0800000000000000
+      internalID: -5636315279896323536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_77
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533b8f2a9e8c65c80800000000000000
+      internalID: -8334253154615381195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_78
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 28
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac53d0fd33502220800000000000000
+      internalID: 2459056922042784939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_79
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ca509adeb7f7450800000000000000
+      internalID: 6088721481901386779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_80
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 35
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ba31f399f1fa5b0800000000000000
+      internalID: -5355026688871519487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_81
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 25
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65576628b8280cc0800000000000000
+      internalID: -3744698318775167637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_82
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 39
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba59231793e4b1370800000000000000
+      internalID: 8294309147352143275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_83
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 28
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af030f685b03ebe90800000000000000
+      internalID: -7008110413930811142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_84
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a78a2343cbff6d00800000000000000
+      internalID: 968269260972001191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_85
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 35
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e8700d886471ae0800000000000000
+      internalID: -1578715590950416842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_86
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 25
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f9da02570ff9710800000000000000
+      internalID: 1702343570019426146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_87
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 32
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c76c80d2b8744520800000000000000
+      internalID: 2685403987218032577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_88
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 22
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1120b5fd1f0a1c390800000000000000
+      internalID: -7799776118934142447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_89
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 35
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81cd6417ea8cf8f0800000000000000
+      internalID: -505376333087522422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_90
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 27
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4817a6517ee53f0800000000000000
+      internalID: -910035995516107606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_91
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6181c976a337f60800000000000000
+      internalID: 8030826777206593194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_92
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 26
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6a0762f1dc817a0800000000000000
+      internalID: -6406144936261933384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_93
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 32
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0baced59e223c10800000000000000
+      internalID: 2031737603120345267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_94
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 42
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0363227b4982de400800000000000000
+      internalID: 354984564824880688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_95
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 21
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2dcb5084cb949a0800000000000000
+      internalID: -6248255990479924568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_96
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 36
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a6ab8fceb33fff0800000000000000
+      internalID: -3593285725951363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_97
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 21
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3836a9b54f6065ed0800000000000000
+      internalID: -2425743702713801853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_98
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 28
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85a20479053efac0800000000000000
+      internalID: -3819557119246293617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_99
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c4e075319f42720800000000000000
+      internalID: 2820653128101022774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_100
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d394fda9d39e3a040800000000000000
+      internalID: 4657822890431826237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_101
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 29
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72857e02e95943a60800000000000000
+      internalID: 7652906173198719015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_102
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 42
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5c765f510178dc0800000000000000
+      internalID: -3636920487580809776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_103
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 32
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efa2dfcefbe94160800000000000000
+      internalID: 7010393774619799523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_104
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 26
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd6e2fe08cc8e6f0800000000000000
+      internalID: -655048891641729609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_105
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 35
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ffde71dcf496cd0800000000000000
+      internalID: -2564430770522423533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_106
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 27
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a76c6ea6e7a5120800000000000000
+      internalID: 2403372348758981176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_107
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5b0b1161599c590800000000000000
+      internalID: -7653422169720834643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_108
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 26
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5eded6b989f2230800000000000000
+      internalID: 3616276819133457916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_109
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 26
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711b65848bdb965b0800000000000000
+      internalID: -5374556081104703209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_110
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 38
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce4f1992359ba120800000000000000
+      internalID: 2426196868819013318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_111
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 16
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d709d7c7c3296190800000000000000
+      internalID: -7968798724697028652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_112
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 31
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f83436372d03f90800000000000000
+      internalID: -6975844429768454247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_113
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 16
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aafc772566cbacd0800000000000000
+      internalID: -2545723026591384924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_114
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 35
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a937df1dfd735900800000000000000
+      internalID: 672019295522732456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_115
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 45
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f5dade54e7b0990800000000000000
+      internalID: -7418697122357354628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_116
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 35
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b2054426ba6f160800000000000000
+      internalID: 7059017904491080566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_117
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 19
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f4f577499041eb0800000000000000
+      internalID: -4750161173706485918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_118
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 19
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9695fdf8ed86c5030800000000000000
+      internalID: 3484775516783729001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_119
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 19
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293bc5d58ab268ef0800000000000000
+      internalID: -106349539075771502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_120
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 19
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e3b19da3bdd3b30800000000000000
+      internalID: 4268809067614125574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lightning Barrage_121
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 16
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895de45f63c0709e0800000000000000
+      internalID: -1655340907852016232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
