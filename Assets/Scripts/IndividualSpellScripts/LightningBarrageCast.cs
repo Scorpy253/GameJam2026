@@ -20,7 +20,7 @@ public class LightningBarrageCast : MonoBehaviour, SpellInterface
                 GameObject wave = Instantiate(lightningWavePrefab, spawnPos, Quaternion.identity);
                 if (wave.TryGetComponent(out SpellInterface spell))
                 {
-                    spell.OnCasting(dir, finalDamage * 0.45f, caster, element);
+                    spell.OnCasting(dir, finalDamage * 0.45f, this.transform, element);
                 }
             }
         }

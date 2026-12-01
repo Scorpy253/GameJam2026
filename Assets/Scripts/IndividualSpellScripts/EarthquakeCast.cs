@@ -53,6 +53,6 @@ public class EarthquakeCast : MonoBehaviour, SpellInterface
 
     void CameraShake()
     {
-        FeedbackManager.Shake(0.03f, 0.3f);
+        FeedbackManager.Shake(0.1f, 0.3f);
     }
 }

@@ -15,6 +15,7 @@ public class IceballCast : MonoBehaviour, SpellInterface
         anim = GetComponent<Animator>();
         target = ((Vector2)aimDir).normalized * 12f;
         elem = element;
+        audio = GetComponent<AudioSource>();
         if(caster.GetComponent<PlayerInformation>())
         {
             audio.Play();

@@ -22,7 +22,14 @@ public class MoveProjectile : MonoBehaviour
         }
         AttachHostileGlow();
     }
-
+    public void SlowDown(float modifier)
+    {
+        if (rb != null)
+        {
+            rb.gravityScale = 0f;
+            rb.linearVelocity = ((Vector2)TargetDirection).normalized * speed * modifier;
+        }
+    }    
     private void AttachHostileGlow()
     {
         Light2D glow = GetComponentInChildren<Light2D>();

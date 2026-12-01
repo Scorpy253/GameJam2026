@@ -9,6 +9,7 @@ public class LightningWaveCast : MonoBehaviour, SpellInterface
     private Animator anim;
     private readonly HashSet<Transform> hitEnemies = new HashSet<Transform>();
     private SpellsList.Element elem;
+    private AudioSource audio;
     public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
         damage = finalDamage;
@@ -16,9 +17,13 @@ public class LightningWaveCast : MonoBehaviour, SpellInterface
         Vector2 dir = ((Vector2)aimDir).normalized;
         velocity = dir * 11f;
         elem = element;
-        // Rotate sprite to face travel direction (assumes sprite points right / +X; subtract 90f if it points up / +Y)
         float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         transform.rotation = Quaternion.Euler(0f, 0f, angle);
+        audio = GetComponent<AudioSource>();
+        if(caster.GetComponent<PlayerInformation>())
+        {
+            audio.Play();
+        }
     }
     void Update()
     {

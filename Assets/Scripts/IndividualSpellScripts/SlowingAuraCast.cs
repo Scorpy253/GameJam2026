@@ -31,7 +31,7 @@ public class SlowingAuraCast : MonoBehaviour, SpellInterface
             if (proj != null && !slowedBodies.Contains(proj))
             {
                 slowedBodies.Add(proj);
-                proj.speedModifier = slowFactor;
+                proj.SlowDown(slowFactor);
             }
         }
         duration -= Time.deltaTime;
