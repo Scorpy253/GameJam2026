@@ -1,10 +1,12 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Audio;
+using UnityEngine.SceneManagement;
 
 public class MusicManager : MonoBehaviour
 {
     public static MusicManager Instance { get; private set; }
+
     [Header("Mixer Routing")]
     public AudioMixer mainMixer;
     public AudioMixerGroup musicGroup;
@@ -14,9 +16,6 @@ public class MusicManager : MonoBehaviour
     [Range(0f, 1f)] public float sfxVolume = 0.5f;
     public float crossfadeDuration = 1f;
     public AudioClip startingTrack;
-
-    private const string MusicPrefKey = "Settings_MusicVolume";
-    private const string SfxPrefKey = "Settings_SFXVolume";
 
     private AudioSource activeSource;
     private AudioSource secondarySource;
@@ -28,12 +27,17 @@ public class MusicManager : MonoBehaviour
     {
         if (Instance != null && Instance != this)
         {
+            if (startingTrack != null) Instance.startingTrack = startingTrack;
+            if (mainMixer != null) Instance.mainMixer = mainMixer;
+            if (musicGroup != null) Instance.musicGroup = musicGroup;
+            if (sfxGroup != null) Instance.sfxGroup = sfxGroup;
             Destroy(gameObject);
             return;
         }
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += OnSceneLoaded;
 
         EnsureAudioSources();
 
@@ -45,22 +49,50 @@ public class MusicManager : MonoBehaviour
         }
     }
 
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (Instance != this) return;
+
+        AudioListener.pause = false;
+        AudioListener.volume = 1f;
+        EnsureAudioSources();
+        ApplyMixerVolumes();
+
+        if (scene.name == "MainMenu" && startingTrack != null)
+        {
+            StopAllMusicRoutines();
+            activeSource.Stop();
+            activeSource.clip = startingTrack;
+            activeSource.loop = true;
+            activeSource.time = 0f;
+            activeSource.volume = 1f;
+            activeSource.Play();
+        }
+    }
+
     void Start()
     {
         if (Instance != this) return;
 
+        AudioListener.pause = false;
+        AudioListener.volume = 1f;
         EnsureAudioSources();
         ApplyMixerVolumes();
-        if (startingTrack != null)
+
+        if (startingTrack != null && !activeSource.isPlaying)
             PlayMusic(startingTrack, false);
     }
 
     private void OnValidate()
     {
         if (Application.isPlaying && mainMixer != null)
-        {
             ApplyMixerVolumes();
-        }
     }
 
     private void EnsureAudioSources()
@@ -68,26 +100,29 @@ public class MusicManager : MonoBehaviour
         if (activeSource == null)
         {
             activeSource = gameObject.AddComponent<AudioSource>();
-            activeSource.outputAudioMixerGroup = musicGroup;
             activeSource.loop = true;
             activeSource.playOnAwake = false;
+            activeSource.ignoreListenerPause = true;
         }
+        activeSource.outputAudioMixerGroup = musicGroup;
 
         if (secondarySource == null)
         {
             secondarySource = gameObject.AddComponent<AudioSource>();
-            secondarySource.outputAudioMixerGroup = musicGroup;
             secondarySource.loop = true;
             secondarySource.playOnAwake = false;
+            secondarySource.ignoreListenerPause = true;
         }
+        secondarySource.outputAudioMixerGroup = musicGroup;
 
         if (buttonVFX == null)
         {
             buttonVFX = gameObject.AddComponent<AudioSource>();
-            buttonVFX.outputAudioMixerGroup = sfxGroup;
             buttonVFX.loop = false;
             buttonVFX.playOnAwake = false;
+            buttonVFX.ignoreListenerPause = true;
         }
+        buttonVFX.outputAudioMixerGroup = sfxGroup;
     }
 
     public void SetMusicVolume(float value)
@@ -122,12 +157,9 @@ public class MusicManager : MonoBehaviour
 
     private void ApplyMixerVolumes()
     {
-        if (mainMixer == null)
-        {
-            return;
-        }
-        bool m = mainMixer.SetFloat("MusicVolume", ToDecibels(musicVolume));
-        bool s = mainMixer.SetFloat("SFXVolume", ToDecibels(sfxVolume));
+        if (mainMixer == null) return;
+        mainMixer.SetFloat("MusicVolume", ToDecibels(musicVolume));
+        mainMixer.SetFloat("SFXVolume", ToDecibels(sfxVolume));
     }
 
     private float ToDecibels(float linear)
@@ -146,7 +178,8 @@ public class MusicManager : MonoBehaviour
         if (newClip == null) return;
         EnsureAudioSources();
 
-        if (activeSource.clip == newClip && activeSource.isPlaying && fadeRoutine == null && activeSource.volume >= 0.99f) return;
+        if (activeSource.clip == newClip && activeSource.isPlaying && fadeRoutine == null && activeSource.volume >= 0.99f)
+            return;
 
         StopAllMusicRoutines();
         activeSource.loop = true;
@@ -221,8 +254,7 @@ public class MusicManager : MonoBehaviour
 
         EnsureAudioSources();
         AudioClip clip = Resources.Load<AudioClip>("Audio Files/MenuVFX/ButtonHover");
-        if (clip == null) return;
-        buttonVFX.PlayOneShot(clip, 1f);
+        if (clip != null) buttonVFX.PlayOneShot(clip, 1f);
     }
 
     public void ButtonPress()
@@ -235,8 +267,7 @@ public class MusicManager : MonoBehaviour
 
         EnsureAudioSources();
         AudioClip clip = Resources.Load<AudioClip>("Audio Files/MenuVFX/ButtonP1");
-        if (clip == null) return;
-        buttonVFX.PlayOneShot(clip, 1f);
+        if (clip != null) buttonVFX.PlayOneShot(clip, 1f);
     }
 
     public void StopMusic()
@@ -342,6 +373,7 @@ public class MusicManager : MonoBehaviour
         AudioClip fullTrack = Resources.Load<AudioClip>($"Audio Files/ArenaMusic/{element}Arena");
         AudioClip loopTrack = Resources.Load<AudioClip>($"Audio Files/ArenaMusic/{element}ArenaLoop");
         MusicManager.Instance.PlayArenaTrack(fullTrack, loopTrack, 1.5f);
+        DiscordPresenceManager.Instance?.SetArenaPresence(element);
     }
 
     private IEnumerator CrossfadeRoutine(AudioClip newClip, float duration, bool syncTime, bool loopTarget)
@@ -351,13 +383,9 @@ public class MusicManager : MonoBehaviour
         secondarySource.volume = 0f;
 
         if (syncTime && activeSource.isPlaying && newClip.length > 0f)
-        {
             secondarySource.time = activeSource.time % newClip.length;
-        }
         else
-        {
             secondarySource.time = 0f;
-        }
 
         secondarySource.Play();
 

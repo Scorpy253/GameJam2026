@@ -1,3 +1,4 @@
+using System.Buffers.Text;
 using UnityEngine;
 public class RejuvenationCast : MonoBehaviour, SpellInterface
 {
@@ -12,7 +13,13 @@ public class RejuvenationCast : MonoBehaviour, SpellInterface
     }
     public void Heal()
     {
-        casterRef.GetComponent<PlayerInformation>().BaseHP += (int)healAmount;
+        PlayerInformation player = casterRef.GetComponent<PlayerInformation>();
+        player.BaseHP += (int)healAmount;
+        if(player.BaseHP > player.MaxHP)
+        {
+            player.BaseHP = player.MaxHP;
+        }
+        PlayerHUDUI.UpdateHealth(player.BaseHP, player.MaxHP);
     }
     void Update()
     {

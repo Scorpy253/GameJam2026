@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3954724754561913196}
   - component: {fileID: 4913013709499184475}
   - component: {fileID: 698626109938117180}
+  - component: {fileID: -247322150266326110}
   m_Layer: 0
   m_Name: Earth Golem
   m_TagString: Untagged
@@ -225,3 +226,40 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d5e10f2cddc81247b81cdffc607fd61, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EarthGolemCast
+--- !u!70 &-247322150266326110
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2441507941457412670}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.045208693, y: -0.2548114}
+  m_Size: {x: 1.2696223, y: 1.9783728}
+  m_Direction: 0

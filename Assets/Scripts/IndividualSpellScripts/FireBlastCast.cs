@@ -9,7 +9,7 @@ public class FireBlastCast : MonoBehaviour, SpellInterface
     private SpellsList.Element element1;
     public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
-        damage = finalDamage;
+        damage = finalDamage*0.8f;
         casterRef = caster;
         anim = GetComponent<Animator>();
         dir = SpellHelper.AutoAimTransform(transform, caster.position, aimDir, 8f, LayerMask.GetMask("Enemies"));
@@ -18,7 +18,7 @@ public class FireBlastCast : MonoBehaviour, SpellInterface
 
     public void DealDamage()
     {
-        Transform[] enemies = SpellHelper.FindEnemiesInCone(casterRef.position, dir, 4f, 60f, LayerMask.GetMask("Enemies"));
+        Transform[] enemies = SpellHelper.FindEnemiesInCone(casterRef.position, dir, 4f, 75f, LayerMask.GetMask("Enemies"));
         for (int i = 0; i < enemies.Length; i++)
         {
             if (enemies[i].TryGetComponent(out EnemyAI ai))

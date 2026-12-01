@@ -8,13 +8,17 @@ public class IceballCast : MonoBehaviour, SpellInterface
     private Animator anim;
     private Vector2 target;
     private SpellsList.Element elem;
-
+    private AudioSource audio;
     public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
         damage = finalDamage;
         anim = GetComponent<Animator>();
         target = ((Vector2)aimDir).normalized * 12f;
         elem = element;
+        if(caster.GetComponent<PlayerInformation>())
+        {
+            audio.Play();
+        }
     }
     void Update()
     {

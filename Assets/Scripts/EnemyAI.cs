@@ -15,6 +15,9 @@ public class EnemyAI : MonoBehaviour
     private Coroutine slowRoutine;
     protected float SpeedMultiplier = 1f;
     private Animator animator;
+    private HitFlash hitFlash;
+
+    public bool IsEnraged => ActiveAI != null && ActiveAI.IsEnraged;
 
     public static Transform GetTargetTransform()
     {
@@ -28,6 +31,8 @@ public class EnemyAI : MonoBehaviour
     void Start()
     {
         animator = GetComponent<Animator>();
+        hitFlash = GetComponent<HitFlash>();
+
         if (playerRef != null)
             playerInputForPrefab = playerRef;
         else if (playerInputForPrefab == null)
@@ -87,6 +92,9 @@ public class EnemyAI : MonoBehaviour
         if (IsOppositeElement(enemyElem, spellElement))
             totaldamage *= 1.5f;
 
+        if (hitFlash != null)
+            hitFlash.Flash();
+
         ActiveAI.TakeDamage(totaldamage);
     }
 
@@ -138,13 +146,12 @@ public class EnemyAI : MonoBehaviour
 
     public void Enrage(float hpMult, float dmgMult, float sizeBonus)
     {
-        if (ActiveAI != null)
-        {
-            ActiveAI.HP *= hpMult;
-            ActiveAI.DMG *= dmgMult;
-        }
+        if (ActiveAI == null || ActiveAI.IsEnraged) return;
+
+        ActiveAI.HP *= hpMult;
+        ActiveAI.DMG *= dmgMult;
         transform.localScale *= (1f + sizeBonus);
-        if (ActiveAI != null) ActiveAI.IsEnraged = true;
+        ActiveAI.IsEnraged = true;
     }
 
     private IEnumerator SlowCoroutine(float multiplier, float duration)
@@ -161,15 +168,15 @@ public class BasicEnemy
     protected Transform Mylegsbro;
     protected Animator myAnimator;
     protected string MyElement;
-    float moveSpeed = 1f;
-    public float stopDistance = 1f;
+    protected float moveSpeed = 1f;
+    public float stopDistance = 0f;
     public float Cooldown;
     public float CooldownSet;
     public float HP;
     public float DMG;
-    private Vector3 knockbackDir;
-    private float knockbackSpeed;
-    private float knockbackTimer;
+    protected Vector3 knockbackDir;
+    protected float knockbackSpeed;
+    protected float knockbackTimer;
     public float speedMultiplier;
     public bool IsEnraged = false;
 
@@ -186,17 +193,20 @@ public class BasicEnemy
         speedMultiplier = 1f;
     }
 
+    protected bool HandleKnockback()
+    {
+        if (knockbackTimer <= 0f) return false;
+
+        knockbackTimer -= Time.deltaTime;
+        Mylegsbro.position += knockbackDir * knockbackSpeed * Time.deltaTime;
+        knockbackSpeed = Mathf.Lerp(knockbackSpeed, 0f, 10f * Time.deltaTime);
+        return true;
+    }
+
     public virtual void MoveTowardsEnemy()
     {
         if (EnemyAI.GetTargetTransform() == null) return;
-
-        if (knockbackTimer > 0f)
-        {
-            knockbackTimer -= Time.deltaTime;
-            Mylegsbro.position += knockbackDir * knockbackSpeed * Time.deltaTime;
-            knockbackSpeed = Mathf.Lerp(knockbackSpeed, 0f, 10f * Time.deltaTime);
-            return;
-        }
+        if (HandleKnockback()) return;
 
         Vector3 toTarget = GetDirectionToPlayer();
         if (toTarget.magnitude > stopDistance)
@@ -311,7 +321,7 @@ public class RangedEnemy : BasicEnemy
             return cachedSpell;
         GameObject loadedSpell = Resources.Load<GameObject>($"SpellPrefabs/BulletPlaceholder");
         if (loadedSpell == null)
-            Debug.LogWarning($"Spell prefab not found at Resources/Spells/BulletPlaceholder");
+            Debug.LogWarning($"Spell prefab not found at Resources/SpellPrefabs/BulletPlaceholder");
         else
             spellCache[element] = loadedSpell;
         return loadedSpell;
@@ -320,6 +330,7 @@ public class RangedEnemy : BasicEnemy
     public override void MoveTowardsEnemy()
     {
         if (EnemyAI.GetTargetTransform() == null) return;
+        if (HandleKnockback()) return;
 
         Vector3 toTarget = GetDirectionToPlayer();
         if (toTarget.magnitude > stopDistance)

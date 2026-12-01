@@ -9,7 +9,7 @@ public class LavaPoolCast : MonoBehaviour, SpellInterface
     private SpellsList.Element elem;
     public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
-        tickDamage = finalDamage * 0.9f;
+        tickDamage = finalDamage * 0.45f;
         anim = GetComponent<Animator>();
         transform.rotation = Quaternion.identity;
         elem = element;

@@ -65,13 +65,13 @@ public class PlayerInputs : MonoBehaviour
     private ArenaEffectBase activeArenaEffect;
 
     private List<ArenaData> arenas = new List<ArenaData>()
-    {
-        new ArenaData("Fire Arena",      SpellsList.Element.Fire,      "Arenas/FireArena",      "ArenaEffects/FireEffect",      SpellsList.Arrow.Up,    SpellsList.Arrow.Up,    SpellsList.Arrow.Right),
-        new ArenaData("Water Arena",     SpellsList.Element.Water,     "Arenas/WaterArena",     "ArenaEffects/WaterEffect",     SpellsList.Arrow.Down,  SpellsList.Arrow.Left,  SpellsList.Arrow.Down),
-        new ArenaData("Earth Arena",     SpellsList.Element.Earth,     "Arenas/EarthArena",     "ArenaEffects/EarthEffect",     SpellsList.Arrow.Down,  SpellsList.Arrow.Right, SpellsList.Arrow.Down),
-        new ArenaData("Wind Arena",      SpellsList.Element.Wind,      "Arenas/WindArena",      "ArenaEffects/WindEffect",      SpellsList.Arrow.Up,    SpellsList.Arrow.Right, SpellsList.Arrow.Left),
-        new ArenaData("Lightning Arena", SpellsList.Element.Lightning, "Arenas/LightningArena", "ArenaEffects/LightningEffect", SpellsList.Arrow.Right, SpellsList.Arrow.Up,    SpellsList.Arrow.Right)
-    };
+{
+    new ArenaData("Fire Arena",      SpellsList.Element.Fire,      "Arenas/FireArena",      "ArenaEffects/FireEffect",      SpellsList.Arrow.Up,    SpellsList.Arrow.Up,    SpellsList.Arrow.Left),
+    new ArenaData("Water Arena",     SpellsList.Element.Water,     "Arenas/WaterArena",     "ArenaEffects/WaterEffect",     SpellsList.Arrow.Down,  SpellsList.Arrow.Left,  SpellsList.Arrow.Down),
+    new ArenaData("Earth Arena",     SpellsList.Element.Earth,     "Arenas/EarthArena",     "ArenaEffects/EarthEffect",     SpellsList.Arrow.Down,  SpellsList.Arrow.Right, SpellsList.Arrow.Down),
+    new ArenaData("Wind Arena",      SpellsList.Element.Wind,      "Arenas/WindArena",      "ArenaEffects/WindEffect",      SpellsList.Arrow.Up,    SpellsList.Arrow.Right, SpellsList.Arrow.Down),
+    new ArenaData("Lightning Arena", SpellsList.Element.Lightning, "Arenas/LightningArena", "ArenaEffects/LightningEffect", SpellsList.Arrow.Right, SpellsList.Arrow.Up,    SpellsList.Arrow.Right)
+};
 
     void Start()
     {
@@ -199,10 +199,8 @@ public class PlayerInputs : MonoBehaviour
     private IEnumerator WhileHoldingShift()
     {
         if (castInputUI != null)
-        {
-            castInputUI.SetCastingState(true);
-            castInputUI.SetArenaCastingState(true);
-        }
+            castInputUI.ShowDefaultCastGuide(arenas);
+
         while (shiftAction.IsPressed() && !PauseManager.IsPaused)
         {
             Casting = true;
@@ -233,6 +231,9 @@ public class PlayerInputs : MonoBehaviour
         else if (dir.x > 0.5f) pressedArrow = SpellsList.Arrow.Right;
         else return;
 
+        if (castInputUI != null)
+            castInputUI.SetGuideHeadersVisible(false);
+
         castingPress.Add(pressedArrow);
         int c = castingPress.Count - 1;
 
@@ -252,10 +253,7 @@ public class PlayerInputs : MonoBehaviour
         ResetIgnoredSpells();
         ResetIgnoredArenas();
         if (castInputUI != null)
-        {
-            castInputUI.SetCastingState(true);
-            castInputUI.SetArenaCastingState(true);
-        }
+            castInputUI.ShowDefaultCastGuide(arenas);
     }
 
     bool CheckSpells(SpellsList.Arrow input, int c, out bool completed)

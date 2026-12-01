@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 1904312633551679027}
   - component: {fileID: 6915837624209386512}
   - component: {fileID: 146058315660710470}
+  - component: {fileID: 4702841642114972221}
   m_Layer: 6
   m_Name: EarthRanged
   m_TagString: Enemy
@@ -82,8 +83,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 28509137
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 9085704161381797456, guid: 970251b481e32944789775f0a628e792, type: 3}
@@ -199,6 +200,19 @@ Rigidbody2D:
   m_SleepingMode: 0
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &4702841642114972221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3229466436979480181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3306f5a976254b64286947d69b4130e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash
+  flashDuration: 0.1
 --- !u!1 &3852345492212864450
 GameObject:
   m_ObjectHideFlags: 0

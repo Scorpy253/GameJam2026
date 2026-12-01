@@ -21,27 +21,6 @@ public class SwitchPages : MonoBehaviour
     {
         
     }
-    public void FixData(int page)
-    {
-        EquipButton.interactable = true;
-        TreeButton.interactable = true;
-        UpgradesButton.interactable = true;
-        if (page == 1)
-        {
-            MenuO.SetActive(true);
-            TheMenu.sprite = Resources.Load<Sprite>("Textures/BookSpells");
-        }
-        else if(page == 2)
-        {
-            MenuP.SetActive(true);
-            TheMenu.sprite = Resources.Load<Sprite>("Textures/BookTree");
-        }
-        else if (page == 3)
-        {
-            MenuB.SetActive(true);
-            TheMenu.sprite = Resources.Load<Sprite>("Textures/BookUpgrade");
-        }
-    }
     public void OpenMenu()
     {
         BookAnim.SetBool("IsOpen", true);
@@ -54,6 +33,29 @@ public class SwitchPages : MonoBehaviour
         BookAnim.ResetTrigger("Open");
         BookAnim.SetTrigger("Close");
     }
+    public void FixData(int page)
+    {
+        EquipButton.interactable = (page != 1);
+        TreeButton.interactable = (page != 2);
+        UpgradesButton.interactable = (page != 3);
+
+        if (page == 1)
+        {
+            MenuO.SetActive(true);
+            TheMenu.sprite = Resources.Load<Sprite>("Textures/BookSpells");
+        }
+        else if (page == 2)
+        {
+            MenuP.SetActive(true);
+            TheMenu.sprite = Resources.Load<Sprite>("Textures/BookTree");
+        }
+        else if (page == 3)
+        {
+            MenuB.SetActive(true);
+            TheMenu.sprite = Resources.Load<Sprite>("Textures/BookUpgrade");
+        }
+    }
+
     public void Upgrades()
     {
         if (!BookAnim.IsInTransition(0))

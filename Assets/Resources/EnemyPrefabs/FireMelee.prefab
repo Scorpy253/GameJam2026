@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 1297409541389985548}
   - component: {fileID: 6595592000546356201}
   - component: {fileID: 6591080792386903467}
+  - component: {fileID: 6878462043147874346}
   m_Layer: 6
   m_Name: FireMelee
   m_TagString: Enemy
@@ -199,6 +200,19 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &6878462043147874346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1571142115440269423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3306f5a976254b64286947d69b4130e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash
+  flashDuration: 0.1
 --- !u!1 &6841686080633095033
 GameObject:
   m_ObjectHideFlags: 0

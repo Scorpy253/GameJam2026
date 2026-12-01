@@ -3,12 +3,12 @@ using UnityEngine.Rendering.Universal;
 
 public class MoveProjectile : MonoBehaviour
 {
-    public float timealive = 0f;
+    private float timealive = 0f;
     public Vector3 TargetDirection;
-    public float speed = 3f;
+    private float speed = 3f;
     public int damage;
     private Rigidbody2D rb;
-
+    public float speedModifier = 1f;
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -43,7 +43,7 @@ public class MoveProjectile : MonoBehaviour
     void Update()
     {
         if (rb == null)
-            transform.position += TargetDirection.normalized * speed * Time.deltaTime;
+            transform.position += TargetDirection.normalized *(speed * speedModifier) * Time.deltaTime;
 
         timealive += Time.deltaTime;
         if (timealive >= 7f)

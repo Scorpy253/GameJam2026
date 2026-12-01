@@ -57,7 +57,7 @@ public class IceWandChild : MonoBehaviour
                 Vector2 dir = ((Vector2)target.position - (Vector2)transform.position).normalized;
                 float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
                 GameObject proj = Instantiate(iceballPrefab, transform.position, Quaternion.Euler(0f, 0f, angle));
-                proj.GetComponent<SpellInterface>()?.OnCasting(dir, damage, casterRef, SpellsList.Element.Water);
+                proj.GetComponent<SpellInterface>()?.OnCasting(dir, damage, this.transform, SpellsList.Element.Water);
             }
         }
 

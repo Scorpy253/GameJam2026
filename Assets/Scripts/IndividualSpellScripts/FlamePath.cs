@@ -11,7 +11,7 @@ public class FlamePathCast : MonoBehaviour, SpellInterface
 
     private int buffId = -1;
     private float duration = 8f;
-    private float trailLifetime = 2.5f;
+    private float trailLifetime = 7f;
     private float damage;
     private float tickTimer;
     private bool expired;

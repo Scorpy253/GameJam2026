@@ -52,7 +52,7 @@ public class PlayerInformation : MonoBehaviour
         SaveData data = SaveSystem.Load();
         BaseHP = startingHP + (data.hpLevel * 10);
         MaxHP = BaseHP;
-        MVSPD = startingSpeed + (data.speedLevel * 0.5f);
+        MVSPD = startingSpeed + (data.speedLevel * 0.25f);
         BaseDMG = startingDmg + (data.dmgLevel * 3);
         totalGold = data.totalGold;
         Firecoin = data.Firecoin;
@@ -131,7 +131,9 @@ public class PlayerInformation : MonoBehaviour
         Debug.Log($"[TakeDamage] Frame: {Time.frameCount} | Damage: {totalDmg} | HP Before: {BaseHP} | Attacker: {hitter.name}");
         BaseHP = Mathf.Max(0, BaseHP - totalDmg);
         PlayerHUDUI.UpdateHealth(BaseHP, MaxHP);
+        GetComponent<HitFlash>()?.Flash();
         audio.Play();
+       
         if (BaseHP <= 0)
             Endgame();
     }

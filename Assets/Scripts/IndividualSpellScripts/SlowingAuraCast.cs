@@ -5,8 +5,8 @@ public class SlowingAuraCast : MonoBehaviour, SpellInterface
     private Transform casterRef;
     private float duration = 10f;
     private float auraRadius = 4.5f;
-    private float slowFactor = 0.45f;
-    private readonly HashSet<Rigidbody2D> slowedBodies = new HashSet<Rigidbody2D>();
+    private float slowFactor = 0.0015f;
+    private readonly HashSet<MoveProjectile> slowedBodies = new HashSet<MoveProjectile>();
     private int buffId = -1;
     public void OnCasting(Vector3 aimDir, float finalDamage, Transform caster, SpellsList.Element element)
     {
@@ -27,11 +27,11 @@ public class SlowingAuraCast : MonoBehaviour, SpellInterface
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, auraRadius, LayerMask.GetMask("EnemyProjectiles"));
         for (int i = 0; i < hits.Length; i++)
         {
-            Rigidbody2D rb = hits[i].attachedRigidbody;
-            if (rb != null && !slowedBodies.Contains(rb))
+            MoveProjectile proj = hits[i].GetComponent<MoveProjectile>();
+            if (proj != null && !slowedBodies.Contains(proj))
             {
-                slowedBodies.Add(rb);
-                rb.linearVelocity *= slowFactor;
+                slowedBodies.Add(proj);
+                proj.speedModifier = slowFactor;
             }
         }
         duration -= Time.deltaTime;

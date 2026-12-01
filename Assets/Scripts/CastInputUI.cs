@@ -12,11 +12,13 @@ public class CastInputUI : MonoBehaviour
     [SerializeField] private RectTransform spellListContainer;
     [SerializeField] private GameObject spellRowPrefab;
     [SerializeField] private Image arrowIconPrefab;
+    [SerializeField] private TMP_Text spellsHeaderText;
 
     [Header("Arena UI Elements (Separate Canvas & Prefab)")]
     [SerializeField] private CanvasGroup arenaCanvasGroup;
     [SerializeField] private RectTransform arenaListContainer;
     [SerializeField] private GameObject arenaRowPrefab;
+    [SerializeField] private TMP_Text arenasHeaderText;
 
     [Header("Buff UI Elements")]
     [SerializeField] private RectTransform buffListContainer;
@@ -68,6 +70,8 @@ public class CastInputUI : MonoBehaviour
             arenaCanvasGroup.interactable = false;
             arenaCanvasGroup.blocksRaycasts = false;
         }
+
+        SetGuideHeadersVisible(false);
     }
 
     private void Update()
@@ -124,10 +128,78 @@ public class CastInputUI : MonoBehaviour
         }
     }
 
+    public void SetGuideHeadersVisible(bool visible)
+    {
+        if (spellsHeaderText != null)
+        {
+            spellsHeaderText.text = "Spells";
+            spellsHeaderText.gameObject.SetActive(visible);
+        }
+        if (arenasHeaderText != null)
+        {
+            arenasHeaderText.text = "Arenas";
+            arenasHeaderText.gameObject.SetActive(visible);
+        }
+    }
+
+    public void ShowDefaultCastGuide(List<PlayerInputs.ArenaData> arenas)
+    {
+        SetCastingState(true);
+        SetArenaCastingState(true);
+        SetGuideHeadersVisible(true);
+
+        if (arenas != null)
+        {
+            for (int i = 0; i < arenas.Count; i++)
+                AddValidArena(arenas[i], 0);
+        }
+
+        AddElementStarterGuide(SpellsList.Element.Fire, SpellsList.Arrow.Up, false);
+        AddElementStarterGuide(SpellsList.Element.Water, SpellsList.Arrow.Down, false);
+        AddElementStarterGuide(SpellsList.Element.Earth, SpellsList.Arrow.Right, false);
+        AddElementStarterGuide(SpellsList.Element.Lightning, SpellsList.Arrow.Left, false);
+        AddElementStarterGuide(SpellsList.Element.Wind, SpellsList.Arrow.Up, true);
+    }
+
+    private void AddElementStarterGuide(SpellsList.Element element, SpellsList.Arrow starterArrow, bool isAny)
+    {
+        if (spellListContainer == null || spellRowPrefab == null)
+            return;
+
+        GameObject rowObj = Instantiate(spellRowPrefab, spellListContainer);
+        Image iconImg = rowObj.GetComponent<Image>();
+        if (iconImg != null)
+            iconImg.sprite = Resources.Load<Sprite>($"ArenaIcons/{element} Arena");
+
+        Transform arrowHolder = rowObj.transform.GetChild(0);
+        if (isAny)
+        {
+            GameObject anyTextObj = new GameObject("AnyText", typeof(RectTransform), typeof(TextMeshProUGUI));
+            anyTextObj.transform.SetParent(arrowHolder, false);
+            RectTransform textRect = anyTextObj.GetComponent<RectTransform>();
+            textRect.anchoredPosition = new Vector2(textRect.anchoredPosition.x, -4f);
+            TextMeshProUGUI tmp = anyTextObj.GetComponent<TextMeshProUGUI>();
+            tmp.text = "Any";
+            tmp.fontSize = 30f;
+            tmp.fontStyle = FontStyles.Bold;
+            tmp.alignment = TextAlignmentOptions.Left;
+            tmp.color = Color.white;
+            tmp.raycastTarget = false;
+        }
+        else if (arrowIconPrefab != null)
+        {
+            Image arrowImg = Instantiate(arrowIconPrefab, arrowHolder);
+            arrowImg.sprite = GetArrowSprite(starterArrow, false);
+        }
+
+        spawnedRows.Add(rowObj);
+    }
+
     public void SetCastingState(bool isCasting)
     {
         if (canvasGroup != null)
             canvasGroup.alpha = isCasting ? translucentAlpha : 0f;
+        SetGuideHeadersVisible(false);
         ClearDisplay();
     }
 
@@ -229,6 +301,7 @@ public class CastInputUI : MonoBehaviour
     {
         if (arenaCanvasGroup != null)
             arenaCanvasGroup.alpha = isCasting ? translucentAlpha : 0f;
+        SetGuideHeadersVisible(false);
         ClearArenaDisplay();
     }
 

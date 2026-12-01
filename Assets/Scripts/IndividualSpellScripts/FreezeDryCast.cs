@@ -32,7 +32,6 @@ public class FreezeDryCast : MonoBehaviour, SpellInterface
                 if (enemies[i].TryGetComponent(out EnemyAI ai))
                 {
                     ai.TakeDamage(tickDamage, elem);
-                    // TODO: Plug in your EnemyAI attack-debuff method here (e.g. ai.ApplyAttackDebuff(0.3f, 0.6f);)
                 }
             }
         }

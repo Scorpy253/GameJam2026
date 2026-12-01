@@ -6,7 +6,8 @@ using UnityEngine.Rendering.Universal;
 public abstract class ArenaBase : ArenaEffectBase
 {
     protected const float MapScanRadius = 100f;
-    protected const float BuffTriggerTime = 60f;
+    protected const float BuffTriggerTime = 30f;
+    protected const float EnrageScanInterval = 1f;
     protected const float HealthMultiplier = 3f;
     protected const float DamageMultiplier = 2f;
     protected const float SizeIncrease = 0.5f;
@@ -19,7 +20,8 @@ public abstract class ArenaBase : ArenaEffectBase
     protected abstract SpellsList.Element ArenaElement { get; }
 
     private float stayTimer;
-    private bool buffTriggered;
+    private float scanTimer;
+    private bool isArenaEnraged;
     private LayerMask enemyLayer;
     private readonly List<GameObject> spawnedObjects = new List<GameObject>();
 
@@ -27,19 +29,29 @@ public abstract class ArenaBase : ArenaEffectBase
     {
         enemyLayer = LayerMask.GetMask("Enemies");
         stayTimer = 0f;
-        buffTriggered = false;
+        scanTimer = 0f;
+        isArenaEnraged = false;
     }
 
     protected virtual void Update()
     {
-        if (!buffTriggered)
+        if (!isArenaEnraged)
         {
             stayTimer += Time.deltaTime;
             if (stayTimer >= BuffTriggerTime)
             {
-                buffTriggered = true;
+                isArenaEnraged = true;
+                scanTimer = 0f;
                 TriggerElementalEnrage();
             }
+            return;
+        }
+
+        scanTimer += Time.deltaTime;
+        if (scanTimer >= EnrageScanInterval)
+        {
+            scanTimer = 0f;
+            TriggerElementalEnrage();
         }
     }
 
@@ -70,6 +82,7 @@ public abstract class ArenaBase : ArenaEffectBase
         for (int i = 0; i < hits.Length; i++)
         {
             if (hits[i] == null || !hits[i].TryGetComponent(out EnemyAI ai)) continue;
+            if (ai.IsEnraged) continue;
             if (!string.Equals(ai.EnemyElement, targetElement, StringComparison.OrdinalIgnoreCase)) continue;
 
             ai.Enrage(HealthMultiplier, DamageMultiplier, SizeIncrease);

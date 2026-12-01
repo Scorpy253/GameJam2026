@@ -71,7 +71,7 @@ class Windball : SpellsList
         scaling = 1f;
         sequence.Clear();
         sequence = new List<Arrow> { Arrow.Left, Arrow.Up, Arrow.Down };
-        spellCooldown = 6f;
+        spellCooldown = 20f;
         element = Element.Wind;
         Desc = "A basic Windball, gives the player move speed when it damages an enemy";
     }
@@ -328,7 +328,7 @@ class FireBlast : SpellsList
         sequence = new List<Arrow> { Arrow.Up, Arrow.Up, Arrow.Down, Arrow.Up };
         spellCooldown = 11f;
         element = Element.Fire;
-        Desc = "A short range blast of fire that deals heavy damage and pushes the player back"; 
+        Desc = "A short range blast of fire that deals heavy damage and pushes the player back";
     }
 }
 
@@ -427,10 +427,10 @@ class EarthGolem : SpellsList
     public EarthGolem()
     {
         spellName = "Earth Golem";
-        baseDamage = 115;
+        baseDamage = 105;
         scaling = 1.05f;
         sequence.Clear();
-        sequence = new List<Arrow> { Arrow.Right, Arrow.Down, Arrow.Up, Arrow.Left };
+        sequence = new List<Arrow> { Arrow.Right, Arrow.Up, Arrow.Down, Arrow.Left };
         spellCooldown = 18f;
         element = Element.Earth;
         Desc = "A summoned stone golem that launches enemies into the air for heavy fall damage";
@@ -442,8 +442,8 @@ class Rejuvenation : SpellsList
     public Rejuvenation()
     {
         spellName = "Rejuvenation";
-        baseDamage = 25;
-        scaling = 1.5f;
+        baseDamage = 15;
+        scaling = 1.35f;
         sequence.Clear();
         sequence = new List<Arrow> { Arrow.Left, Arrow.Right, Arrow.Down, Arrow.Right };
         spellCooldown = 20f;
